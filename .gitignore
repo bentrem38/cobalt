@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Data, models, outputs (too large for git; share via lab storage)
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+outputs/*
+!outputs/.gitkeep
+*.pt
+*.bin
+*.safetensors
+*.gguf
+wandb/
+hf_cache/
+
+# Editors / OS
+.vscode/
+.DS_Store

@@ -1,0 +1,13 @@
+# Install torch separately first (see setup steps), then: pip install -r requirements.txt
+transformers
+sentence-transformers
+datasets
+numpy
+pandas
+scikit-learn
+pyyaml
+tqdm
+openai
+python-dotenv
+matplotlib
+pytest

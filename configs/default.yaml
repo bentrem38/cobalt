@@ -1,0 +1,11 @@
+tasks: [tutoring, email, paper_editing]
+concepts: [length, structure, formality, depth]
+reader:
+  encoder: sentence-transformers/all-MiniLM-L6-v2
+  lr: 1.0e-3
+  batch_size: 32
+  epochs: 10
+assistant:
+  base_url: ${OPENAI_BASE_URL}
+  model: llama3.1:8b
+seed: 0
