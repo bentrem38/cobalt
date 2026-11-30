@@ -1,0 +1,3 @@
+[submodule "third_party/steem"]
+	path = third_party/steem
+	url = https://github.com/Moore-Tian/SteeM-Memory-Control
