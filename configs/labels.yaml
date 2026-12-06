@@ -1,0 +1,46 @@
+tasks:
+  - tutoring
+  - email
+  - paper_editing
+  - other
+
+concepts:
+  length:
+    - unspecified
+    - short
+    - medium
+    - long
+
+  structure:
+    - unspecified
+    - paragraphs
+    - bullet_points
+    - numbered_list
+
+  formality:
+    - unspecified
+    - casual
+    - neutral
+    - formal
+
+  depth:
+    - unspecified
+    - beginner
+    - intermediate
+    - advanced
+
+scope:
+  - unspecified
+  - global
+  - task_specific
+
+duration:
+  - unspecified
+  - current_turn
+  - session
+  - persistent
+
+action:
+  - none
+  - set
+  - remove
