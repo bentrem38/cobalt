@@ -10,24 +10,28 @@ concepts:
     - short
     - medium
     - long
+    - remove
 
   structure:
     - unspecified
     - paragraphs
     - bullet_points
     - numbered_list
+    - remove
 
   formality:
     - unspecified
     - casual
     - neutral
     - formal
+    - remove
 
   depth:
     - unspecified
     - beginner
     - intermediate
     - advanced
+    - remove
 
 scope:
   - unspecified
