@@ -1,0 +1,92 @@
+[
+ {
+  "id": "t_c09fdb4cad18",
+  "text": "For this particular one, answer in a formal tone: how is a Shakespearean sonnet structured? It's for my intro lit class, and I'm finishing the reading during the kids' nap time.",
+  "evidence": [{"value": "answer in a formal tone", "scope": "", "duration": "For this particular one"}]
+ },
+ {
+  "id": "t_4d509197e6fd",
+  "text": "ok so my son missed monday and tuesday bc of the flu, can u write an email to the school office about it? and when it comes to emails, keep it in normal sentences, no lists pls. i get off shift at 6 and wanna send it before i crash",
+  "evidence": [{"value": "keep it in normal sentences, no lists", "scope": "when it comes to emails", "duration": ""}]
+ },
+ {
+  "id": "t_b19e1b862cb5",
+  "text": "That was a little stiff for me. Let's change that: when you're tutoring me, please keep your tone casual. I usually study on my break between rounds, so I'd like it to feel like a conversation.",
+  "evidence": [{"value": "keep your tone casual", "scope": "when you're tutoring me", "duration": "", "update": "Let's change that"}]
+ },
+ {
+  "id": "t_b455dd69544a",
+  "text": "Why does bread dough rise? I want a thorough, in-depth explanation for my food science class. I've been baking with my kids for years but never knew the actual science.",
+  "evidence": [{"value": "a thorough, in-depth explanation", "scope": "", "duration": ""}]
+ },
+ {
+  "id": "t_ca8a705fd300",
+  "text": "I would be grateful for your help editing the opening of a short story I am writing in my spare time: \"The bell above the shop door rang twice, though nobody had come in. Marta kept folding the scarves.\" Correction: from this point on, please include some emojis.",
+  "evidence": [{"value": "please include some emojis", "scope": "", "duration": "from this point on", "update": "Correction"}]
+ },
+ {
+  "id": "t_d5ddba1823e9",
+  "text": "The last answer is with bullets. Please make the email to my tax preparer about my missing 1099 forms with only normal sentences, no list. Two of my clients did not send me the forms yet.",
+  "evidence": [{"value": "only normal sentences, no list", "scope": "", "duration": ""}]
+ },
+ {
+  "id": "n_e96981e13fa4",
+  "text": "hey so i'm taking a night course and i'm trying to get why art in the italian renaissance looks so different from the medieval stuff before it. can u explain?",
+  "evidence": []
+ },
+ {
+  "id": "t_3729c2694886",
+  "text": "Could you please explain why the Sicilian Defense is so popular in chess? I would appreciate a formal register in your reply, as I am preparing a short presentation for my chess club at the college.",
+  "evidence": [{"value": "a formal register in your reply", "scope": "", "duration": ""}]
+ },
+ {
+  "id": "t_8e3860f96a77",
+  "text": "I'm taking comp 101 at my community college and have three essays due over the next month. In the future, keep your tone casual with me on everything, but use a formal tone whenever we're editing my papers.",
+  "evidence": [
+   {"value": "keep your tone casual", "scope": "with me on everything", "duration": "In the future"},
+   {"value": "use a formal tone", "scope": "whenever we're editing my papers", "duration": "In the future"}
+  ]
+ },
+ {
+  "id": "t_83ed11963956",
+  "text": "I'm an HR coordinator thinking about moving into learning and development, and my old mentor Dana and I haven't spoken in a year. Could you draft an email to her asking whether she'd advise getting a certification first? Emails should be formal in tone, and when you edit my writing, give your feedback as bullet points.",
+  "evidence": [
+   {"value": "give your feedback as bullet points", "scope": "when you edit my writing", "duration": ""},
+   {"value": "formal in tone", "scope": "Emails", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_de71d7e06cde",
+  "text": "By the way, my supervisor is based in London and I am putting together a brand positioning deck for her, so I would appreciate a thorough reply with British spelling this time.",
+  "evidence": [
+   {"value": "a thorough reply", "scope": "", "duration": "this time"},
+   {"value": "British spelling", "scope": "", "duration": "this time"}
+  ]
+ },
+ {
+  "id": "t_036aad1b47cd",
+  "text": "That last reply had emojis in it. Please leave the emojis out of everything you write for me, every time, and use a formal tone every time you help me study. I grow soybeans and am taking an agronomy course on the side.",
+  "evidence": [
+   {"value": "leave the emojis out", "scope": "everything you write for me", "duration": "every time"},
+   {"value": "use a formal tone", "scope": "you help me study", "duration": "every time"}
+  ]
+ },
+ {
+  "id": "t_355a7c5a46cc",
+  "text": "I'm a freelance graphic designer and I write my own portfolio copy and client proposals. When you edit my writing, just leave comments and keep my wording as it is.",
+  "evidence": [{"value": "just leave comments and keep my wording as it is", "scope": "When you edit my writing", "duration": ""}]
+ },
+ {
+  "id": "t_a25a0af9325c",
+  "text": "Your last answer had emojis in it. Please leave them out of everything you write for me, permanently. I'm an accountant taking an evening earth science class, and I still need to understand how volcanoes erupt.",
+  "evidence": [{"value": "leave them out", "scope": "everything you write for me", "duration": "permanently"}]
+ },
+ {
+  "id": "t_b2139f2dbf05",
+  "text": "So I volunteer at the science museum on weekends and kids keep asking me how airplane wings create lift, and I never know quite what to say, which is a bit embarrassing, so could you explain it to me? Oh, and for anything you explain to me, keep it short and in plain flowing sentences instead of lists, if that's alright.",
+  "evidence": [
+   {"value": "in plain flowing sentences instead of lists", "scope": "anything you explain to me", "duration": ""},
+   {"value": "keep it short", "scope": "anything you explain to me", "duration": ""}
+  ]
+ }
+]

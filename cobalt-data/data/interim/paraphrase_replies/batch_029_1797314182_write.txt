@@ -1,0 +1,89 @@
+[
+ {
+  "id": "t_51271adfb115",
+  "text": "So I'm working part-time at the campus bookstore, and the inventory spreadsheet project my manager gave me is going to land about a week late because the barcode scanner died on Tuesday and then midterms hit, and honestly I'm pretty nervous about telling her, so could you help me write that email? Also, I'd like this particular email laid out as bullet points, if that's alright.",
+  "evidence": [{"value": "laid out as bullet points", "scope": "this particular email", "duration": ""}]
+ },
+ {
+  "id": "n_f170f4e0dff9",
+  "text": "Next I need an email to a customer whose order of two standing desks is running about two weeks behind because of a supplier problem. Could you help me write it?",
+  "evidence": []
+ },
+ {
+  "id": "t_7b4b79a975d2",
+  "text": "That covered it, but I only get about twenty minutes at lunch between dashboard reviews, so as a rule I'd rather you keep your replies short.",
+  "evidence": [{"value": "keep your replies short", "scope": "", "duration": "as a rule"}]
+ },
+ {
+  "id": "t_e84280cc6f5d",
+  "text": "Could you explain Newton's three laws to me? Only here, I'd like it kept short, since I'm helping my daughter with her homework before the dinner rush.",
+  "evidence": [{"value": "I'd like it kept short", "scope": "", "duration": "Only here"}]
+ },
+ {
+  "id": "t_0760fc3843df",
+  "text": "I'm pulling together a proposal for a community piano program at the Maple Street library, and the deadline is Friday. Could you help me edit this summary? \"We propose a weekly piano class for beginners at the Maple Street library. It would run twelve weeks and need two keyboards.\" For this particular one, I'd like you to be very detailed.",
+  "evidence": [{"value": "be very detailed", "scope": "this summary", "duration": "For this particular one"}]
+ },
+ {
+  "id": "t_afd095092e29",
+  "text": "That was helpful. In the future, I would be grateful if you would present all of your answers in bullet points. With that in mind, how should I approach logic grid puzzles? I have been attempting a few during my breaks at the pharmacy.",
+  "evidence": [{"value": "in bullet points", "scope": "all of your answers", "duration": "In the future"}]
+ },
+ {
+  "id": "t_f0f43e2ff35b",
+  "text": "next up: can u edit this listing for my cousin's condo? \"Sunny two-bedroom condo near downtown with updated kitchen and a small balcony.\" and from this point on pls keep all ur replies short, except when ur tutoring me on something, then go detailed",
+  "evidence": [
+   {"value": "short", "scope": "all ur replies", "duration": "from this point on"},
+   {"value": "go detailed", "scope": "when ur tutoring me on something", "duration": "from this point on"}
+  ]
+ },
+ {
+  "id": "t_80c0fcc45ad6",
+  "text": "Explain how vaccines train the immune system. Make this answer casual in tone. A visitor at the museum where I volunteer asked me and I want to be ready.",
+  "evidence": [{"value": "casual in tone", "scope": "this answer", "duration": ""}]
+ },
+ {
+  "id": "t_ac3831dd7778",
+  "text": "I am preparing correspondence for the restaurant's suppliers this afternoon. Just this once, I would appreciate a detailed reply with American spelling.",
+  "evidence": [
+   {"value": "a detailed reply", "scope": "", "duration": "Just this once"},
+   {"value": "American spelling", "scope": "", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "t_52639d9e3ef3",
+  "text": "I would be grateful for help editing a eulogy for my grandfather. The opening line currently reads: \"My grandfather taught me that hard work and kindness could live in the same person.\" Please include some emojis in your reply to this message.",
+  "evidence": [{"value": "include some emojis", "scope": "your reply to this message", "duration": ""}]
+ },
+ {
+  "id": "t_a8583cbdf563",
+  "text": "next, can u help me write an email to my book club about our next meeting? it's thursday at 3 at the library. and from now on when u edit stuff i wrote just leave comments and keep my wording, and when ur teaching me things (spanish stuff mostly) use bullet points",
+  "evidence": [
+   {"value": "just leave comments and keep my wording", "scope": "when u edit stuff i wrote", "duration": "from now on"},
+   {"value": "use bullet points", "scope": "when ur teaching me things (spanish stuff mostly)", "duration": "from now on"}
+  ]
+ },
+ {
+  "id": "n_964ca00d6ed6",
+  "text": "Hi! Can you explain the difference between formal and informal logic? Appreciate it!",
+  "evidence": []
+ },
+ {
+  "id": "t_cbdbd4d71592",
+  "text": "Next, I would like to write to the city museum to ask about volunteering as a weekend docent. Could you help me draft that email? Please use no exclamation marks in anything you write for me.",
+  "evidence": [{"value": "use no exclamation marks", "scope": "in anything you write for me", "duration": ""}]
+ },
+ {
+  "id": "t_eb263f35b620",
+  "text": "what causes inflation? always keep the explanations casual",
+  "evidence": [{"value": "casual", "scope": "the explanations", "duration": "always"}]
+ },
+ {
+  "id": "t_728af3c6ac51",
+  "text": "I should now like to write to the journal office regarding the status of the manuscript I submitted in March. Could you help me draft that email? From here on out, please format any emails you draft for me as bullet points, and keep any tutoring explanations formal in tone.",
+  "evidence": [
+   {"value": "as bullet points", "scope": "any emails you draft for me", "duration": "From here on out"},
+   {"value": "formal in tone", "scope": "any tutoring explanations", "duration": "From here on out"}
+  ]
+ }
+]

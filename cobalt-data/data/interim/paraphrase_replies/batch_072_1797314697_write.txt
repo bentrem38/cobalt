@@ -1,0 +1,108 @@
+[
+ {
+  "id": "t_90f2f6401eeb",
+  "text": "I'm prepping for my qualifying exams in sociology and keep coming back here to talk through theory readings before my committee meets. Going forward, when you're explaining concepts to me in these study sessions, please write in flowing sentences instead of lists.",
+  "evidence": [
+   {"value": "write in flowing sentences instead of lists", "scope": "when you're explaining concepts to me in these study sessions", "duration": "Going forward"}
+  ]
+ },
+ {
+  "id": "t_0026d17bf0f8",
+  "text": "Good afternoon. I am helping my two young children with their arithmetic and early algebra homework, and I would be grateful for your assistance. Going forward, in your tutoring explanations, please write any mathematics in LaTeX and keep your answers short.",
+  "evidence": [
+   {"value": "write any mathematics in LaTeX", "scope": "in your tutoring explanations", "duration": "Going forward"},
+   {"value": "keep your answers short", "scope": "in your tutoring explanations", "duration": "Going forward"}
+  ]
+ },
+ {
+  "id": "n_906fcbda6f84",
+  "text": "Next one, my cousin's bistro menu blurb: \"Our house-made gnocchi tossed in brown butter with sage, toasted walnuts and shaved parmesan.\" Edit pls.",
+  "evidence": []
+ },
+ {
+  "id": "t_11a0057b94ed",
+  "text": "I've started learning Spanish during my lunch breaks at the lab. When you tutor me I like short answers, but this time please go into detail: when do I use the subjunctive instead of the indicative?",
+  "evidence": [
+   {"value": "short answers", "scope": "When you tutor me", "duration": ""},
+   {"value": "go into detail", "scope": "", "duration": "this time"}
+  ]
+ },
+ {
+  "id": "t_73c268389876",
+  "text": "hey need to email my old professor asking for a recommendation letter, i run a small bakery now and its been like 6 yrs since her class. pls write this email as plain sentences, no bullet points, this time",
+  "evidence": [
+   {"value": "as plain sentences, no bullet points", "scope": "this email", "duration": "this time"}
+  ]
+ },
+ {
+  "id": "n_6c6110e313fa",
+  "text": "Something a patron asked at the reference desk this morning has been nagging at me, and I realize I'm drifting a little from where we were, but I'd really like to understand it properly before my shift ends, since I'd hate to give her half an answer next time. Can you explain the difference between formal and informal logic? Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "t_36775a611069",
+  "text": "I'm studying abroad this year and will be asking you for help with all kinds of things, including emails to my professors. For everything I ask, please give me detailed answers.",
+  "evidence": [
+   {"value": "give me detailed answers", "scope": "For everything I ask", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_addf9b6c73f5",
+  "text": "Your edits are too small for me. This round, please make a complete new version of the whole label, and if you show any code example, use Python. Label: \"This vase is from Ming dynasty, was found in a river in 1952 and it have many blue flowers.\"",
+  "evidence": [
+   {"value": "use Python", "scope": "", "duration": "This round"},
+   {"value": "make a complete new version of the whole label", "scope": "", "duration": "This round"}
+  ]
+ },
+ {
+  "id": "t_6dec24d8f8d3",
+  "text": "I have another question for you concerning my economics course. Only for this request, I would be grateful if your reply were kept short.",
+  "evidence": [
+   {"value": "kept short", "scope": "", "duration": "Only for this request"}
+  ]
+ },
+ {
+  "id": "t_6c0656d636f5",
+  "text": "I'm learning basic statistics so I can read the polling data I cover at work with more confidence. Please always talk to me in a laid-back way when you're tutoring me.",
+  "evidence": [
+   {"value": "talk to me in a laid-back way", "scope": "when you're tutoring me", "duration": "always"}
+  ]
+}
+,
+ {
+  "id": "t_67bcfe7ba2e2",
+  "text": "i'm a realtor and my inbox is slammed with showings and offers rn. pls permanently stick to normal sentences, no lists",
+  "evidence": [
+   {"value": "stick to normal sentences, no lists", "scope": "", "duration": "permanently"}
+  ]
+ },
+ {
+  "id": "t_ce9c59f9cac7",
+  "text": "Make that bullet points, no emojis.",
+  "evidence": [
+   {"value": "bullet points", "scope": "", "duration": ""},
+   {"value": "no emojis", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_78ba09cb2514",
+  "text": "The emojis in your last reply distracted me. On this one, please leave them out when you answer this: how do climate feedback loops, like melting ice lowering albedo, make warming faster?",
+  "evidence": [
+   {"value": "leave them out", "scope": "when you answer this", "duration": "On this one"}
+  ]
+ },
+ {
+  "id": "t_cb587e891c72",
+  "text": "Not quite what I needed. Could you lay out your answer to this question as bullet points: when do I use usted versus tú, and how else do formal and casual registers differ in Spanish?",
+  "evidence": [
+   {"value": "as bullet points", "scope": "your answer to this question", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_e5268c7be768",
+  "text": "Your last answer was a list. Permanently, give me prose only, no lists. Edit this toast for my best friend's wedding: \"Mike, I've known you since we shared a dorm room, and I have never seen you as happy as you are with Priya today.\"",
+  "evidence": [
+   {"value": "give me prose only, no lists", "scope": "", "duration": "Permanently"}
+  ]
+ }
+]

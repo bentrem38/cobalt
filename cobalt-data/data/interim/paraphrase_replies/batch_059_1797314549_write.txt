@@ -1,0 +1,109 @@
+[
+ {
+  "id": "t_76691c562cdc",
+  "text": "Edit the first stanza of my poem. Right now I want a really thorough, in-depth response. Here it is: \"The vending machine hums at three a.m. / the parking lot sleeps under orange light / and I count the hours like loose coins.\"",
+  "evidence": [
+   {"value": "a really thorough, in-depth response", "scope": "", "duration": "Right now"}
+  ]
+ },
+ {
+  "id": "t_f12f6b6ca6f0",
+  "text": "Could you help me edit this announcement for the community bulletin at the grain co-op? \"Hay auction moves to Saturday 9 am at the Miller barn, bring your own bidder number.\" From this point on, please keep your replies short.",
+  "evidence": [
+   {"value": "keep your replies short", "scope": "", "duration": "From this point on"}
+  ]
+ },
+ {
+  "id": "t_e341d71b55f7",
+  "text": "When I ask you to edit my copy, give me a complete rewrite of the whole piece instead of light touch-ups. Client work is piling up and I don't have time to patch things line by line.",
+  "evidence": [
+   {"value": "give me a complete rewrite of the whole piece instead of light touch-ups", "scope": "When I ask you to edit my copy", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_91c587b4109a",
+  "text": "Next up is the summary from our project proposal, and I'd love some help editing it, though I'm not sure it's even clear to non-engineers: \"We will migrate the billing service to a queue-based architecture over two sprints, reducing failed payments.\" Also, separate from that, as a rule, whenever you're teaching me something or explaining a concept, finish with a question that checks I actually understood it.",
+  "evidence": [
+   {"value": "finish with a question that checks I actually understood it", "scope": "whenever you're teaching me something or explaining a concept", "duration": "as a rule"}
+  ]
+ },
+ {
+  "id": "t_3a498ac50e1a",
+  "text": "I'm cramming for my macro midterm this week. Keep emojis out of any emails you draft for me.",
+  "evidence": [
+   {"value": "Keep emojis out", "scope": "any emails you draft for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_dd98d89ee906",
+  "text": "Please help me with one paragraph for my college application essay: \"I have teach piano for six years, and my students show me that patience is a music.\" Also, by default, when I ask you to edit my writing, you give me a complete new version, not small corrections.",
+  "evidence": [
+   {"value": "you give me a complete new version, not small corrections", "scope": "when I ask you to edit my writing", "duration": "by default"}
+  ]
+ },
+ {
+  "id": "t_ad8aadba6510",
+  "text": "I'm a journalist on a tight deadline this week and have been going back and forth with a lot of sources and editors. Starting today, please bold the key terms and keep everything in connected sentences with no lists.",
+  "evidence": [
+   {"value": "bold the key terms", "scope": "", "duration": "Starting today"},
+   {"value": "keep everything in connected sentences with no lists", "scope": "", "duration": "Starting today"}
+  ]
+ },
+ {
+  "id": "t_3986e9119cfc",
+  "text": "btw new plan: for any editing i ask u for, redo the whole thing from scratch pls",
+  "evidence": [
+   {"value": "redo the whole thing from scratch", "scope": "for any editing i ask u for", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_a2359abdf1a1",
+  "text": "Too long. Redo the email to Halvorsen Tools about invoice #2214, shorter.",
+  "evidence": [
+   {"value": "shorter", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_797444794347",
+  "text": "Edit this recipe intro: \"This grandma-style lemon bar recipe is super easy and everyone loves it.\" Permanently, treat any editing I send you as a full redo of the entire piece.",
+  "evidence": [
+   {"value": "treat any editing I send you as a full redo of the entire piece", "scope": "any editing I send you", "duration": "Permanently"}
+  ]
+ },
+ {
+  "id": "t_245923852182",
+  "text": "Back to my profile summary for the nursing job page, here's my draft: \"Registered nurse with eight years in pediatrics, I love working with families and calm scared kids.\" Could you edit it for me? And in the future, when you help me edit things, I'd like your feedback laid out as bullet points, but only here, for this one, please give me ordinary prose with no lists, since I'm reading between snack time and nap time and a wall of fragments won't work right now.",
+  "evidence": [
+   {"value": "I'd like your feedback laid out as bullet points", "scope": "when you help me edit things", "duration": "in the future"},
+   {"value": "please give me ordinary prose with no lists", "scope": "", "duration": "only here"}
+  ]
+ },
+ {
+  "id": "t_f46e3a4c772d",
+  "text": "I take that back; please disregard what I asked earlier. When you help me edit, I would always like comments only, with my own wording left as it is. Here is the flyer line for our volunteer drive: \"Join us Saturday at 9 a.m. to help sort donations at the Eastside Food Pantry.\" Could you review it accordingly?",
+  "evidence": [
+   {"value": "comments only, with my own wording left as it is", "scope": "When you help me edit", "duration": "always", "update": "I take that back"}
+  ]
+ },
+ {
+  "id": "t_34f6a33e3431",
+  "text": "Bold the key terms, no lists, on this one. Now edit my Lisbon paragraph: \"We wandered Alfama's steep alleys until sunset, then ate custard tarts at a tiny cafe.\"",
+  "evidence": [
+   {"value": "Bold the key terms", "scope": "", "duration": "on this one"},
+   {"value": "no lists", "scope": "", "duration": "on this one"}
+  ]
+ },
+ {
+  "id": "n_00d94739a3d1",
+  "text": "Hello, I am retiree and now I study Spanish, and in my lesson book there is a text about \"la inflación\". Can you explain me what cause inflation?",
+  "evidence": []
+ },
+ {
+  "id": "t_05ced498bcc5",
+  "text": "I need to write to my landlord, Señor Ortega, because my rent will be a few days late this month (the pension deposit got delayed), so could you draft that email for me? And, while I think of it, from here on out I'd like all your answers to be brief, whatever I ask you, and when I ask you to look over my own writing, just leave comments and keep my wording as it is.",
+  "evidence": [
+   {"value": "I'd like all your answers to be brief", "scope": "whatever I ask you", "duration": "from here on out"},
+   {"value": "just leave comments and keep my wording as it is", "scope": "when I ask you to look over my own writing", "duration": "from here on out"}
+  ]
+ }
+]

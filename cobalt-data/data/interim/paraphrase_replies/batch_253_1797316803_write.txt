@@ -1,0 +1,104 @@
+[
+ {
+  "id": "t_5bcb4d1cd730",
+  "text": "starting today pls keep ur answers short whenever ur helping me edit stuff. my lab report conclusion on enzyme activity is a mess: \"So in conclusion the enzyme worked better at 37 degrees which proves that heat is good for it.\" can u fix it up?",
+  "evidence": [
+   {"value": "keep ur answers short", "scope": "whenever ur helping me edit stuff", "duration": "starting today"}
+  ]
+ },
+ {
+  "id": "n_93168afe0882",
+  "text": "need to tell the recruiter at Brightwell Analytics that im turning down their offer, i took a different job last week. can u help me write that email? want to stay on good terms w them",
+  "evidence": []
+ },
+ {
+  "id": "t_539d3aa912a4",
+  "text": "How are emoji encoded in Unicode? Detailed answer for now.",
+  "evidence": [
+   {"value": "Detailed answer", "scope": "", "duration": "for now"}
+  ]
+ },
+ {
+  "id": "t_9cf506391f31",
+  "text": "that cleared up common denominators, thx. what about 1/4 + 3/8 tho, does the same trick work? also correction: as a rule, for editing my writing just leave comments and keep my wording as is.",
+  "evidence": [
+   {"value": "just leave comments and keep my wording as is", "scope": "for editing my writing", "duration": "as a rule", "update": "correction"}
+  ]
+ },
+ {
+  "id": "t_0705e00b9a2d",
+  "text": "That reads well, and I only have a few minutes between lunch and dinner service, since two of my servers called out today. From today onward, please put the key terms in bold.",
+  "evidence": [
+   {"value": "put the key terms in bold", "scope": "", "duration": "From today onward"}
+  ]
+ },
+ {
+  "id": "t_9bbd98d79ede",
+  "text": "I'm an exchange student from Seoul and I finished my first semester here, and I really liked Professor Alvarez's course on genomics. Can you help me write an email asking if I can join her lab next term? Please give an example first.",
+  "evidence": [
+   {"value": "give an example first", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_0f7b23a78e86",
+  "text": "for all future requests, short answers when ur teaching me stuff pls. but on this one gimme a detailed walkthrough, i never really got p-values and hypothesis testing back in my engineering days",
+  "evidence": [
+   {"value": "short answers", "scope": "when ur teaching me stuff", "duration": "for all future requests"},
+   {"value": "a detailed walkthrough", "scope": "", "duration": "on this one"}
+  ]
+ },
+ {
+  "id": "t_10c946932ac1",
+  "text": "I'm going through my grandson's algebra homework with you tonight. Just this once, please leave out any emojis.",
+  "evidence": [
+   {"value": "leave out any emojis", "scope": "", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "t_8bd3a4116cf8",
+  "text": "So I'm on a layover in Denver with a very sad airport coffee, and I've been trying to switch careers to a cafe job for a while now, anyway here's the paragraph from my cover letter: \"I have spent six years serving hundreds of passengers a day, so a busy cafe counter feels natural to me.\" Could you polish it? And right now, please don't put any emojis in what you send back for this paragraph.",
+  "evidence": [
+   {"value": "don't put any emojis", "scope": "for this paragraph", "duration": "right now"}
+  ]
+ },
+ {
+  "id": "t_133789d901d4",
+  "text": "I would be grateful for your help drafting an email to my landlord explaining that my rent will arrive three days late because my scholarship disbursement was delayed. For editing requests, please provide comments only and keep my wording unchanged.",
+  "evidence": [
+   {"value": "provide comments only and keep my wording unchanged", "scope": "For editing requests", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_8bfc97eae7a2",
+  "text": "My cousin Priya and I want to get our grandmother a $120 tablet for her birthday, and I'm in clinicals all week so I can barely check my phone. Could you help me write her an email proposing we split the cost 50/50?",
+  "evidence": []
+ },
+ {
+  "id": "n_aff648e72c94",
+  "text": "I've been fiddling with the heading for my term paper. Can you check if this title works: “Not Everywhere, Not Forever: Scoped Preference Memory”",
+  "evidence": []
+ },
+ {
+  "id": "t_5811ca773f86",
+  "text": "Explain when to use the Spanish subjunctive. No emojis in any tutoring explanation.",
+  "evidence": [
+   {"value": "No emojis", "scope": "in any tutoring explanation", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_14bcd149e9be",
+  "text": "I would like to request your assistance with an email to Riverside Veterinary Clinic, asking to move my dog's appointment from Tuesday to Thursday morning. Please always keep any email you write for me short. For the moment, however, I would like you to go into considerable detail.",
+  "evidence": [
+   {"value": "short", "scope": "any email you write for me", "duration": "always"},
+   {"value": "go into considerable detail", "scope": "", "duration": "For the moment"}
+  ]
+ },
+ {
+  "id": "t_80d178b881fe",
+  "text": "I run a small pastry shop and a customer wrote in upset that her wedding cake arrived late, so I drafted a reply: \"We are sorry your cake came late. It was our mistake and we will make it right.\" Can you edit it for me? Also, I like a formal tone in everything you do for me, though for editing jobs keep it casual.",
+  "evidence": [
+   {"value": "a formal tone", "scope": "in everything you do for me", "duration": ""},
+   {"value": "keep it casual", "scope": "for editing jobs", "duration": ""}
+  ]
+ }
+]

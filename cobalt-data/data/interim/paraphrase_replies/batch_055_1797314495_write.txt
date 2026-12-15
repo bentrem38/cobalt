@@ -1,0 +1,106 @@
+[
+ {
+  "id": "t_d8d89e3509e8",
+  "text": "Good afternoon. For any request I bring to you, I would appreciate a thorough, in-depth answer; however, when you draft an email for me, please keep it brief. At present I need to ask a colleague at the county family services office to cover my Thursday evening shift, as I must attend a court hearing with a client.",
+  "evidence": [
+   {"value": "a thorough, in-depth answer", "scope": "any request I bring to you", "duration": ""},
+   {"value": "please keep it brief", "scope": "when you draft an email for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_300be8c20ae0",
+  "text": "From this point on, throw some emojis in when you edit my shop copy.",
+  "evidence": [
+   {"value": "throw some emojis in", "scope": "when you edit my shop copy", "duration": "From this point on"}
+  ]
+ },
+ {
+  "id": "t_032147b30c2d",
+  "text": "From now on, please mention the sources you draw on. Could you walk me through the steps of the scientific method? I work in a lab and want to be sure I can explain it properly to a new intern.",
+  "evidence": [
+   {"value": "please mention the sources you draw on", "scope": "", "duration": "From now on"}
+  ]
+ },
+ {
+  "id": "t_531d374cd6f4",
+  "text": "Hmm, on second thought, as a rule I'd like you to go deep when you tutor me: thorough, in-depth explanations with all the context, though I realize that's a lot to ask. Anyway, take the Harlem Renaissance: what made it flourish in Harlem in the 1920s, and who were the key figures? I'm pulling together a brief on arts funding and need to understand the backdrop.",
+  "evidence": [
+   {"value": "thorough, in-depth explanations with all the context", "scope": "when you tutor me", "duration": "as a rule", "update": "on second thought"}
+  ]
+ },
+ {
+  "id": "t_11e9896e0e97",
+  "text": "For all future requests to edit my writing, give comments only and keep my wording. Start with my personal statement opening: “I built my first company at nineteen from a dorm room, and I have been learning from failure ever since.”",
+  "evidence": [
+   {"value": "give comments only and keep my wording", "scope": "requests to edit my writing", "duration": "For all future requests"}
+  ]
+ },
+ {
+  "id": "t_b5c08cdc4b80",
+  "text": "In the future, please don't use any emojis. I'm studying for my recurrent safety exam this weekend, so I will have more questions for you.",
+  "evidence": [
+   {"value": "please don't use any emojis", "scope": "", "duration": "In the future"}
+  ]
+ },
+ {
+  "id": "n_ac9e3277dd4e",
+  "text": "Hey, can you check the spelling in this line: “We recieved detailed feedback from the reviewers.”",
+  "evidence": []
+ },
+ {
+  "id": "t_5fa29e1a8035",
+  "text": "Not quite. From this point on, when you edit my writing, give comments only and keep my wording. For this one, though, redo the entire blurb yourself: “Join us Saturday at 7 a.m. in the lab parking lot for our weekly 5K, all paces welcome.”",
+  "evidence": [
+   {"value": "give comments only and keep my wording", "scope": "when you edit my writing", "duration": "From this point on"},
+   {"value": "redo the entire blurb yourself", "scope": "", "duration": "For this one"}
+  ]
+ },
+ {
+  "id": "n_332f89d2bb0d",
+  "text": "Hello again. Does this abstract sentence make sense: “We rewrite user preferences as named concepts.” Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "t_d34843e2a166",
+  "text": "I'm a project manager who sends a lot of status emails to stakeholders, and starting today, whenever you edit my emails, I'd like you to redo them completely and open with a summary of what you changed.",
+  "evidence": [
+   {"value": "redo them completely", "scope": "whenever you edit my emails", "duration": "starting today"},
+   {"value": "open with a summary of what you changed", "scope": "whenever you edit my emails", "duration": "starting today"}
+  ]
+ },
+ {
+  "id": "t_07109f9aaad9",
+  "text": "So I'm studying for my macro midterm and, honestly, I'm not sure this will matter to you at all, but in the future could you sprinkle a few emojis into your replies? It would make the late-night study sessions feel a bit more fun, and I'd really appreciate it.",
+  "evidence": [
+   {"value": "sprinkle a few emojis into your replies", "scope": "", "duration": "in the future"}
+  ]
+ },
+ {
+  "id": "t_1276db4f2221",
+  "text": "Letter to the editor on school funding. Comments only, keep my wording, on this draft for now: “Our local schools have gone three years without new textbooks while the county approves another parking garage.”",
+  "evidence": [
+   {"value": "Comments only, keep my wording", "scope": "this draft", "duration": "for now"}
+  ]
+ },
+ {
+  "id": "t_8bc6e4201e75",
+  "text": "pls write my emails in normal flowing sentences, no bullet points or lists. i send tons of them to vendors for the restaurant",
+  "evidence": [
+   {"value": "in normal flowing sentences, no bullet points or lists", "scope": "write my emails", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_fa836582a38f",
+  "text": "Not quite what I had in mind. I own a bakery and my coworker keeps overwriting cells in our shared ordering spreadsheet, so I need to email her about it. Make it plain sentences with no lists.",
+  "evidence": [
+   {"value": "plain sentences with no lists", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_f3353ee99852",
+  "text": "I've got a whole pile of listing descriptions to get through this week and, starting today, I'd really prefer that you only leave comments and keep my wording as it is, if that's not too much trouble.",
+  "evidence": [
+   {"value": "only leave comments and keep my wording as it is", "scope": "", "duration": "starting today"}
+  ]
+ }
+]

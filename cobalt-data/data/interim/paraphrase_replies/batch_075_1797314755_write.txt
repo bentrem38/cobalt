@@ -1,0 +1,111 @@
+[
+ {
+  "id": "t_4e7872f768fb",
+  "text": "That felt a bit thin for what I need. Just for today, please keep emojis out of this edit and make your feedback on this paragraph detailed. Here is the paragraph again: \"Lisbon rewards anyone willing to climb. The trams rattle up the hills of Alfama, and every corner opens onto a view of red roofs and the river.\"",
+  "evidence": [
+   {"value": "keep emojis out of this edit", "scope": "this edit", "duration": "Just for today"},
+   {"value": "make your feedback on this paragraph detailed", "scope": "this paragraph", "duration": "Just for today"}
+  ]
+ },
+ {
+  "id": "t_c9e104ac9b5b",
+  "text": "Editing my case-conference notes right now. Moving forward, bullet points for any emails you write me.",
+  "evidence": [
+   {"value": "bullet points", "scope": "any emails you write me", "duration": "Moving forward"}
+  ]
+ },
+ {
+  "id": "t_979764faeb45",
+  "text": "I would be grateful if you could draft an email to the event organizer, Ms. Alvarez, requesting a refund for the 12 tickets I purchased for the 14 June charity gala, which has since been postponed. The total came to 1,800 dollars. From now on, in everything you write for me, please use digits for numbers and maintain a formal tone.",
+  "evidence": [
+   {"value": "use digits for numbers", "scope": "in everything you write for me", "duration": "From now on"},
+   {"value": "maintain a formal tone", "scope": "in everything you write for me", "duration": "From now on"}
+  ]
+ },
+ {
+  "id": "t_59b2097f89c7",
+  "text": "I need to send this to a vendor before our month-end close, and I've already fiddled with it twice without it sounding right. Please redo the whole thing from the ground up: \"I am writing to complain about the invoice you sent on March 3. The amount is wrong and nobody has called me back.\"",
+  "evidence": [
+   {"value": "redo the whole thing from the ground up", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_39c64771deb0",
+  "text": "Your last answer about stars was interesting, but I still not understand. What is a black hole exactly? Also, for every email you write for me, please use formal tone, because I write to my suppliers.",
+  "evidence": [
+   {"value": "use formal tone", "scope": "for every email you write for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_d88b3dc1b3c4",
+  "text": "Never mind my earlier request. From here on out, please use no emojis at all. I would be grateful if you could now edit this paragraph from my op-ed on bike lanes: \"Our city has added 40 miles of bike lanes, yet the downtown core remains unsafe for cyclists. Painted lines alone will not protect anyone.\"",
+  "evidence": [
+   {"value": "use no emojis at all", "scope": "", "duration": "From here on out", "update": "Never mind my earlier request"}
+  ]
+ },
+ {
+  "id": "t_8eb4c49c466a",
+  "text": "I am revising a batch of client newsletters this afternoon. Kindly include a few emojis in everything you write for me, and when I send you anything to edit, please give it a complete rewrite.",
+  "evidence": [
+   {"value": "include a few emojis", "scope": "in everything you write for me", "duration": ""},
+   {"value": "give it a complete rewrite", "scope": "when I send you anything to edit", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_5fa55d447903",
+  "text": "Next up is the text for the exhibit catalog. From now on, on editing jobs, write any code examples in Python and do a full rewrite every time.",
+  "evidence": [
+   {"value": "write any code examples in Python", "scope": "on editing jobs", "duration": "From now on"},
+   {"value": "do a full rewrite every time", "scope": "on editing jobs", "duration": "From now on"}
+  ]
+ },
+ {
+  "id": "t_9caac07fe599",
+  "text": "I write blog about my holiday in Lisbon. For this one, please rewrite everything completely. Here is the paragraph: \"We walk many hours in Lisbon and the food was very good. The hills is hard for my knees but the view is worth.\"",
+  "evidence": [
+   {"value": "rewrite everything completely", "scope": "", "duration": "For this one"}
+  ]
+ },
+ {
+  "id": "t_f87ed0aed1d9",
+  "text": "pls help me edit this thesis abstract, my sister's a climate scientist and asked the 'writer in the family' to look it over lol: \"Urban heat islands raise night temperatures in dense cities by several degrees. We measured surface temperature across 30 neighborhoods and found that tree cover explained most of the variation.\" for this abstract, plain sentences not bullets and keep it short",
+  "evidence": [
+   {"value": "plain sentences not bullets", "scope": "for this abstract", "duration": ""},
+   {"value": "keep it short", "scope": "for this abstract", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_318cddec6f0b",
+  "text": "I've got another piece for you, and I'm a bit embarrassed because I know I keep sending these in between my patients, but here's the opening of my short story: \"The clinic smelled of eucalyptus and old rubber, and Marta had already decided she would not cry today. Her mother's chart sat unopened on the counter.\" Could you help me edit it? Oh, and I keep asking you to teach me writing concepts like pacing and point of view, so from here on out when you're teaching me something like that, I'd like flowing prose, not lists.",
+  "evidence": [
+   {"value": "flowing prose, not lists", "scope": "when you're teaching me something like that", "duration": "from here on out"}
+  ]
+ },
+ {
+  "id": "t_f9e09d73dde6",
+  "text": "On second thought, and I know it's a strange thing to say in a first message before we've even started, from today onward I want a complete rewrite. I've been going back and forth on this since the crew meeting this morning, and I'd rather settle it now.",
+  "evidence": [
+   {"value": "I want a complete rewrite", "scope": "", "duration": "from today onward", "update": "On second thought"}
+  ]
+ },
+ {
+  "id": "n_3feec8aa9ef7",
+  "text": "Going back to what we sorted out about her methods section, I'm a policy researcher so enzymes are well outside my wheelhouse, but my daughter asked me to help with the conclusion of her lab report, and I'd like to be useful without butchering the science. Could you help me edit it? It says: \"Enzyme activity increased as temperature rose to 37°C and then dropped sharply at 60°C, which suggests the enzyme denatured.\"",
+  "evidence": []
+ },
+ {
+  "id": "t_5e59d8296359",
+  "text": "From this point on, when you explain things, keep it casual and use bullet points. Why does bread dough rise?",
+  "evidence": [
+   {"value": "keep it casual", "scope": "when you explain things", "duration": "From this point on"},
+   {"value": "use bullet points", "scope": "when you explain things", "duration": "From this point on"}
+  ]
+ },
+ {
+  "id": "t_f04afd623cdf",
+  "text": "Good, I will send this to the new employees on Monday. Always end with a question that checks if this is what I need.",
+  "evidence": [
+   {"value": "end with a question that checks if this is what I need", "scope": "", "duration": "Always"}
+  ]
+ }
+]

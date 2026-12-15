@@ -1,0 +1,109 @@
+[
+ {
+  "id": "t_61e661b7dfc2",
+  "text": "By default, whenever I send you drafts to edit, I would appreciate a complete rewrite of the whole passage in an easygoing, conversational voice. I run a small startup and mostly polish our launch announcements.",
+  "evidence": [
+   {"value": "a complete rewrite of the whole passage", "scope": "whenever I send you drafts to edit", "duration": "By default"},
+   {"value": "in an easygoing, conversational voice", "scope": "whenever I send you drafts to edit", "duration": "By default"}
+  ]
+ },
+ {
+  "id": "t_e2dfd8087c33",
+  "text": "I'm studying for my airline's recurrent safety exam in between flights, and my layover notes are a mess. When you teach me study material, please use bullet points and open with a summary.",
+  "evidence": [
+   {"value": "use bullet points", "scope": "When you teach me study material", "duration": ""},
+   {"value": "open with a summary", "scope": "When you teach me study material", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_beb75c94015a",
+  "text": "That draft still reads like a pharmacy journal, and the clinic board I'm presenting to has no clinical training. Only for this request, please edit the summary below using everyday words that anyone could follow: \"We propose a pharmacist-led medication reconciliation workflow to reduce adverse drug events during transitions of care.\"",
+  "evidence": [
+   {"value": "using everyday words that anyone could follow", "scope": "the summary below", "duration": "Only for this request"}
+  ]
+ },
+ {
+  "id": "t_6f65f6248407",
+  "text": "That was a bit chatty for what I need. When you're teaching me music theory for my choir's sight-reading practice, please use a more formal register.",
+  "evidence": [
+   {"value": "use a more formal register", "scope": "When you're teaching me music theory", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_5504900d68d4",
+  "text": "I'm pitching a drone startup next week and an investor's question about aerodynamics tripped me up. Going back to that topic, how do airplane wings actually create lift?",
+  "evidence": []
+ },
+ {
+  "id": "t_167ed9ce97d9",
+  "text": "That made sense, thank you. For all future requests, please sprinkle in a few emojis.",
+  "evidence": [
+   {"value": "please sprinkle in a few emojis", "scope": "", "duration": "For all future requests"}
+  ]
+ },
+ {
+  "id": "t_cedc48107d97",
+  "text": "I take that back about letting you change my sentences directly. When you edit my writing, please only leave comments and keep my own wording as it is. Here is the intro to my grandmother's lemon bar recipe: \"These lemon bars are my grandmother's, and she made them every Sunday. They are tart, sweet and a little bit buttery.\"",
+  "evidence": [
+   {"value": "only leave comments and keep my own wording as it is", "scope": "When you edit my writing", "duration": "", "update": "I take that back"}
+  ]
+ },
+ {
+  "id": "t_a402f777cbc4",
+  "text": "Next one is my bio for the conference program. When you edit things for me, please make tone casual and change any units to metric. Here is the draft: \"I am a piano instructor with 15 years of teaching, and my studio is 2 miles from the university campus.\"",
+  "evidence": [
+   {"value": "make tone casual", "scope": "When you edit things for me", "duration": ""},
+   {"value": "change any units to metric", "scope": "When you edit things for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_d44e072afa45",
+  "text": "Kindly help me edit one step from an assembly manual for our choir risers. Whenever you edit text for me, I would be grateful if you could present the result as bullet points. The step reads: \"Attach the side rail to the frame using four bolts, then tighten them until firm and check that the rail does not wobble.\"",
+  "evidence": [
+   {"value": "present the result as bullet points", "scope": "Whenever you edit text for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_ff7702eefc0a",
+  "text": "Can you edit this lede for our company newsletter: \"Crews finished the Elm Street bridge deck two weeks ahead of schedule on Tuesday.\" Also, moving forward, I'd like you to go into more detail.",
+  "evidence": [
+   {"value": "I'd like you to go into more detail", "scope": "", "duration": "moving forward"}
+  ]
+ },
+ {
+  "id": "t_91a948b1b16a",
+  "text": "Put everything you give me in bullet points, for good. I'm juggling emails to my clinical placement supervisors.",
+  "evidence": [
+   {"value": "in bullet points", "scope": "everything you give me", "duration": "for good"}
+  ]
+ },
+ {
+  "id": "t_296b1ecada30",
+  "text": "Good evening. When you edit my writing, kindly include some emojis. I manage a restaurant and mostly polish menu blurbs and staff notices.",
+  "evidence": [
+   {"value": "kindly include some emojis", "scope": "When you edit my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_89fd861de990",
+  "text": "I appreciate the explanation, and I know I may be picky since I'm on deadline for a piece about city budgets and have been staring at my screen far too long, but that came out a little breezy for me, so for this particular one could you redo it in a more formal tone?",
+  "evidence": [
+   {"value": "a more formal tone", "scope": "", "duration": "for this particular one"}
+  ]
+ },
+ {
+  "id": "t_593251c2fe57",
+  "text": "I'm working on a handout about the Reconstruction era for my students. When you edit my writing, please respond in flowing prose, with no lists.",
+  "evidence": [
+   {"value": "respond in flowing prose, with no lists", "scope": "When you edit my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_6779af538d31",
+  "text": "can u help me edit this announcement for the community bulletin? moving forward id like bullets for everything u write me, but only for this request pls do it as normal prose, no lists. draft: \"Piano recital this Saturday at 4pm in the church hall, everyone is welcome and refreshments will be served.\"",
+  "evidence": [
+   {"value": "id like bullets", "scope": "for everything u write me", "duration": "moving forward"},
+   {"value": "do it as normal prose, no lists", "scope": "", "duration": "only for this request"}
+  ]
+ }
+]

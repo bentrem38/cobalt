@@ -1,0 +1,164 @@
+[
+  {
+    "id": "t_0e80e784076b",
+    "text": "I'm getting ready for a round of investor meetings, so I'm using these chats to brush up on unit economics and cap tables, and I know I tend to ramble about it, but whatever topic we end up covering together, please keep the language formal in every explanation and answer you give me.",
+    "evidence": [
+      {
+        "value": "keep the language formal",
+        "scope": "in every explanation and answer you give me",
+        "duration": ""
+      }
+    ]
+  },
+  {
+    "id": "t_2ebcc3814628",
+    "text": "For this one, please write all numbers as digits instead of spelling them out. It's for our new-hire onboarding checklist.",
+    "evidence": [
+      {
+        "value": "write all numbers as digits instead of spelling them out",
+        "scope": "",
+        "duration": "For this one"
+      }
+    ]
+  },
+  {
+    "id": "t_56d229958380",
+    "text": "Use a few emojis, permanently. Working on a crew briefing sheet.",
+    "evidence": [
+      {
+        "value": "Use a few emojis",
+        "scope": "",
+        "duration": "permanently"
+      }
+    ]
+  },
+  {
+    "id": "t_6344699a6bb7",
+    "text": "Correction: as a rule I want metric units, not miles or feet. I'm an economics major writing this poem for an elective and it's due Friday, so can you help me edit the first stanza? \"I walked ten miles beside the grey sea, / my father's boots too heavy for my feet.\"",
+    "evidence": [
+      {
+        "value": "I want metric units, not miles or feet",
+        "scope": "",
+        "duration": "as a rule"
+      }
+    ]
+  },
+  {
+    "id": "n_aeb79a49b72a",
+    "text": "We're doing a little get-together for our lab manager next week and I've been buried in reagent orders all day, so my brain is mush. Quick question: Can you write an email to the caterer confirming the casual buffet for 40 people? Appreciate it!",
+    "evidence": []
+  },
+  {
+    "id": "n_f19f3b7c43ee",
+    "text": "back to the eulogy for my grandpa, can u help me edit this opening line? \"Grandpa Walt taught me that history is just the stories people forgot to keep telling.\"",
+    "evidence": []
+  },
+  {
+    "id": "t_0d83ec28e39c",
+    "text": "Permanently: short answers for editing requests. This time detailed, pls. Edit this grant abstract: \"Coral reefs recovery after bleaching is studied in 12 sites, we measure growth.\"",
+    "evidence": [
+      {
+        "value": "short answers",
+        "scope": "for editing requests",
+        "duration": "Permanently"
+      },
+      {
+        "value": "detailed",
+        "scope": "",
+        "duration": "This time"
+      }
+    ]
+  },
+  {
+    "id": "n_b974b676af51",
+    "text": "My cousin's wedding is in three weeks and I need to move my suit fitting at the rental shop from Saturday at 2pm to Sunday afternoon. Could you draft an email to the formal-wear rental shop asking about that?",
+    "evidence": []
+  },
+  {
+    "id": "t_986c4e30879a",
+    "text": "Good afternoon. I volunteer at a local museum and correspond with donors by email. I would appreciate it if you would not include any emojis in any email you help me with.",
+    "evidence": [
+      {
+        "value": "not include any emojis",
+        "scope": "in any email you help me with",
+        "duration": ""
+      }
+    ]
+  },
+  {
+    "id": "n_17c927a77e9a",
+    "text": "Sorry for sending these in scattered pieces, I'm juggling a grant resubmission and reviewer comments at the same time, but here's the next one. Hi! Please fix the citation format here: “As shown by (Lee 2020) the effect is small.” Appreciate it!",
+    "evidence": []
+  },
+  {
+    "id": "t_5a891b6a2b16",
+    "text": "I'm a project manager taking an evening poetry class and I have a quiz on Thursday. How is a Shakespearean sonnet structured? Also, in emails you write for me, please include some emojis, and when you teach me things, give me thorough detail.",
+    "evidence": [
+      {
+        "value": "please include some emojis",
+        "scope": "in emails you write for me",
+        "duration": ""
+      },
+      {
+        "value": "give me thorough detail",
+        "scope": "when you teach me things",
+        "duration": ""
+      }
+    ]
+  },
+  {
+    "id": "t_2139cdf178c7",
+    "text": "I'm procrastinating on my dissertation by writing a food blog, and I know that's a tangent, but could you help me edit this recipe intro? \"My grandmother's lentil soup was never written down, so here is my best guess at it.\" Also, for everything we do together, please put your answers in bullet points, and when you write emails for me, please make them detailed (I always worry I under-explain in emails).",
+    "evidence": [
+      {
+        "value": "put your answers in bullet points",
+        "scope": "for everything we do together",
+        "duration": ""
+      },
+      {
+        "value": "make them detailed",
+        "scope": "when you write emails for me",
+        "duration": ""
+      }
+    ]
+  },
+  {
+    "id": "t_0bffc0f73e2a",
+    "text": "Draft an email to my team about Dana's farewell lunch on Friday. Detailed answers on everything, but short for the moment.",
+    "evidence": [
+      {
+        "value": "Detailed answers",
+        "scope": "on everything",
+        "duration": ""
+      },
+      {
+        "value": "short",
+        "scope": "",
+        "duration": "for the moment"
+      }
+    ]
+  },
+  {
+    "id": "t_9eaeb9884968",
+    "text": "doing a color theory crash course this week lol. i take that back, when u explain stuff to me pls start with a summary first",
+    "evidence": [
+      {
+        "value": "start with a summary first",
+        "scope": "when u explain stuff to me",
+        "duration": "",
+        "update": "i take that back"
+      }
+    ]
+  },
+  {
+    "id": "t_fbef4d50b688",
+    "text": "Just comments, leave my wording alone, for good.",
+    "evidence": [
+      {
+        "value": "Just comments, leave my wording alone",
+        "scope": "",
+        "duration": "for good"
+      }
+    ]
+  }
+]

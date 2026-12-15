@@ -1,0 +1,103 @@
+[
+ {
+  "id": "t_80d48b04c349",
+  "text": "I sing in a choir and now I try to learn programming in the evenings. Can you explain me recursion, when a function calls itself? From this point on, please end with a question that check if I understand.",
+  "evidence": [
+   {"value": "end with a question that check if I understand", "scope": "", "duration": "From this point on"}
+  ]
+ },
+ {
+  "id": "t_35e4d74e7b78",
+  "text": "Use a formal tone every time. I'm cleaning up the freezer-log SOPs in our lab today.",
+  "evidence": [
+   {"value": "Use a formal tone", "scope": "", "duration": "every time"}
+  ]
+ },
+ {
+  "id": "t_1aa1d5d1f29f",
+  "text": "Correction: in the future, give me the emails you draft for patient follow-ups as bullet points.",
+  "evidence": [
+   {"value": "as bullet points", "scope": "the emails you draft for patient follow-ups", "duration": "in the future", "update": "Correction"}
+  ]
+ },
+ {
+  "id": "n_98c43063319b",
+  "text": "Now I have another thing, the letter to the editor about school funding for my local newspaper. Can you help me edit it? This is what I wrote: \"Our school get less money every year, and the students is paying for this.\"",
+  "evidence": []
+ },
+ {
+  "id": "t_7010883d73cc",
+  "text": "I'm a pharmacist who just opened a small Etsy shop selling hand-poured soy candles on the side, and I want the listing ready before launch on Friday. For now, I want this one redone completely from scratch: \"Hand poured soy candles made in small batches. Scents include lavender and cedar.\"",
+  "evidence": [
+   {"value": "redone completely from scratch", "scope": "this one", "duration": "For now"}
+  ]
+ },
+ {
+  "id": "n_b5588972fed2",
+  "text": "Next thing: I retired last year and I'm learning Spanish at the community center, which also hosts the bullet journal workshop I'm curious about. Draft an email asking if the bullet journal workshop still has open seats. Thanks!",
+  "evidence": []
+ },
+ {
+  "id": "t_1a4742af93b0",
+  "text": "I'm tightening up a fellowship application between recording sessions, so for the moment no emojis, please.",
+  "evidence": [
+   {"value": "no emojis", "scope": "", "duration": "for the moment"}
+  ]
+ },
+ {
+  "id": "t_90d744307b2b",
+  "text": "Put some emojis in whatever you edit for me.",
+  "evidence": [
+   {"value": "Put some emojis", "scope": "whatever you edit for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_5bedac25e7dc",
+  "text": "I spent forty years designing HVAC systems and am now working through the calculus I never fully learned. Please keep emojis out of our sessions for good.",
+  "evidence": [
+   {"value": "keep emojis out", "scope": "", "duration": "for good"}
+  ]
+ },
+ {
+  "id": "t_4a8235e7dfd5",
+  "text": "For now: lead with an example, then redo the whole thing. Lede for our anniversary press piece: \"Marco's Trattoria marked 20 years on Saturday with free tiramisu for every guest.\"",
+  "evidence": [
+   {"value": "lead with an example", "scope": "", "duration": "For now"},
+   {"value": "redo the whole thing", "scope": "", "duration": "For now"}
+  ]
+ },
+ {
+  "id": "t_c5daed6c08bf",
+  "text": "That last answer was somewhat fragmented for my taste. When you explain a concept to me, please write in flowing prose, with no lists; when you edit my writing, bullet points are preferable. With that in mind, could you explain why bread dough rises? I have been attempting sourdough between flights.",
+  "evidence": [
+   {"value": "write in flowing prose, with no lists", "scope": "When you explain a concept to me", "duration": ""},
+   {"value": "bullet points are preferable", "scope": "when you edit my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_5eb4261c7601",
+  "text": "actually, i changed my mind, going forward when u edit my writing can u just give me normal prose, not lists. ok so next up, my volunteer flyer, can u help me edit it? \"Volunteers needed! Join us Saturday at 9am at Riverside Park to help clean up the trail.\"",
+  "evidence": [
+   {"value": "just give me normal prose, not lists", "scope": "when u edit my writing", "duration": "going forward", "update": "actually, i changed my mind"}
+  ]
+ },
+ {
+  "id": "t_73ec38ae6fca",
+  "text": "That draft was rather casual for my purposes. Please keep the tone formal in everything you write for me, as I am corresponding with my university's financial aid office.",
+  "evidence": [
+   {"value": "keep the tone formal", "scope": "in everything you write for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_1e6bfb8456b6",
+  "text": "I'm a high-school senior and I need a suit for prom in May, so my mom says I should get fitted soon. Can you help me write an email to Bellamy Formalwear asking to book a fitting on Saturday? Please write any times in 24-hour format.",
+  "evidence": [
+   {"value": "write any times in 24-hour format", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_66555a81b777",
+  "text": "Edit the opening of my short story: \"The dog had been waiting at the clinic door since dawn, and nobody knew whose he was.\"",
+  "evidence": []
+ }
+]

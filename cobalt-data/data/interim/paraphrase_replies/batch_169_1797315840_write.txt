@@ -1,0 +1,105 @@
+[
+ {
+  "id": "t_7cb22708f116",
+  "text": "I run a piano studio and have been trying to make sense of a survey of my students' parents, which has led me to hypothesis testing. Could you explain what a p-value actually tells us when we test a hypothesis? Also, I would be grateful if you would always include some emojis when you tutor me on a topic.",
+  "evidence": [
+   {"value": "include some emojis", "scope": "when you tutor me on a topic", "duration": "always"}
+  ]
+ },
+ {
+  "id": "t_307664aca305",
+  "text": "Could you explain when the Spanish subjunctive is used rather than the indicative? I need it for calls with a supplier in Bogotá. Also, from this point on, when you write emails for me, please go into a lot of detail.",
+  "evidence": [
+   {"value": "go into a lot of detail", "scope": "when you write emails for me", "duration": "from this point on"}
+  ]
+ },
+ {
+  "id": "t_0cbf24fe22cd",
+  "text": "Next: edit this lab safety notice for my kids' school science night: \"Goggles must be worn in the lab at all times. No food or drink near the work area.\" For the moment, fully rewrite this one and keep it short.",
+  "evidence": [
+   {"value": "fully rewrite", "scope": "this one", "duration": "For the moment"},
+   {"value": "keep it short", "scope": "this one", "duration": "For the moment"}
+  ]
+ },
+ {
+  "id": "t_4cbb0cded22b",
+  "text": "Email to my cousin Dan about splitting the $120 gift for Grandma. Formal in everything you write for me, but casual this time.",
+  "evidence": [
+   {"value": "Formal", "scope": "in everything you write for me", "duration": ""},
+   {"value": "casual", "scope": "", "duration": "this time"}
+  ]
+ },
+ {
+  "id": "t_8eb0d9d3edcd",
+  "text": "Edit this eulogy for my grandfather, British spelling from this point on: \"My grandfather spent forty years selling houses on Maple Street, and he always said a home is where the neighbours wave back.\"",
+  "evidence": [
+   {"value": "British spelling", "scope": "", "duration": "from this point on"}
+  ]
+ },
+ {
+  "id": "t_6bf80aaa6dc1",
+  "text": "I would be grateful for your help editing a review of wireless headphones that I wrote after using them on my commute to choir rehearsal: \"The headphones sound great and the battery lasts a long time, but the case feels cheap.\" Going forward, I would appreciate thorough, in-depth responses.",
+  "evidence": [
+   {"value": "thorough, in-depth responses", "scope": "", "duration": "Going forward"}
+  ]
+ },
+ {
+  "id": "n_a61aebdce574",
+  "text": "Hello again. Can you reply to my professor's question about the detailed project budget? Appreciate it! I'm back in school after years at home with the kids, and I have to get this to him by Friday.",
+  "evidence": []
+ },
+ {
+  "id": "n_45f598b86154",
+  "text": "I have one more question about the water cycle. How the water go back up from the ocean to the sky? My son ask me for his homework and I want to explain correct after work today.",
+  "evidence": []
+ },
+ {
+  "id": "t_418c94125ded",
+  "text": "That reads well, and the details about the client's housing appointment are clear. By default, please put the key terms in bold.",
+  "evidence": [
+   {"value": "put the key terms in bold", "scope": "", "duration": "By default"}
+  ]
+ },
+ {
+  "id": "t_d1bae480d85c",
+  "text": "Please help me edit this blurb for our running club newsletter: \"Join us every Saturday at 7 am at Riverside Park for a 5k run, all paces are welcome.\" For this one, please make tone more casual.",
+  "evidence": [
+   {"value": "make tone more casual", "scope": "", "duration": "For this one"}
+  ]
+ },
+ {
+  "id": "t_fecec251cc64",
+  "text": "Still on music theory for choir. In all your explanations, bold the key terms and write in prose, no lists.",
+  "evidence": [
+   {"value": "bold the key terms", "scope": "In all your explanations", "duration": ""},
+   {"value": "write in prose, no lists", "scope": "In all your explanations", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_44d8bb55f0f5",
+  "text": "I would be grateful for your help editing a museum exhibit label for our upcoming geometry gallery: \"The Golden Ratio, approximately 1.618, appears in shells, flowers, and architecture.\" For all future requests that involve editing my writing, please use LaTeX for any mathematical expressions.",
+  "evidence": [
+   {"value": "use LaTeX for any mathematical expressions", "scope": "that involve editing my writing", "duration": "For all future requests"}
+  ]
+ },
+ {
+  "id": "t_f1be6349eeae",
+  "text": "That version changed too much of what I had written. From today onward, when you edit anything I've written, just leave comments and keep my wording. Now, could you help me with a thank-you email to the hiring manager, Ms. Alvarez, after my Tuesday interview for the bilingual library assistant job?",
+  "evidence": [
+   {"value": "just leave comments and keep my wording", "scope": "when you edit anything I've written", "duration": "From today onward"}
+  ]
+ },
+ {
+  "id": "n_3625a3aef305",
+  "text": "So I've been meaning to do this for weeks, and between my caseload and everything else it keeps slipping, but I finally want to email a car dealer, Greenway Motors, to set up a test drive for a used Honda CR-V I saw listed on their site. I'm free Saturday morning or any evening after six next week, though I'm happy to be flexible, and I'd like to ask whether they can have it warmed up and ready. Could you help me write that email?",
+  "evidence": []
+ },
+ {
+  "id": "t_b0db783859c9",
+  "text": "I'm a high-school senior and my stats class just reached Bayes' rule. Could you explain it with an example about catching a bus? Please write any times in 24-hour time and skip emojis in this explanation.",
+  "evidence": [
+   {"value": "write any times in 24-hour time", "scope": "in this explanation", "duration": ""},
+   {"value": "skip emojis", "scope": "in this explanation", "duration": ""}
+  ]
+ }
+]

@@ -1,0 +1,108 @@
+[
+ {
+  "id": "n_6b3dfef58d34",
+  "text": "Draft an email to my team announcing a farewell lunch for Priya this Friday at 12:30 at the Thai place on Mercer Street. Ask everyone to reply with dietary restrictions by Wednesday.",
+  "evidence": []
+ },
+ {
+  "id": "t_1fc252f88c96",
+  "text": "I farm soybeans and I'm taking a calculus class online over the winter, so my study time is pretty scattered. Why does the chain rule have you multiply by the derivative of the inside function, like with (3x²+1)^5? Just this once, go into real depth on it.",
+  "evidence": [
+    {"value": "go into real depth", "scope": "", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "t_ef564af22bee",
+  "text": "On second thought, throw some emojis in the tutoring explanations.",
+  "evidence": [
+    {"value": "throw some emojis in", "scope": "the tutoring explanations", "duration": "", "update": "On second thought"}
+  ]
+ },
+ {
+  "id": "t_7cacc12302d4",
+  "text": "I'm studying for the bar exam in the evenings after work at the firm, and the dry material goes down a lot easier when it feels lively. Please include a few emojis when you're tutoring me.",
+  "evidence": [
+    {"value": "include a few emojis", "scope": "when you're tutoring me", "duration": ""}
+  ]
+}
+,
+ {
+  "id": "t_66d8030b3d4e",
+  "text": "nah thats not what i wanted. when i ask u to edit stuff just leave comments and keep my wording, but only for this request do a full rewrite of my caption for the harbor shot: \"Long exposure of the harbor at dusk, 30 seconds, i love how the water went all silky.\"",
+  "evidence": [
+    {"value": "just leave comments and keep my wording", "scope": "when i ask u to edit stuff", "duration": ""},
+    {"value": "do a full rewrite", "scope": "", "duration": "only for this request"}
+  ]
+ },
+ {
+  "id": "t_b89b1afb11b2",
+  "text": "That reply is a wall of text, and my brain is fried after teaching six lessons today, so only here could you set it out as bullet points? The email is to the Alder Inn, about moving our recital-weekend booking from March 14–16 to March 21–23.",
+  "evidence": [
+    {"value": "set it out as bullet points", "scope": "", "duration": "only here"}
+  ]
+ },
+ {
+  "id": "n_cfc1f5fe8972",
+  "text": "ok so after that, how does crispr actually change the dna? like what does cas9 do once it finds the right spot, i see it in patient papers all the time but never get that part",
+  "evidence": []
+ },
+ {
+  "id": "t_d63457069991",
+  "text": "On second thought, in the future, when I send you writing to edit, please use a formal tone and rewrite it in full.",
+  "evidence": [
+    {"value": "use a formal tone", "scope": "when I send you writing to edit", "duration": "in the future", "update": "On second thought"},
+    {"value": "rewrite it in full", "scope": "when I send you writing to edit", "duration": "in the future", "update": "On second thought"}
+  ]
+ },
+ {
+  "id": "t_f2fe80944136",
+  "text": "I'm a veterinary assistant and I write to pet owners about after-care for surgeries, and they get lost in medical jargon. From now on, keep the language plain when you edit my emails.",
+  "evidence": [
+    {"value": "keep the language plain", "scope": "when you edit my emails", "duration": "From now on"}
+  ]
+ },
+ {
+  "id": "t_9e758c601246",
+  "text": "how do long short-term memory networks work? i get totally lost on the gates part. also every time u write an email for me, do bullet points, and every time ur explaining something to me, use normal prose, no lists",
+  "evidence": [
+    {"value": "do bullet points", "scope": "u write an email for me", "duration": "every time"},
+    {"value": "use normal prose, no lists", "scope": "ur explaining something to me", "duration": "every time"}
+  ]
+ },
+ {
+  "id": "t_ec381f3fa7b5",
+  "text": "I'm a senior running a volunteer thing for our school's robotics club (and yes, I'm hoping it looks good on college apps), and here's the flyer text: \"Volunteers needed!! Help teach kids to code at the library every sat, no experience needed, just bring ur self.\" For this flyer, please do a complete rewrite, and if you include any code examples, use Python since that's what we teach.",
+  "evidence": [
+    {"value": "use Python", "scope": "For this flyer", "duration": ""},
+    {"value": "do a complete rewrite", "scope": "For this flyer", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_26a5af8af38a",
+  "text": "I'm getting ready to study for my broker licensing exam with you, and I realize this is a little picky of me, since I'll probably paste part of your answer into a note for a client, but on this one please use American spelling.",
+  "evidence": [
+    {"value": "use American spelling", "scope": "", "duration": "on this one"}
+  ]
+ },
+ {
+  "id": "t_d89cc8c524de",
+  "text": "im 70 and learning spanish, mostly writing little notes to my pen pal in madrid lol. every time keep the vibe casual pls thx",
+  "evidence": [
+    {"value": "keep the vibe casual", "scope": "", "duration": "every time"}
+  ]
+ },
+ {
+  "id": "t_3cbe04dd42f1",
+  "text": "Following up on that, I run a small bakery and I'm trying to get Bayes' rule through a made-up example of my own: say 3% of my flour deliveries (25 kg sacks) are contaminated, and a test catches 90% of the bad ones but also flags 5% of the good ones. If a sack tests positive, what's the chance it's really contaminated? And every time, use metric units, because I never did get the hang of pounds and ounces, and I'm sure I'd rather not translate them in my head.",
+  "evidence": [
+    {"value": "use metric units", "scope": "", "duration": "every time"}
+  ]
+ },
+ {
+  "id": "t_e64bb895c7a4",
+  "text": "That felt thin to me, and I'm doing this around double shifts at the restaurant with my application due Friday. For this paragraph, go into a lot of depth in your edit: \"Working double shifts taught me how to lead a team under pressure. I want to bring that discipline to my studies in business.\"",
+  "evidence": [
+    {"value": "go into a lot of depth", "scope": "For this paragraph", "duration": ""}
+  ]
+ }
+]

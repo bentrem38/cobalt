@@ -1,0 +1,112 @@
+[
+ {
+  "id": "t_daa2375bf725",
+  "text": "In the future, could you keep the emails you draft for me short, and give me a complete rewrite whenever I ask you to edit something? Between grading and parent messages about the unit on the Industrial Revolution, I don't have much time to read.",
+  "evidence": [
+   {"value": "keep the emails you draft for me short", "scope": "the emails you draft for me", "duration": "In the future"},
+   {"value": "give me a complete rewrite", "scope": "whenever I ask you to edit something", "duration": "In the future"}
+  ]
+ },
+ {
+  "id": "t_5e014cd5fd1f",
+  "text": "Do a full rewrite of this toast for my best friend's wedding, and make it formal. Draft: \"Carlos, forty years ago you borrowed my fishing rod and never gave it back, but today I am just happy to stand next to you.\"",
+  "evidence": [
+   {"value": "full rewrite", "scope": "this toast", "duration": ""},
+   {"value": "make it formal", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_6ccb4d1f5935",
+  "text": "can u look at my project proposal summary? just this once, only leave comments and keep my wording as is. here it is: \"This project examines how gig workers in mid-sized cities negotiate precarity through informal networks.\"",
+  "evidence": [
+   {"value": "only leave comments and keep my wording as is", "scope": "my project proposal summary", "duration": "just this once"}
+  ]
+ },
+ {
+  "id": "t_6ca33812b8cb",
+  "text": "I do freelance design work, and between client projects I'm trying to patch the holes in my education (color theory I've got covered, but math and science not so much, and honestly I never really got fractions either). So from now on, whenever you're tutoring me on something, please explain it in flowing sentences with no lists, and keep it short.",
+  "evidence": [
+   {"value": "explain it in flowing sentences with no lists", "scope": "whenever you're tutoring me on something", "duration": "from now on"},
+   {"value": "keep it short", "scope": "whenever you're tutoring me on something", "duration": "from now on"}
+  ]
+ },
+ {
+  "id": "t_e296bf702745",
+  "text": "Please help me write an email to a customer whose poster print order is running about a week late. From today onward, please leave emojis out of everything you write for me, except when you are editing my writing, where a few are welcome.",
+  "evidence": [
+   {"value": "leave emojis out", "scope": "everything you write for me", "duration": "From today onward"},
+   {"value": "a few are welcome", "scope": "when you are editing my writing", "duration": "From today onward"}
+  ]
+ },
+ {
+  "id": "t_c0e5a89a0cec",
+  "text": "I have one more question about supply and demand: why the price go up when many people want the same thing but there is only little stock? Also please, no emojis in any of your answers.",
+  "evidence": [
+   {"value": "no emojis", "scope": "any of your answers", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_ca9293a3479c",
+  "text": "can u help me clean up the minutes from our neighborhood association meeting? \"The association met Tuesday and talked about the parking problem on Elm Street and decided to ask the city for speed bumps.\" also pls use bullet points for anything u write or edit for me",
+  "evidence": [
+   {"value": "use bullet points", "scope": "anything u write or edit for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_79ec774d16c6",
+  "text": "Never mind my earlier request about how you handle edits. For any editing you do on my writing, such as this eulogy for my grandfather, please give comments only and keep my wording, and use Python for any code examples. Here is the eulogy: \"My grandfather taught me to fish before I could read, and he never once raised his voice.\"",
+  "evidence": [
+   {"value": "give comments only and keep my wording", "scope": "any editing you do on my writing", "duration": "", "update": "Never mind my earlier request"},
+   {"value": "use Python for any code examples", "scope": "any editing you do on my writing", "duration": "", "update": "Never mind my earlier request"}
+  ]
+ },
+ {
+  "id": "t_0ffad1d130bd",
+  "text": "Permanently, whenever I ask you to edit a piece of mine, I want thorough feedback in the form of comments only, with my wording left as it is.",
+  "evidence": [
+   {"value": "thorough feedback", "scope": "whenever I ask you to edit a piece of mine", "duration": "Permanently"},
+   {"value": "comments only, with my wording left as it is", "scope": "whenever I ask you to edit a piece of mine", "duration": "Permanently"}
+  ]
+ },
+ {
+  "id": "t_5ed1543dd118",
+  "text": "I would be grateful for your help in drafting an email to our caterer about a change to the menu for Thursday's symposium dinner, as two of the guests have become vegetarian. I have worked with this caterer for years, so for this email I would like a friendly, easygoing voice.",
+  "evidence": [
+   {"value": "a friendly, easygoing voice", "scope": "this email", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_bfa8cc62bfbd",
+  "text": "Too breezy. Make it more formal this time.",
+  "evidence": [
+   {"value": "Make it more formal", "scope": "", "duration": "this time"}
+  ]
+ },
+ {
+  "id": "t_09c6af7617e4",
+  "text": "Good afternoon. I am preparing for my research methods exam this week. For the moment, kindly keep your reply brief.",
+  "evidence": [
+   {"value": "keep your reply brief", "scope": "", "duration": "For the moment"}
+  ]
+ },
+ {
+  "id": "n_b0b3c233d2bb",
+  "text": "So I'm sort of switching careers, after six years of building dashboards, and I've decided that the thing I really want is to work behind an espresso machine at a little cafe near my apartment, which my friends find hilarious, but anyway I wrote a paragraph for the cover letter and I think it's decent though maybe a bit stiff, so could you help me edit it? Here it is: \"I spent four years turning spreadsheets into reports, and I am ready to turn espresso into smiles at your cafe.\"",
+  "evidence": []
+ },
+ {
+  "id": "t_2e312c484aec",
+  "text": "I'm taking intro chemistry at community college while working night shifts, so I barely have time to read between classes. Please keep every explanation you give me short.",
+  "evidence": [
+   {"value": "keep every explanation you give me short", "scope": "every explanation you give me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_5ecb6519bc4f",
+  "text": "I've never written to a newspaper before, but our county school board cut the ag shop program and I have some feelings about it, so I put a couple of lines down and was hoping you could edit them into something that works as a letter to the editor about school funding, and I'd like this letter formal and short, if that makes sense. Here's what I've got: \"The school board cut the ag shop class to save money, but they never asked those of us who paid for that shop with our taxes.\"",
+  "evidence": [
+   {"value": "formal", "scope": "this letter", "duration": ""},
+   {"value": "short", "scope": "this letter", "duration": ""}
+  ]
+ }
+]

@@ -1,0 +1,109 @@
+[
+ {
+  "id": "t_4e01ccd8080b",
+  "text": "I teach piano during the week and volunteer at our local animal shelter, and the spring fundraiser letter goes out on Friday. Could you help me edit this opening line of the appeal: \"Our shelter cares for over 200 animals each month, and we need your help to keep their bowls full.\" Just this once, throw in some emojis too.",
+  "evidence": [
+   {"value": "throw in some emojis", "scope": "", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "t_5304bf5ae9e2",
+  "text": "As a rule, I would prefer that the emails you help me with be kept brief, since I work at a public library branch and my patrons seldom read long messages.",
+  "evidence": [
+   {"value": "be kept brief", "scope": "the emails you help me with", "duration": "As a rule"}
+  ]
+ },
+ {
+  "id": "t_57cb9df9a2dd",
+  "text": "Could you please help me edit this paragraph from my daughter's college application essay: \"When I was twelve, I spent every Saturday in my grandfather's hardware store, learning how to count change and how to listen.\" As a rule, I prefer comments only, with my own wording left untouched, and a few emojis sprinkled in.",
+  "evidence": [
+   {"value": "a few emojis sprinkled in", "scope": "", "duration": "As a rule"},
+   {"value": "comments only, with my own wording left untouched", "scope": "", "duration": "As a rule"}
+  ]
+ },
+ {
+  "id": "t_ab519a93d431",
+  "text": "Here is the description for our next podcast episode: \"This week we chat with a local baker about starting a business with no money and too much flour.\" Could you help me edit it? Also, starting today, please keep the tone formal for any emails you write for me.",
+  "evidence": [
+   {"value": "keep the tone formal", "scope": "any emails you write for me", "duration": "starting today"}
+  ]
+ },
+ {
+  "id": "t_9bc820601886",
+  "text": "for this particular one, put a summary first pls, then the rest. it's for my chem prof about the lab extension",
+  "evidence": [
+   {"value": "put a summary first", "scope": "", "duration": "for this particular one"}
+  ]
+ },
+ {
+  "id": "t_60729c2a8518",
+  "text": "can u help me edit my community bulletin announcement? \"Free coding workshop for teens every Tuesday at 6pm in the library basement, bring a laptop.\" also when u edit my stuff, give me comments only, dont change my wording, and make the feedback really thorough",
+  "evidence": [
+   {"value": "give me comments only, dont change my wording", "scope": "when u edit my stuff", "duration": ""},
+   {"value": "make the feedback really thorough", "scope": "when u edit my stuff", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_3d8941fced42",
+  "text": "I have a further question about the Harlem Renaissance, as I am planning a dessert menu inspired by that era: why did so many writers and musicians gather in Harlem during the 1920s? For this answer, please mention your sources this time.",
+  "evidence": [
+   {"value": "mention your sources", "scope": "For this answer", "duration": "this time"}
+  ]
+ },
+ {
+  "id": "t_e072af22ba5d",
+  "text": "I'm a nursing student and I write a lot of emails to my clinical instructors. No matter what I ask you for, keep it short.",
+  "evidence": [
+   {"value": "keep it short", "scope": "No matter what I ask you for", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_eda246564929",
+  "text": "On this one, I would appreciate a thorough, in-depth explanation, as I would like to understand the centrifuge calibration step properly.",
+  "evidence": [
+   {"value": "a thorough, in-depth explanation", "scope": "", "duration": "On this one"}
+  ]
+ },
+ {
+  "id": "t_d31c03eadbcd",
+  "text": "I take that back about the tone I asked for before. Moving forward, I would like a casual, friendly manner whenever you are editing my writing, which is mostly notices for our farm co-op newsletter.",
+  "evidence": [
+   {"value": "a casual, friendly manner", "scope": "whenever you are editing my writing", "duration": "Moving forward", "update": "I take that back"}
+  ]
+ },
+ {
+  "id": "t_e563df2c1cc7",
+  "text": "I am a data analyst preparing reports for several stakeholders. When you assist me with editing, I would like your responses to be detailed; however, for any emails you draft, please keep them short.",
+  "evidence": [
+   {"value": "I would like your responses to be detailed", "scope": "When you assist me with editing", "duration": ""},
+   {"value": "keep them short", "scope": "for any emails you draft", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_0679efc7404b",
+  "text": "here's the cover letter paragraph for the barista gig i'm applying to while i freelance: \"I have three years of experience working fast under pressure, and I love making people's mornings better.\" can u help me edit it? and by default, when u edit stuff for me, bullet points pls",
+  "evidence": [
+   {"value": "bullet points", "scope": "when u edit stuff for me", "duration": "by default"}
+  ]
+ },
+ {
+  "id": "t_12ee82a9d0d4",
+  "text": "I'm a marketing intern about to finance my first car, and I don't really get how the interest on a car loan is calculated. Could you explain it? In the future, please include some emojis when you're explaining things to me, and in the future make any emails emoji-free.",
+  "evidence": [
+   {"value": "include some emojis", "scope": "when you're explaining things to me", "duration": "In the future"},
+   {"value": "emoji-free", "scope": "any emails", "duration": "in the future"}
+  ]
+ },
+ {
+  "id": "t_8a8cd55b18f6",
+  "text": "can u write an email to our caterer saying we're swapping the chicken skewers for a veggie option at the launch party on the 14th? and on second thought, by default lets do bullet points",
+  "evidence": [
+   {"value": "lets do bullet points", "scope": "", "duration": "by default", "update": "on second thought"}
+  ]
+ },
+ {
+  "id": "n_80dd765ee1b5",
+  "text": "Could you please help me edit this menu description for my friend's small restaurant? \"Arroz con pollo, served with saffron rice and a side of fried plantains.\" I am a retiree learning Spanish, and I volunteered to help with the new menu.",
+  "evidence": []
+ }
+]

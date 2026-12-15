@@ -1,0 +1,106 @@
+[
+ {
+  "id": "t_8220e4b4f6bc",
+  "text": "I'm fitting a calibration curve of absorbance against concentration for my thesis work, and I'd like to understand how to interpret the slope and intercept in simple linear regression. Could you walk me through it? Also, please use metric units in all of your answers and examples.",
+  "evidence": [
+   {"value": "use metric units", "scope": "in all of your answers and examples", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_4b09d8444c8e",
+  "text": "I volunteer at a museum, and our café asked me to help visitors understand nutrition labels, so I'm starting with serving size versus servings per container. How do I read that part of a label correctly? In the future, please keep things formal in tone and short.",
+  "evidence": [
+   {"value": "formal in tone", "scope": "", "duration": "In the future"},
+   {"value": "short", "scope": "", "duration": "In the future"}
+  ]
+ },
+ {
+  "id": "t_a9f604f28976",
+  "text": "Good afternoon. I am a parent returning to school, and I need to ask a recruiter, Ms. Alvarez, whether my interview on Thursday could be moved from 10 a.m. to after 2:30 p.m., because I must collect my children from school. I would be grateful for your help with this email. Whenever you edit my writing, kindly give comments only and keep my own wording.",
+  "evidence": [
+   {"value": "give comments only and keep my own wording", "scope": "Whenever you edit my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_843e744e90d4",
+  "text": "I've been up since 4 for rounds and I'm about to start going through a pile of my case summaries, and I suppose I should say, whenever you're helping me edit things, I'd really like you to keep the tone casual, if that's alright with you.",
+  "evidence": [
+   {"value": "keep the tone casual", "scope": "whenever you're helping me edit things", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_0f46bce0d780",
+  "text": "Forget what I said before about emojis. When you edit my writing, please include some emojis. Here is a resume bullet I'd like help with: \"Led a team of five on a project to move our onboarding paperwork online.\"",
+  "evidence": [
+   {"value": "include some emojis", "scope": "When you edit my writing", "duration": "", "update": "Forget what I said before"}
+  ]
+ },
+ {
+  "id": "n_f687656264eb",
+  "text": "edit my lab report conclusion: \"Enzyme activity went up with temperature until 40°C and then dropped, which supports our hypothesis.\"",
+  "evidence": []
+ },
+ {
+  "id": "t_244a3b20d5f1",
+  "text": "That draft is friendly, but I'm retired and run a small plant stall, and this supplier in Valencia is a new company that shipped 32 pots when I ordered 40. Just for today, make this email formal.",
+  "evidence": [
+   {"value": "make this email formal", "scope": "this email", "duration": "Just for today"}
+  ]
+ },
+ {
+  "id": "t_67220794958b",
+  "text": "Good evening. I am reviewing for my recurrent safety training between flights. This time, I would appreciate a formal tone.",
+  "evidence": [
+   {"value": "a formal tone", "scope": "", "duration": "This time"}
+  ]
+ },
+ {
+  "id": "t_ae8af53527cf",
+  "text": "I have a long layover in Denver and I'm helping my nephew with his civics homework. Can you explain how the separation of powers works in the US Constitution? From here on out, keep your tone casual for anything I ask you, but for tutoring questions like this one, use a formal tone.",
+  "evidence": [
+   {"value": "keep your tone casual", "scope": "for anything I ask you", "duration": "From here on out"},
+   {"value": "use a formal tone", "scope": "for tutoring questions like this one", "duration": "From here on out"}
+  ]
+ },
+ {
+  "id": "t_376ad1816726",
+  "text": "On second thought, I would like you to include some emojis whenever you help me with emails to my study group.",
+  "evidence": [
+   {"value": "include some emojis", "scope": "whenever you help me with emails", "duration": "", "update": "On second thought"}
+  ]
+ },
+ {
+  "id": "t_4b278e30a929",
+  "text": "Explain how tax brackets work. My income from selling soybeans this year pushes me into a second bracket, and I need to know what that means for the money I earn above the line. From now on, use a formal tone in tutoring sessions.",
+  "evidence": [
+   {"value": "use a formal tone", "scope": "in tutoring sessions", "duration": "From now on"}
+  ]
+ },
+ {
+  "id": "t_49e768560b0d",
+  "text": "ok here's the bulletin one for the community board: \"The clinic is hosting a free pet vaccine day on May 18 from 9 to noon. Bring your pets on a leash or in a carrier.\" pls do a full rewrite of this one and add some emojis too",
+  "evidence": [
+   {"value": "do a full rewrite", "scope": "this one", "duration": ""},
+   {"value": "add some emojis", "scope": "this one", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_7f80ce632aa1",
+  "text": "Going back to the school absence email we were talking about, my daughter Maya was out Tuesday and Wednesday with a stomach bug and I need to tell the front office, and I'm at the kitchen table with my wiring code book open so I'd like to get this done fast, but anyway, I think I'd like it in plain flowing prose with no lists, if that works.",
+  "evidence": [
+   {"value": "plain flowing prose with no lists", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_1eeabaafbc74",
+  "text": "Could you help me edit the abstract for my conference talk on color accessibility in app design? Here is the draft: \"This talk explores how designers can test color contrast early in a project. We share three methods that helped our team catch problems before launch.\"",
+  "evidence": []
+ },
+ {
+  "id": "t_601197d02239",
+  "text": "quick thing, by default pls keep ur tone formal. i work front desk at a vet clinic so it matters lol",
+  "evidence": [
+   {"value": "keep ur tone formal", "scope": "", "duration": "by default"}
+  ]
+ }
+]

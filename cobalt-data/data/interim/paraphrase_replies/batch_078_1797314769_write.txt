@@ -1,0 +1,105 @@
+[
+ {
+  "id": "t_b83dea265f1c",
+  "text": "I've been poking around my business loan paperwork for the bakery all week, and I keep getting hung up on how credit scores actually get calculated, like what goes into that number and which pieces matter most (sorry if that's basic!). Could you explain it like we're just chatting over the pastry case?",
+  "evidence": [
+   {"value": "explain it like we're just chatting over the pastry case", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_acd12304a026",
+  "text": "Good afternoon. Quick question: What does a rewrite rule mean in a formal grammar? I teach high-school history and came across the term while reading about linguistics, and I would be grateful for your help.",
+  "evidence": []
+ },
+ {
+  "id": "t_4abf030d3053",
+  "text": "For this particular one, lead with an example and keep it formal.",
+  "evidence": [
+   {"value": "lead with an example", "scope": "", "duration": "For this particular one"},
+   {"value": "keep it formal", "scope": "", "duration": "For this particular one"}
+  ]
+ },
+ {
+  "id": "t_58b82bf64a31",
+  "text": "You changed too much. As a rule, when editing, leave comments only and keep my wording. Try again on this label: \"Hand-woven reed baskets, made in Cedar Falls around 1920 by local families.\"",
+  "evidence": [
+   {"value": "leave comments only and keep my wording", "scope": "when editing", "duration": "As a rule"}
+  ]
+ },
+ {
+  "id": "t_0b114a15a206",
+  "text": "That was useful, though for all future requests, kindly present your responses as bullet points, whatever I happen to ask. Now, could you please edit these minutes for our neighborhood association: \"The board met on March 4 and voted to repaint the community hall; the treasurer reported a balance of $2,300.\"",
+  "evidence": [
+   {"value": "present your responses as bullet points", "scope": "whatever I happen to ask", "duration": "for all future requests"}
+  ]
+ },
+ {
+  "id": "t_c1a36cff4494",
+  "text": "That came out thinner than I hoped, and since this is an email to a prescriber about a refill dispute, I want to get everything in. On this one, I'd like you to go into real depth and cover every angle, even if that's a lot to ask.",
+  "evidence": [
+   {"value": "go into real depth and cover every angle", "scope": "", "duration": "On this one"}
+  ]
+ },
+ {
+  "id": "t_5015ca3886a9",
+  "text": "Following on from the earlier draft to my supervisor in Glasgow: by default, please use British spelling and write in full sentences instead of lists for anything you draft for me. That would save me some fixing later.",
+  "evidence": [
+   {"value": "use British spelling", "scope": "anything you draft for me", "duration": "by default"},
+   {"value": "write in full sentences instead of lists", "scope": "anything you draft for me", "duration": "by default"}
+  ]
+ },
+ {
+  "id": "t_de1a6c63e2e2",
+  "text": "Thinking about how this has gone so far, and I say this as a librarian trying to learn some statistics for a data project at work, I find the short versions leave me with more questions than I started with, so going forward I'd like you to go into a lot more depth and spell things out thoroughly.",
+  "evidence": [
+   {"value": "go into a lot more depth and spell things out thoroughly", "scope": "", "duration": "going forward"}
+  ]
+ },
+ {
+  "id": "t_86129c5b4671",
+  "text": "Too many small tweaks. Permanently, redo the whole thing from scratch instead.",
+  "evidence": [
+   {"value": "redo the whole thing from scratch", "scope": "", "duration": "Permanently"}
+  ]
+ },
+ {
+  "id": "t_688fe92735ac",
+  "text": "I'm polishing our investor update today, by the way. Every time, please include a few emojis.",
+  "evidence": [
+   {"value": "include a few emojis", "scope": "", "duration": "Every time"}
+  ]
+ },
+ {
+  "id": "t_3f94e427457a",
+  "text": "My old colleague Dave retires on Friday and I'm giving the toast, but my opening line feels flat after forty years of writing nothing but technical reports. For now, please go into lots of detail as you work on it: \"Dave has spent thirty-one years making bridges safer, and tonight we get to make him a little less busy.\"",
+  "evidence": [
+   {"value": "go into lots of detail", "scope": "", "duration": "For now"}
+  ]
+ },
+ {
+  "id": "t_46ca154673ef",
+  "text": "From this point on, no exclamation marks. Edit this notice: \"Goggles must be worn at all times in Lab 4. Food and drink are not permitted.\"",
+  "evidence": [
+   {"value": "no exclamation marks", "scope": "", "duration": "From this point on"}
+  ]
+ },
+ {
+  "id": "t_bc9d928ac839",
+  "text": "I'm retired and learning Spanish, and my granddaughter asked me about her biology homework at dinner. Moving forward, please use plain language, and could you tell me the difference between mitosis and meiosis?",
+  "evidence": [
+   {"value": "use plain language", "scope": "", "duration": "Moving forward"}
+  ]
+ },
+ {
+  "id": "t_a1214bfcf0ed",
+  "text": "Go into extensive depth this round.",
+  "evidence": [
+   {"value": "Go into extensive depth", "scope": "", "duration": "this round"}
+  ]
+ },
+ {
+  "id": "n_37cebe851a9d",
+  "text": "I'm a real estate agent trying to understand how home prices relate to square footage across my listings, and simple linear regression keeps tripping me up. Can you explain how it works, including what the slope actually tells me?",
+  "evidence": []
+ }
+]

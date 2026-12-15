@@ -1,0 +1,17 @@
+[
+{"id":"t_d884b7dc4492","text":"need to ask a coworker at the grocery store to cover my saturday shift, can you write the email? keep the wording plain","evidence":[{"value":"keep the wording plain","scope":"","duration":""}]},
+{"id":"t_4002bdb7345b","text":"Those small fixes aren't what I'm after. When I ask you to edit something, please redo the whole passage from scratch.","evidence":[{"value":"redo the whole passage from scratch","scope":"When I ask you to edit something","duration":""}]},
+{"id":"t_cd6df328702a","text":"I'm helping my aunt, who sells houses, with her new listing. The draft says: \"Charming 3-bedroom home near downtown with a big backyard. Won't last long.\" For this listing, please give me in-depth feedback, laid out as bullet points.","evidence":[{"value":"in-depth feedback","scope":"For this listing","duration":""},{"value":"laid out as bullet points","scope":"For this listing","duration":""}]},
+{"id":"t_c71ed3586301","text":"can u help me edit the intro for my oatmeal cookie recipe? it says \"These cookies are my grandma's recipe and they are really chewy and good.\" also from today onward when ur editing stuff for me pls no rhetorical questions","evidence":[{"value":"no rhetorical questions","scope":"when ur editing stuff for me","duration":"from today onward"}]},
+{"id":"n_4a4396512f1d","text":"Quick question: Can you check the spelling in this line: “We recieved detailed feedback from the reviewers.” Thanks!","evidence":[]},
+{"id":"n_9861d67ac261","text":"Hello, I am a farmer and I want to understand how the periodic table is organized. Why the elements are put in rows and columns like this?","evidence":[]},
+{"id":"t_82769c5ae799","text":"Starting today, go in-depth. How is interest on a car loan calculated?","evidence":[{"value":"go in-depth","scope":"","duration":"Starting today"}]},
+{"id":"n_061ef895ef6e","text":"Hello again. Draft an email asking my landlord for a detailed breakdown of the utility charges.","evidence":[]},
+{"id":"n_2b6cd6339be4","text":"I would be grateful for your help with the eulogy I am preparing for my grandfather. The opening currently reads: \"My grandfather built bridges, and he built them to last.\" Might you look it over for me?","evidence":[]},
+{"id":"t_6a58e0791896","text":"Explain how to approach logic grid puzzles. Anything you teach me should be in bullet points, but for now give me prose only, no lists.","evidence":[{"value":"in bullet points","scope":"Anything you teach me","duration":""},{"value":"prose only, no lists","scope":"","duration":"for now"}]},
+{"id":"t_976971a093a3","text":"As a rule, for edits: comments only, leave my wording alone.","evidence":[{"value":"comments only, leave my wording alone","scope":"for edits","duration":"As a rule"}]},
+{"id":"n_68f5abe0af66","text":"Quick question: Does this sentence read clearly: “Short answers were preferred by 62% of participants.” Thank you.","evidence":[]},
+{"id":"t_146139f8e21d","text":"Going forward, I want every explanation you give me to go deep into the details.","evidence":[{"value":"go deep into the details","scope":"every explanation you give me","duration":"Going forward"}]},
+{"id":"n_5a39c3ed299e","text":"Hello again. Can you explain how long short-term memory networks work? Thank you.","evidence":[]},
+{"id":"t_3cfd4fba80ab","text":"Right now I would like many details, please. I am studying for my city planner exam.","evidence":[{"value":"many details","scope":"","duration":"Right now"}]}
+]

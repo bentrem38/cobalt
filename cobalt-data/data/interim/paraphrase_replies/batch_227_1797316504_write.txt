@@ -1,0 +1,86 @@
+[
+ {
+  "id": "t_cbd24f8fd6f0",
+  "text": "I run a small candle shop and I'll be sending you bits of my writing to polish over the next while. Please keep your tone casual whenever you're editing my pieces.",
+  "evidence": [{"value": "keep your tone casual", "scope": "whenever you're editing my pieces", "duration": ""}]
+ },
+ {
+  "id": "t_05dbda719337",
+  "text": "Too many small tweaks. Redo this toast from scratch, every line. Here's the draft: \"Dan, I've known you since we broke our first dorm router together, and I always knew you'd end up with someone who could fix what we couldn't.\"",
+  "evidence": [{"value": "Redo this toast from scratch, every line", "scope": "this toast", "duration": ""}]
+ },
+ {
+  "id": "t_5f6660ffa04c",
+  "text": "I'm juggling three status reports before Friday's review and I keep skimming past the important stuff. From today onward, please put your answers in bullet points.",
+  "evidence": [{"value": "put your answers in bullet points", "scope": "", "duration": "From today onward"}]
+ },
+ {
+  "id": "t_ddf0edea4da4",
+  "text": "I need to ask my old statistics professor for a recommendation letter for a grad program, and the application is due in three weeks. Can you help me write that email to Professor Alvarez? Right now I want you to go into lots of detail.",
+  "evidence": [{"value": "go into lots of detail", "scope": "", "duration": "Right now"}]
+ },
+ {
+  "id": "n_a41d133badba",
+  "text": "Hi! Can you check if this title works: “Not Everywhere, Not Forever: Scoped Preference Memory” Appreciate it!",
+  "evidence": []
+ },
+ {
+  "id": "t_7186086710bd",
+  "text": "pls help me edit this readme bit for my little python script: \"Run main.py with your spectra folder as the argument and it will output a csv of peak areas.\" also keep ur tone casual for this one lol",
+  "evidence": [{"value": "keep ur tone casual", "scope": "for this one", "duration": ""}]
+ },
+ {
+  "id": "t_b8aedc3e6a4f",
+  "text": "Write an email to the city about my hospital-lot parking permit, which still hasn't arrived after six weeks. Make it short and use formal wording.",
+  "evidence": [
+   {"value": "short", "scope": "", "duration": ""},
+   {"value": "formal wording", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_30f6fdf34a00",
+  "text": "hey quick q while my dough proofs. What is prose poetry, and who started writing it?",
+  "evidence": []
+ },
+ {
+  "id": "t_5e6d97256a10",
+  "text": "Those small fixes barely changed anything, and this manual is for volunteers at a community workshop I'm studying for my research. Please redo this step entirely: \"Attach panel B to frame A with four screws, then flip it and do the other side.\"",
+  "evidence": [{"value": "redo this step entirely", "scope": "this step", "duration": ""}]
+ },
+ {
+  "id": "t_a98b598f43a8",
+  "text": "as a rule i want really thorough answers from u. anyway, why do some lines of iambic pentameter end up with 11 syllables?",
+  "evidence": [{"value": "i want really thorough answers from u", "scope": "", "duration": "as a rule"}]
+ },
+ {
+  "id": "n_26922335d971",
+  "text": "I have a further question about volcanoes: why do some eruptions explode violently while others produce only slow lava flows? My son asked me at dinner, and I would like to understand it myself before I answer him.",
+  "evidence": []
+ },
+ {
+  "id": "t_1bb6b00058fd",
+  "text": "I'm polishing a housing-subsidy report at work and will be sending you lots of different requests. For every request I send, answer in flowing sentences with no lists, but when the request is about an email, use bullet points.",
+  "evidence": [
+   {"value": "answer in flowing sentences with no lists", "scope": "For every request I send", "duration": ""},
+   {"value": "use bullet points", "scope": "when the request is about an email", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_21abe5a3dc3f",
+  "text": "I would be grateful for help editing a listing for my sister's property: \"Sunny two-bedroom condo near downtown with updated kitchen and a private balcony.\" Incidentally, I would prefer that you be thorough and detailed in all of your responses to me, whatever the task may be.",
+  "evidence": [{"value": "thorough and detailed", "scope": "in all of your responses to me", "duration": ""}]
+ },
+ {
+  "id": "t_c536ccfef5bd",
+  "text": "I think I finally understand the subjunctive from your explanation, although I may need to ask again later, and by the way my English is still not so good, sorry. Anyway, here is how I'd like you to work with me: whenever I ask you for an email, keep it short, and when I ask you to edit something I wrote, redo the whole piece rather than patching bits here and there.",
+  "evidence": [
+   {"value": "keep it short", "scope": "whenever I ask you for an email", "duration": ""},
+   {"value": "redo the whole piece rather than patching bits here and there", "scope": "when I ask you to edit something I wrote", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_6ba32918bf5d",
+  "text": "Casual tone this round.",
+  "evidence": [{"value": "Casual tone", "scope": "", "duration": "this round"}]
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "t_de971087c38f",
+  "text": "I am covering the front desk until six this morning. By default, kindly refrain from using any emojis.",
+  "evidence": [
+   {"value": "refrain from using any emojis", "scope": "", "duration": "By default"}
+  ]
+ },
+ {
+  "id": "t_2e5f65bcb9a7",
+  "text": "For the emails you write for me, use plain prose, no lists. I'm brushing up on my business English so I can handle the supplier orders for our bakery.",
+  "evidence": [
+   {"value": "use plain prose, no lists", "scope": "the emails you write for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_12c3faefef6e",
+  "text": "I'm putting together a safety briefing handout for my cabin crew team, and it's due on Friday. Quick question: Please check the grammar here: “Each bullet point summarize one finding.” Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "t_37ba7fb345a1",
+  "text": "I run a small dairy farm and am taking an online bookkeeping course, with my first quiz coming up next week. Please put a few emojis in your explanations when you're tutoring me.",
+  "evidence": [
+   {"value": "put a few emojis", "scope": "when you're tutoring me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_a56ebbdb9ffd",
+  "text": "Thank you, but that response was rather brief. For any editing help, I would appreciate a detailed response and a complete rewrite of the passage. Here is the appeal I would like you to work on: “Our shelter is caring for forty dogs and we are running low on food. Please give what you can to help them through this winter.”",
+  "evidence": [
+   {"value": "a detailed response", "scope": "For any editing help", "duration": ""},
+   {"value": "a complete rewrite of the passage", "scope": "For any editing help", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_88b17550e4bb",
+  "text": "I'm finishing my honors thesis in economics and need help with the acknowledgments section. When you edit my writing, I'd like you to leave comments only and keep my wording as it is. Right now, though, please do a full rewrite instead. Here is the draft: “I want to thank my advisor Dr. Patel for his patience and my roommates for putting up with me during the late nights.”",
+  "evidence": [
+   {"value": "leave comments only and keep my wording as it is", "scope": "When you edit my writing", "duration": ""},
+   {"value": "do a full rewrite instead", "scope": "", "duration": "Right now"}
+  ]
+ },
+ {
+  "id": "t_c8f73f65b67a",
+  "text": "Thank you for the pointers on my essay about the cooperative's seed program. I would like you to give me a full rewrite whenever you edit my writing, and to continue doing so for good.",
+  "evidence": [
+   {"value": "give me a full rewrite", "scope": "whenever you edit my writing", "duration": "for good"}
+  ]
+ },
+ {
+  "id": "t_dd504546f781",
+  "text": "Please this time use sentences, no list. I am volunteer at the museum and I am studying for my tour about Roman coins.",
+  "evidence": [
+   {"value": "use sentences, no list", "scope": "", "duration": "this time"}
+  ]
+ },
+ {
+  "id": "t_485702e22cbc",
+  "text": "This answer is too short for me. For all future requests, please give me full detail in every answer. Now I want to understand the basics of the pandas library in Python, like what is a DataFrame and how I can read a CSV file. I study this on my night shift.",
+  "evidence": [
+   {"value": "give me full detail", "scope": "in every answer", "duration": "For all future requests"}
+  ]
+ },
+ {
+  "id": "n_b1885487bb27",
+  "text": "Could you help me write an email to a client explaining that we missed the deadline for sending her dog's lab results? The outside lab had a backlog, and we will have the results to her by Thursday.",
+  "evidence": []
+ },
+ {
+  "id": "t_f26ae47686f4",
+  "text": "Help me edit this museum exhibit label: “The brain weighs about three pounds and uses a fifth of the body's energy. Come see how neurons talk to each other.” From this point on, when you edit anything for me, use no emojis and do a full rewrite.",
+  "evidence": [
+   {"value": "use no emojis", "scope": "when you edit anything for me", "duration": "From this point on"},
+   {"value": "do a full rewrite", "scope": "when you edit anything for me", "duration": "From this point on"}
+  ]
+ },
+ {
+  "id": "t_b2acf59113f4",
+  "text": "I'm studying for my food safety certification between lunch and dinner service. Starting today, please use bullet points when you explain things to me in our study sessions.",
+  "evidence": [
+   {"value": "use bullet points", "scope": "when you explain things to me in our study sessions", "duration": "Starting today"}
+  ]
+ },
+ {
+  "id": "t_b62d884658bb",
+  "text": "Actually, I changed my mind: for any editing, leave comments only and keep my wording. Edit this bio for the conference program: “Jess Moreno is a marketing intern at Brightline who loves data and coffee. She is presenting on social media trends.”",
+  "evidence": [
+   {"value": "leave comments only and keep my wording", "scope": "for any editing", "duration": "", "update": "Actually, I changed my mind"}
+  ]
+ },
+ {
+  "id": "n_58b724ac6d4a",
+  "text": "Here is the next sentence of my grant abstract, and I'd like help editing it: “Coral reefs near Palau shows signs of recovery after the 2016 bleaching, but little is known about which species are returning.”",
+  "evidence": []
+ },
+ {
+  "id": "t_64bcc6cb3031",
+  "text": "I've been emailing my professors a lot about my transfer credits this semester. When you help with emails, please always go into detail.",
+  "evidence": [
+   {"value": "go into detail", "scope": "When you help with emails", "duration": "always"}
+  ]
+ }
+]

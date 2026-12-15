@@ -1,0 +1,165 @@
+[
+  {
+    "id": "n_1c8a7db94b08",
+    "text": "Hi! How do bullet charts differ from bar charts? Thank you.",
+    "evidence": []
+  },
+  {
+    "id": "t_ea65acb422fd",
+    "text": "Every time, give me a complete overhaul of the whole piece, not just small fixes.",
+    "evidence": [
+      {
+        "value": "give me a complete overhaul of the whole piece, not just small fixes",
+        "scope": "",
+        "duration": "Every time"
+      }
+    ]
+  },
+  {
+    "id": "n_1df0068df29d",
+    "text": "I run a small print shop and I'm trying my hand at fiction on the side. Could you help me edit the opening of a short story? Here is the first line: \"The bell above the door rang at six, same as always, and Marta already knew who it was.\"",
+    "evidence": []
+  },
+  {
+    "id": "t_b129277ee7d6",
+    "text": "The next item is another news lede, and just this once I would appreciate a brief reply. Could you help me edit it? The draft reads: \"Researchers at a Boston university have found that a common sleep aid may alter memory consolidation in mice, though the results are preliminary.\"",
+    "evidence": [
+      {
+        "value": "I would appreciate a brief reply",
+        "scope": "",
+        "duration": "just this once"
+      }
+    ]
+  },
+  {
+    "id": "t_b9bdc764bc98",
+    "text": "I handle the inbox at a vet clinic and the client emails never stop, so I'd like to set this up properly. Whatever you write for me, keep it in flowing sentences with no lists, but when you're editing something I wrote, give me bullet points.",
+    "evidence": [
+      {
+        "value": "keep it in flowing sentences with no lists",
+        "scope": "Whatever you write for me",
+        "duration": ""
+      },
+      {
+        "value": "give me bullet points",
+        "scope": "when you're editing something I wrote",
+        "duration": ""
+      }
+    ]
+  },
+  {
+    "id": "t_4b8b30eb2d14",
+    "text": "I would be grateful for your assistance with a paragraph from my college application essay. When you edit my writing, please maintain a formal tone. The paragraph reads: \"When my first startup folded at nineteen, I learned more from the quiet of an empty office than I ever did from a good quarter.\"",
+    "evidence": [
+      {
+        "value": "please maintain a formal tone",
+        "scope": "When you edit my writing",
+        "duration": ""
+      }
+    ]
+  },
+  {
+    "id": "t_797e1caa1b4e",
+    "text": "from now on pls loosen up and talk like a normal person, deadline week has me fried",
+    "evidence": [
+      {
+        "value": "loosen up and talk like a normal person",
+        "scope": "",
+        "duration": "from now on"
+      }
+    ]
+  },
+  {
+    "id": "t_51b302bd3a5b",
+    "text": "Quick aside about the status updates I send my team: on second thought, the emails you draft for me should be written as running prose with no lists.",
+    "evidence": [
+      {
+        "value": "written as running prose with no lists",
+        "scope": "the emails you draft for me",
+        "duration": ""
+      }
+    ]
+  },
+  {
+    "id": "t_d86f9b2de0d3",
+    "text": "That was useful, I'm cleaning up incident reports during my night shift at the warehouse gate. But I can't tell where any of it comes from, and the bullets made it choppy. Every time, tell me which sources you relied on and keep it in plain sentences, no lists.",
+    "evidence": [
+      {
+        "value": "tell me which sources you relied on",
+        "scope": "",
+        "duration": "Every time"
+      },
+      {
+        "value": "keep it in plain sentences, no lists",
+        "scope": "",
+        "duration": "Every time"
+      }
+    ]
+  },
+  {
+    "id": "t_ae3d8ea2c03b",
+    "text": "Thank you for the last round on my history essay. Right now I would appreciate comments only, with my own wording left untouched.",
+    "evidence": [
+      {
+        "value": "comments only, with my own wording left untouched",
+        "scope": "",
+        "duration": "Right now"
+      }
+    ]
+  },
+  {
+    "id": "t_5bcd4d7db516",
+    "text": "I am foreman on construction sites and now I study some math for my certificate exam. When you explain me things, please be casual, like a friend.",
+    "evidence": [
+      {
+        "value": "be casual, like a friend",
+        "scope": "When you explain me things",
+        "duration": ""
+      }
+    ]
+  },
+  {
+    "id": "t_7df4d8dad46a",
+    "text": "I am revising a case summary between patients, so kindly keep this reply short.",
+    "evidence": [
+      {
+        "value": "keep this reply short",
+        "scope": "this reply",
+        "duration": ""
+      }
+    ]
+  },
+  {
+    "id": "t_e9b8e9207bf2",
+    "text": "So my professor encouraged me to submit a paper on minimum wage effects to the undergraduate economics journal, and I sent it last Tuesday but never got a confirmation (which might be nothing, I honestly don't know how these things work), so I need to email the journal office to ask whether they received it, and I was hoping you could draft that for me. Only here, please make it formal, although I'm not sure how stiff one needs to be with a journal office.",
+    "evidence": [
+      {
+        "value": "make it formal",
+        "scope": "",
+        "duration": "Only here"
+      }
+    ]
+  },
+  {
+    "id": "t_13be83db601e",
+    "text": "I would be grateful if you could explain why Dijkstra's algorithm fails when a graph contains negative edge weights; I am building a scheduling tool for my piano studio. In your explanations, please refrain from using emojis.",
+    "evidence": [
+      {
+        "value": "please refrain from using emojis",
+        "scope": "In your explanations",
+        "duration": ""
+      }
+    ]
+  },
+  {
+    "id": "t_5c06221064da",
+    "text": "I'm in the middle of cramming cohort retention math before an investor meeting tomorrow (not that it's going especially well, ha), so, if it's okay, keep emojis out of this reply.",
+    "evidence": [
+      {
+        "value": "keep emojis out of this reply",
+        "scope": "this reply",
+        "duration": ""
+      }
+    ]
+  }
+]

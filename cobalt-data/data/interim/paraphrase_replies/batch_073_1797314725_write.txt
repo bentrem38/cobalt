@@ -1,0 +1,107 @@
+[
+ {
+  "id": "t_b8f50fe1517d",
+  "text": "I teach history at a high school and I am preparing the lesson for next week. Can you explain to me how the Cold War began, what were the origins between the US and the Soviet Union? In any explanation you give me, no emojis please.",
+  "evidence": [
+   {"value": "no emojis", "scope": "In any explanation you give me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_d09daf609ec4",
+  "text": "ugh u changed all my sentences there lol. when ur editing my stuff just leave comments and keep my wording, and use the oxford comma too",
+  "evidence": [
+   {"value": "just leave comments and keep my wording", "scope": "when ur editing my stuff", "duration": ""},
+   {"value": "use the oxford comma too", "scope": "when ur editing my stuff", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_d55f411540b1",
+  "text": "next one: i need an email to the city about the pothole on Alder St outside our rehearsal hall, it's been there for weeks and someone's gonna wreck a tire. also whatever u write for me, put it in bullet points pls",
+  "evidence": [
+   {"value": "put it in bullet points", "scope": "whatever u write for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_62995683185e",
+  "text": "That was useful, though I'll admit, and forgive the ramble, that after forty years of writing pump-station specs I read everything twice and a stiff reply makes me squint. So when you edit my writing, always keep the tone casual and mention the sources you're relying on, whether that's a style guide or a dictionary or whatever else you drew from.",
+  "evidence": [
+   {"value": "keep the tone casual", "scope": "when you edit my writing", "duration": "always"},
+   {"value": "mention the sources you're relying on", "scope": "when you edit my writing", "duration": "always"}
+  ]
+ },
+ {
+  "id": "t_b6c790fe2054",
+  "text": "About the OSI model stuff we went over earlier, I keep mixing up layers 4 and 5, probably because I was reading it at 3am, ha. Anyway, between rounds at the lobby desk I get hours to read, so starting today I'd like you to give me thorough, in-depth explanations whenever you tutor me.",
+  "evidence": [
+   {"value": "give me thorough, in-depth explanations", "scope": "whenever you tutor me", "duration": "starting today"}
+  ]
+ },
+ {
+  "id": "t_e2058d5785a4",
+  "text": "Email to Dana about returning her borrowed cookbook, no emojis in this one for the moment.",
+  "evidence": [
+   {"value": "no emojis", "scope": "in this one", "duration": "for the moment"}
+  ]
+ },
+ {
+  "id": "t_708d8bb6b366",
+  "text": "Quiet night at the desk, so I'm finally cleaning up my cover letters. By the way, starting today, whenever you edit something for me, I'd like you to be thorough and explain things in depth, since I've got the whole shift to read it (unless a delivery truck shows up, of course).",
+  "evidence": [
+   {"value": "be thorough and explain things in depth", "scope": "whenever you edit something for me", "duration": "starting today"}
+  ]
+ },
+ {
+  "id": "n_b23a012107fa",
+  "text": "Now one more thing, from my cousin's business. Hey, can you check this tagline for my travel agency: “Short trips, long memories.” Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "t_8dce871a082f",
+  "text": "Explain how credit scores are calculated. I'm studying for my electrician license and want to start my own contracting business, so I need to understand this before applying for a loan. Use the Oxford comma in this answer.",
+  "evidence": [
+   {"value": "Use the Oxford comma", "scope": "in this answer", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_2a04ed8c62ce",
+  "text": "next thing, i write manuals on the side while i finish my novel, and this step for a flatpack bookshelf is clunky: \"Insert dowel A into hole B and then align the shelf with the panel.\" can u edit it? and starting today keep ur tone casual w me pls",
+  "evidence": [
+   {"value": "keep ur tone casual", "scope": "", "duration": "starting today"}
+  ]
+ },
+ {
+  "id": "t_c07896c1b8f5",
+  "text": "I would be grateful for your help with the opening of my personal statement for a clinical residency application: \"Ever since I watched my grandfather relearn to walk after his stroke, I have known that rehabilitation would be my calling.\" For all future requests to edit my writing, please limit yourself to comments and leave my own wording intact.",
+  "evidence": [
+   {"value": "limit yourself to comments and leave my own wording intact", "scope": "to edit my writing", "duration": "For all future requests"}
+  ]
+ },
+ {
+  "id": "t_38b529e94ea1",
+  "text": "Never mind my earlier request. From here on out, put some emojis in. Write an email to the city museum about volunteering on weekends; my team of five wants to help with the kids' programs.",
+  "evidence": [
+   {"value": "put some emojis in", "scope": "", "duration": "From here on out", "update": "Never mind my earlier request"}
+  ]
+ },
+ {
+  "id": "t_0cbe2aaf81c4",
+  "text": "I'm putting together a little manual for the clinic's new kennel cabinets, since nobody else would, and I keep second-guessing step 4: \"Leave the clamps on until 3 PM, then remove them and slide the shelf into the frame.\" Could you edit it so it reads more clearly? And for this round, I'd like any times written in 24-hour time.",
+  "evidence": [
+   {"value": "any times written in 24-hour time", "scope": "", "duration": "for this round"}
+  ]
+ },
+ {
+  "id": "t_38c5312e84be",
+  "text": "That answer was clear, but I take that back about the serious tone I asked for earlier. From now on, please keep things casual when you tutor me. Could you also explain how to add 2/3 and 1/4? I still get confused about common denominators.",
+  "evidence": [
+   {"value": "keep things casual", "scope": "when you tutor me", "duration": "From now on", "update": "I take that back"}
+  ]
+ },
+ {
+  "id": "t_775626b8648c",
+  "text": "I'm about to send the next piece to the county commissioners after last night's hearing on the Maple Street bike lane, which is a little nerve-wracking since a couple of them were openly skeptical, so for this one please keep the tone formal.",
+  "evidence": [
+   {"value": "keep the tone formal", "scope": "for this one", "duration": ""}
+  ]
+ }
+]

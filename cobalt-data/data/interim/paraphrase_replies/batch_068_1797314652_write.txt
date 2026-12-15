@@ -1,0 +1,112 @@
+[
+ {
+  "id": "t_bb16149ece66",
+  "text": "Keep emails formal, tutoring casual. Also edit this museum label: \"This fossil is from a Triceratops that lived in Montana 66 million years ago, we found it in 1992.\"",
+  "evidence": [
+   {"value": "formal", "scope": "emails", "duration": ""},
+   {"value": "casual", "scope": "tutoring", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_e46d52b24ad6",
+  "text": "Polish this kids' menu blurb, throw some emojis in this one: \"Crispy chicken tenders with honey mustard dip and apple slices on the side.\"",
+  "evidence": [
+   {"value": "throw some emojis in", "scope": "this one", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_86804f801d08",
+  "text": "I've been reading about syntax between rounds at the hospital. Quick question: What does a rewrite rule mean in a formal grammar? Appreciate it!",
+  "evidence": []
+ },
+ {
+  "id": "t_99edeb482341",
+  "text": "I'm working on my coursework essays between school pickups. From now on, when you help me edit, please keep it short and only leave comments, leaving my wording as it is.",
+  "evidence": [
+   {"value": "keep it short", "scope": "when you help me edit", "duration": "From now on"},
+   {"value": "only leave comments, leaving my wording as it is", "scope": "when you help me edit", "duration": "From now on"}
+  ]
+ },
+ {
+  "id": "t_b6d1b545fb1a",
+  "text": "That answer was clear. For good, whenever you edit something I wrote, keep your notes brief, as comments only, and leave my wording alone. Now, how are emoji encoded in Unicode? I keep seeing some that take several code points.",
+  "evidence": [
+   {"value": "as comments only, and leave my wording alone", "scope": "whenever you edit something I wrote", "duration": "For good"},
+   {"value": "keep your notes brief", "scope": "whenever you edit something I wrote", "duration": "For good"}
+  ]
+ },
+ {
+  "id": "t_52b4aa52dd50",
+  "text": "Next I need an email to Maple Street Vet Clinic to move Biscuit's appointment from Tuesday at 3 pm to Thursday morning. Please include a few emojis.",
+  "evidence": [
+   {"value": "include a few emojis", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_583b234ff4ba",
+  "text": "That has \"colour\" and \"organise\" in it. Use American spelling, permanently.",
+  "evidence": [
+   {"value": "Use American spelling", "scope": "", "duration": "permanently"}
+  ]
+ },
+ {
+  "id": "t_63cfcd0a264e",
+  "text": "Too dry. Put some emojis in all your answers, but keep emojis out of emails you draft.",
+  "evidence": [
+   {"value": "Put some emojis", "scope": "in all your answers", "duration": ""},
+   {"value": "keep emojis out", "scope": "emails you draft", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_c12a53438cdd",
+  "text": "Please scratch that. As a rule, I would like your edits on my writing in bullet points. Could you now help me edit this menu description: \"Our slow-braised short rib is served over creamy polenta with a red wine reduction and crispy shallots.\"",
+  "evidence": [
+   {"value": "in bullet points", "scope": "edits on my writing", "duration": "As a rule", "update": "Please scratch that"}
+  ]
+ },
+ {
+  "id": "t_9f3040cff4e4",
+  "text": "I'm writing a review of my new wireless headphones for a class blog between clinical shifts, and I'm honestly not sure the draft says what I mean. For all future requests, whenever you're editing my writing, I'd like feedback in flowing prose without any lists, but for this one I want bullet points. Here's the draft: \"These headphones have great sound but the battery died after four hours, which is not what the box promised.\"",
+  "evidence": [
+   {"value": "feedback in flowing prose without any lists", "scope": "whenever you're editing my writing", "duration": "For all future requests"},
+   {"value": "bullet points", "scope": "", "duration": "for this one"}
+  ]
+ },
+ {
+  "id": "t_c20d5aeadf4c",
+  "text": "I noticed a smiley face in that last version. Going forward, please leave emojis out of your edits to my writing.",
+  "evidence": [
+   {"value": "leave emojis out", "scope": "your edits to my writing", "duration": "Going forward"}
+  ]
+ },
+ {
+  "id": "t_0ca563378d44",
+  "text": "I've been tweaking my clinic's patient letters all morning and, well, on second thought, going forward when you help me with emails, I'd like you to go into a lot of detail, because patients always come back with a dozen follow-up questions.",
+  "evidence": [
+   {"value": "go into a lot of detail", "scope": "when you help me with emails", "duration": "going forward", "update": "on second thought"}
+  ]
+ },
+ {
+  "id": "t_e152993fcf49",
+  "text": "I got back from a conference in Denver and my suitcase never showed up at baggage claim, so I need to write the airline about the delayed bag. Please draft the email and, for now, make it really thorough.",
+  "evidence": [
+   {"value": "make it really thorough", "scope": "", "duration": "for now"}
+  ]
+ },
+ {
+  "id": "t_2aac3c26173c",
+  "text": "Let's change that: from here on out, when you edit my writing, give detailed comments and leave my wording untouched. I'm a museum volunteer applying for a barista job, so could you look at this paragraph: \"I have greeted hundreds of visitors at the city museum, which taught me to stay friendly during rushes.\"",
+  "evidence": [
+   {"value": "give detailed comments", "scope": "when you edit my writing", "duration": "from here on out", "update": "Let's change that"},
+   {"value": "leave my wording untouched", "scope": "when you edit my writing", "duration": "from here on out", "update": "Let's change that"}
+  ]
+ },
+ {
+  "id": "t_63f09c2f818c",
+  "text": "As a rule I want bullet points in everything you write for me, but just for today, plain prose with no lists please. Can you draft an email to my soccer club about the new practice times (Tuesdays and Thursdays at 6:30 pm, starting March 4)?",
+  "evidence": [
+   {"value": "bullet points", "scope": "everything you write for me", "duration": "As a rule"},
+   {"value": "plain prose with no lists", "scope": "", "duration": "just for today"}
+  ]
+ }
+]

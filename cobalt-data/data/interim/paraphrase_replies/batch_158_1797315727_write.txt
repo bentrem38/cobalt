@@ -1,0 +1,109 @@
+[
+ {
+  "id": "t_82b699c62300",
+  "text": "Fix this bookshelf manual step: \"Attach panel C to frame with 4 short screws, dont overtighten.\" Redo it entirely and keep it casual, from here on out.",
+  "evidence": [
+   {"value": "Redo it entirely", "scope": "", "duration": "from here on out"},
+   {"value": "keep it casual", "scope": "", "duration": "from here on out"}
+  ]
+ },
+ {
+  "id": "t_f10f6f6e31d8",
+  "text": "I have to email the barn venue where my niece's wedding is being held to tell them our headcount has gone from 120 to 134 (I've reconciled the RSVP spreadsheet twice, old habits die hard), so could you draft it for me? For now, a few emojis in this one would be fun, even if it's not my usual style.",
+  "evidence": [
+   {"value": "a few emojis", "scope": "in this one", "duration": "For now"}
+  ]
+ },
+ {
+  "id": "t_acb7afb638ff",
+  "text": "Draft an email to my manager asking to take Friday off, investor demo is Thursday so I'm back Monday. Add emojis to all my emails every time, but only for this request, skip them.",
+  "evidence": [
+   {"value": "Add emojis", "scope": "all my emails", "duration": "every time"},
+   {"value": "skip them", "scope": "", "duration": "only for this request"}
+  ]
+ },
+ {
+  "id": "t_662637172b09",
+  "text": "I volunteer at a small county museum and I'm submitting an abstract to a regional history conference, due Friday. Could you help me edit it? \"Our project digitizes 400 donor letters so volunteers and researchers can search them.\" Please keep emojis out of anything you edit for me, as a rule.",
+  "evidence": [
+   {"value": "keep emojis out", "scope": "anything you edit for me", "duration": "as a rule"}
+  ]
+ },
+ {
+  "id": "t_1d06f56f971c",
+  "text": "That's a lot closer, but it still sounds a bit stiff to me, and I'm not sure my grandfather would recognize himself in it, since English isn't my first language and he never spoke this way anyway. Could you make it sound more like everyday talk, the way I'd really speak about him? Here's the line I'm stuck on: \"My grandfather taught me to fish before he taught me to read, and he never once raised his voice.\"",
+  "evidence": [
+   {"value": "make it sound more like everyday talk", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_31840504f78b",
+  "text": "I'm deep in revisions on my first novel (three drafts and counting, it's a slow process), and from this point on please leave emojis out of any edits you do for me.",
+  "evidence": [
+   {"value": "leave emojis out", "scope": "any edits you do for me", "duration": "from this point on"}
+  ]
+ },
+ {
+  "id": "t_f938c5203a0c",
+  "text": "The email to the library about my lost book is nearly right, but you gave the size in inches and I never think in those, so in every email you write for me please use metric units. (The book is a 1998 harbour lights catalogue, borrowed from the Elm Street branch, in case that helps.)",
+  "evidence": [
+   {"value": "use metric units", "scope": "every email you write for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_8c02144d246a",
+  "text": "How do I tell apart ぬ and め in hiragana? Throw in some emojis just this once.",
+  "evidence": [
+   {"value": "Throw in some emojis", "scope": "", "duration": "just this once"}
+  ]
+ },
+ {
+  "id": "t_fdeea17c37fb",
+  "text": "Better. On every edit you do, end with a question checking I understood. Now this summary line: \"This project proposes a low-cost water filter for rural schools in Kenya.\"",
+  "evidence": [
+   {"value": "end with a question checking I understood", "scope": "every edit you do", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_88bc2bd0836f",
+  "text": "That cleared up the quadratic formula for my algebra class. For this one, please include some emojis.",
+  "evidence": [
+   {"value": "include some emojis", "scope": "", "duration": "For this one"}
+  ]
+ },
+ {
+  "id": "t_595b47788dda",
+  "text": "I should be grateful if you would help me write to my landlord, Mr. Alvarez, to explain that the March rent will arrive five days late owing to a delayed client payment. Also, forget what I said before: I would now like all of the emails you draft for me to be written as bullet points, permanently.",
+  "evidence": [
+   {"value": "written as bullet points", "scope": "all of the emails you draft for me", "duration": "permanently", "update": "forget what I said before"}
+  ]
+ },
+ {
+  "id": "t_8189601d0c32",
+  "text": "I am revising the lede of a local news article about a recent sale, and I would appreciate your help editing it: \"A historic Victorian on Maple Street sold Tuesday for $1.2 million, nearly double its assessed value.\" Please scratch that earlier request for lists; in the future, I would like prose with no lists.",
+  "evidence": [
+   {"value": "prose with no lists", "scope": "", "duration": "in the future", "update": "scratch that earlier request for lists"}
+  ]
+ },
+ {
+  "id": "t_7f067ee090f7",
+  "text": "Going forward, keep it short when you edit my client emails.",
+  "evidence": [
+   {"value": "keep it short", "scope": "when you edit my client emails", "duration": "Going forward"}
+  ]
+ },
+ {
+  "id": "t_7f89980b90cb",
+  "text": "Escrow part is clear now, thank you. Please do not use emojis for me, permanently.",
+  "evidence": [
+   {"value": "do not use emojis for me", "scope": "", "duration": "permanently"}
+  ]
+ },
+ {
+  "id": "t_eb4fa92d2e06",
+  "text": "I'm writing up the spring report for our grain co-op. When you go over my writing, always leave comments only and keep my wording as it is.",
+  "evidence": [
+   {"value": "leave comments only and keep my wording as it is", "scope": "When you go over my writing", "duration": "always"}
+  ]
+ }
+]

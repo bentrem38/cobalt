@@ -1,0 +1,107 @@
+[
+ {
+  "id": "t_6bc5b6ae5f11",
+  "text": "Here is the draft of a complaint letter to my internet provider: \"I have been billed twice for the same router rental since March, and three calls to support have not fixed it.\" Could you help me edit it? For this one, please put some emojis in your reply, and leave my wording alone and just give comments on this letter.",
+  "evidence": [
+   {"value": "put some emojis in your reply", "scope": "", "duration": "For this one"},
+   {"value": "leave my wording alone and just give comments", "scope": "on this letter", "duration": "For this one"}
+  ]
+ },
+ {
+  "id": "t_2503f0c499a5",
+  "text": "next one is the readme for my little python tool that tracks crew swap requests. draft: \"This tool lets u track shift swaps. Run it with python swaps.py and it prints a list.\" can u clean it up? and from today onward pls keep ur answers short",
+  "evidence": [
+   {"value": "keep ur answers short", "scope": "", "duration": "from today onward"}
+  ]
+ },
+ {
+  "id": "t_753e385e5bb8",
+  "text": "I need a lot more depth in your feedback on this summary: \"The memo proposes mandatory nurse-to-patient ratios of 1:4 on medical-surgical units by 2026.\" Keep my wording exactly as is; comments only, please.",
+  "evidence": [
+   {"value": "a lot more depth in your feedback", "scope": "on this summary", "duration": ""},
+   {"value": "Keep my wording exactly as is; comments only", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_7cc1790bfa69",
+  "text": "Kindly draft a note to my manager explaining that the API migration will slip by roughly a week because the vendor's sandbox environment was delayed. Moreover, from today onward, I would appreciate it if you would adopt a formal register in every message you compose for me.",
+  "evidence": [
+   {"value": "adopt a formal register", "scope": "every message you compose for me", "duration": "from today onward"}
+  ]
+ },
+ {
+  "id": "t_acff07092a31",
+  "text": "need an email to my gym asking to freeze my membership for 2 months, i'm away for a summer internship. pls throw some emojis into this email",
+  "evidence": [
+   {"value": "throw some emojis into", "scope": "this email", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_4c73a7f59cbc",
+  "text": "Edit this community bulletin announcement: \"Yard sale at the park pavilion Saturday 9am, all proceeds go to the library.\" Use bullet points for everything you give me.",
+  "evidence": [
+   {"value": "Use bullet points", "scope": "for everything you give me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_2477713d89d5",
+  "text": "I've been sending quite a few messages to my clinical placement coordinator lately, and I realize I never mentioned this, so starting today please keep emojis out of any email you help me write; I know it's a small thing, but it matters to me.",
+  "evidence": [
+   {"value": "keep emojis out", "scope": "any email you help me write", "duration": "starting today"}
+  ]
+ },
+ {
+  "id": "t_a8d058b53898",
+  "text": "Typing between school runs. Keep it short as a rule.",
+  "evidence": [
+   {"value": "Keep it short", "scope": "", "duration": "as a rule"}
+  ]
+ },
+ {
+  "id": "t_dc8505b6bf4d",
+  "text": "I need to email a recruiter at a pharma company to confirm my interview slot for Thursday at 2pm, though I might also have to ask about Friday morning because of a lab meeting, so could you help me draft that? Also, from here on out, in any email you help me with that includes a code example, please use Python for it, since that's what I script my data analysis in.",
+  "evidence": [
+   {"value": "use Python for it", "scope": "in any email you help me with that includes a code example", "duration": "from here on out"}
+  ]
+ },
+ {
+  "id": "n_978df7130c38",
+  "text": "Picking up where we left off, I'm still a little puzzled about how to read a nutrition label. My patients keep asking me about serving size versus the percent daily value, and I was never sure whether the %DV is really based on a 2,000 calorie diet or if that changes, and honestly I'd like to explain it properly to them. How do I read those parts of the label?",
+  "evidence": []
+ },
+ {
+  "id": "t_7fe843cf5d2a",
+  "text": "Give me a detailed answer. Only here.",
+  "evidence": [
+   {"value": "Give me a detailed answer", "scope": "", "duration": "Only here"}
+  ]
+ },
+ {
+  "id": "t_97bc9c1b8d6d",
+  "text": "Please, by default you give me answers with many details, because I am a piano teacher and I want to understand deeply.",
+  "evidence": [
+   {"value": "give me answers with many details", "scope": "", "duration": "by default"}
+  ]
+ },
+ {
+  "id": "t_841322d64395",
+  "text": "I am revisiting amortization schedules in preparation for a certification exam. As a rule, I would appreciate it if you concluded with a question to check my understanding.",
+  "evidence": [
+   {"value": "concluded with a question to check my understanding", "scope": "", "duration": "As a rule"}
+  ]
+ },
+ {
+  "id": "t_30634f192b44",
+  "text": "I write the monthly announcements for our community bulletin since I retired, and I'm checking this one before it goes to print: \"Spanish conversation circle meets Tuesdays at 10am in the library annex, all levels welcome.\" Could you edit it for me? Going forward, give me bullet points whenever you do editing work for me.",
+  "evidence": [
+   {"value": "give me bullet points", "scope": "whenever you do editing work for me", "duration": "Going forward"}
+  ]
+ },
+ {
+  "id": "t_cd1a84f60be3",
+  "text": "Could you edit these meeting minutes for our neighborhood association? \"The board voted 5-2 to repaint the clubhouse in May. Treasurer reported a balance of $4,200.\" For this one, please keep your reply short.",
+  "evidence": [
+   {"value": "keep your reply short", "scope": "", "duration": "For this one"}
+  ]
+ }
+]

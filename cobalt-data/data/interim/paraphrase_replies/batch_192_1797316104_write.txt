@@ -1,0 +1,110 @@
+[
+ {
+  "id": "t_03fb94263b0c",
+  "text": "I'm squeezing in a travel blog assignment for my class while the kids are at school, and I'd love some help polishing this paragraph about Lisbon: \"We wandered up to the Alfama at sunset and the tiles was glowing everywhere, it was the best day of our trip.\" When you edit my writing I like the feedback as flowing sentences, no lists, but on this one, bullet points please, since I want to work through the fixes one by one.",
+  "evidence": [
+   {"value": "flowing sentences, no lists", "scope": "When you edit my writing", "duration": ""},
+   {"value": "bullet points please", "scope": "", "duration": "on this one"}
+  ]
+ },
+ {
+  "id": "t_ac2f7c04a5be",
+  "text": "I interviewed yesterday for a project coordinator job while my two kids were at preschool, and I need to send a thank-you email to the hiring manager, Ms. Alvarez, tonight. Could you write it and throw in a few emojis?",
+  "evidence": [
+   {"value": "throw in a few emojis", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_47d6a5569eee",
+  "text": "I'm buying a used van for my pastry business's deliveries and the loan paperwork is confusing me. How does interest on a car loan actually work? Also, please always avoid exclamation marks.",
+  "evidence": [
+   {"value": "avoid exclamation marks", "scope": "", "duration": "always"}
+  ]
+ },
+ {
+  "id": "t_101f3560f2a8",
+  "text": "need an email to the hotel to move my booking from may 3-5 to may 10-12, the res is under Okafor. also every time i ask u to explain stuff, go into lots of detail, but every time it's an email keep it short pls",
+  "evidence": [
+   {"value": "go into lots of detail", "scope": "i ask u to explain stuff", "duration": "every time"},
+   {"value": "keep it short", "scope": "it's an email", "duration": "every time"}
+  ]
+ },
+ {
+  "id": "t_dc099dc5cf6c",
+  "text": "Email to Dana re shared budget spreadsheet: two formulas broke in tab 2. I want my emails as bullet points.",
+  "evidence": [
+   {"value": "bullet points", "scope": "my emails", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_6004123c8ed5",
+  "text": "Back to the double charge on my software subscription. I spotted it while reconciling my card statement and the chat bot was useless, so can you write an email to customer support about the billing error? When you write my emails, make them sound easygoing and conversational rather than stiff.",
+  "evidence": [
+   {"value": "make them sound easygoing and conversational rather than stiff", "scope": "When you write my emails", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_cda923860e7d",
+  "text": "I'm polishing the discussion section of a paper on hippocampal replay, and, just this once, I'd like you to close your reply with a quick question that checks whether I've understood things, if that's not too much trouble.",
+  "evidence": [
+   {"value": "close your reply with a quick question that checks whether I've understood things", "scope": "", "duration": "just this once"}
+  ]
+ },
+ {
+  "id": "t_288cd96ac78e",
+  "text": "I am revising our staff handbook before tonight's dinner service. For this round, I would be grateful if you could keep things brief and formal.",
+  "evidence": [
+   {"value": "keep things brief", "scope": "", "duration": "For this round"},
+   {"value": "formal", "scope": "", "duration": "For this round"}
+  ]
+ },
+ {
+  "id": "n_bb70b0632713",
+  "text": "Hi! Please check the grammar here: “Each bullet point summarize one finding.” Thanks!",
+  "evidence": []
+ },
+ {
+  "id": "t_c07f628d3d67",
+  "text": "I teach high-school history and I'm planning a unit on the French Revolution. In everything you help me with, please keep your tone formal.",
+  "evidence": [
+   {"value": "keep your tone formal", "scope": "In everything you help me with", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_10a30e57e999",
+  "text": "That last caption fix was helpful. As a rule, please include a few emojis.",
+  "evidence": [
+   {"value": "include a few emojis", "scope": "", "duration": "As a rule"}
+  ]
+ },
+ {
+  "id": "t_65a081c8948a",
+  "text": "Forget what I said before. By default, for emails keep it short, and when you edit my writing give thorough, detailed feedback. Now write an email to Professor Nguyen saying I'll miss Thursday's lecture because of a dentist appointment.",
+  "evidence": [
+   {"value": "keep it short", "scope": "for emails", "duration": "By default", "update": "Forget what I said before"},
+   {"value": "give thorough, detailed feedback", "scope": "when you edit my writing", "duration": "By default", "update": "Forget what I said before"}
+  ]
+ },
+ {
+  "id": "t_bce4a203b4b4",
+  "text": "Moving on to the last piece of my dissertation. For this round, please redo this acknowledgments paragraph from scratch instead of making small tweaks: \"I would like to thank my advisor Dr. Lin for his guidance, and my labmates for the coffee and support.\"",
+  "evidence": [
+   {"value": "redo this acknowledgments paragraph from scratch", "scope": "this acknowledgments paragraph", "duration": "For this round"}
+  ]
+ },
+ {
+  "id": "t_ea840d610834",
+  "text": "writing a bunch of emails to lit agents this week lol. in anything u write for me pls no emojis",
+  "evidence": [
+   {"value": "no emojis", "scope": "in anything u write for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_cf43a3ed0f5e",
+  "text": "I'm a policy researcher finishing a white paper on housing vouchers and will be sending sections over to you. From this point on, when you edit my sections, just leave comments without changing my wording, and keep the comments light and conversational.",
+  "evidence": [
+   {"value": "just leave comments without changing my wording", "scope": "when you edit my sections", "duration": "From this point on"},
+   {"value": "keep the comments light and conversational", "scope": "when you edit my sections", "duration": "From this point on"}
+  ]
+ }
+]

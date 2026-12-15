@@ -1,0 +1,106 @@
+[
+ {
+  "id": "t_0f2799c7c9f7",
+  "text": "Next one, put some emojis in your answer: why does iambic pentameter stick to five feet instead of four or six?",
+  "evidence": [
+   {"value": "put some emojis in your answer", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_175f09efcdfa",
+  "text": "While I prepare for my qualifying exams, I would ask that you speak to me in a casual manner and mention your sources in every explanation or worked problem you give me, for good.",
+  "evidence": [
+   {"value": "speak to me in a casual manner", "scope": "in every explanation or worked problem you give me", "duration": "for good"},
+   {"value": "mention your sources", "scope": "in every explanation or worked problem you give me", "duration": "for good"}
+  ]
+ },
+ {
+  "id": "t_d4e87efb0b7c",
+  "text": "u rewrote half my sentence lol. by default when i ask u to edit things, just leave comments and don't touch my wording pls",
+  "evidence": [
+   {"value": "just leave comments and don't touch my wording", "scope": "when i ask u to edit things", "duration": "by default"}
+  ]
+ },
+ {
+  "id": "t_48e8bd71f9e0",
+  "text": "nice edit, thx. for all future requests to edit my writing, put the key terms in bold pls",
+  "evidence": [
+   {"value": "put the key terms in bold", "scope": "requests to edit my writing", "duration": "for all future requests"}
+  ]
+ },
+ {
+  "id": "t_f886a2db9024",
+  "text": "That reads well, but on this one, please give me bullet points with a summary first. It's the email to the Journal of Applied Accounting office asking whether our manuscript 4821 has gone out to reviewers yet.",
+  "evidence": [
+   {"value": "give me bullet points", "scope": "", "duration": "on this one"},
+   {"value": "a summary first", "scope": "", "duration": "on this one"}
+  ]
+ },
+ {
+  "id": "t_da9814aaaa28",
+  "text": "Could you walk me through building a truth table for (P → Q) ∧ ¬Q? If you use any real-world example with times, like bus schedules, please give them in 24-hour time in this answer.",
+  "evidence": [
+   {"value": "give them in 24-hour time", "scope": "this answer", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_c5c5a9adbabd",
+  "text": "The draft reads fine, though I realize I should say something: as a rule I want no emojis in any emails you write for me, since most of what I send touches clients' paperwork and I like it to look serious. But just this once, work in a few emojis, because this note to my tax preparer about the missing 1099-INT and the mortgage interest form is going to my cousin and she'd find it funny.",
+  "evidence": [
+   {"value": "no emojis", "scope": "in any emails you write for me", "duration": "as a rule"},
+   {"value": "work in a few emojis", "scope": "", "duration": "just this once"}
+  ]
+ },
+ {
+  "id": "t_9d7218fd88b6",
+  "text": "That answer was rather brief for my purposes. Would you kindly go into considerably more depth?",
+  "evidence": [
+   {"value": "go into considerably more depth", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_c95130a7e1b2",
+  "text": "Regarding the reminder messages I send from our clinic's front desk, let's change that: in the emails I ask you to help with, please use no exclamation marks.",
+  "evidence": [
+   {"value": "please use no exclamation marks", "scope": "in the emails I ask you to help with", "duration": "", "update": "let's change that"}
+  ]
+ },
+ {
+  "id": "t_f8cf23c9d1fe",
+  "text": "I am an international student, and I will be sending you drafts of my coursework essays regularly. I would like you, for good, to answer in flowing prose and never in lists, whether you are correcting my essays or answering my questions.",
+  "evidence": [
+   {"value": "answer in flowing prose and never in lists", "scope": "whether you are correcting my essays or answering my questions", "duration": "for good"}
+  ]
+ },
+ {
+  "id": "n_667f1941aac0",
+  "text": "Following on from what you said about taxation, I should explain that I'm a data analyst taking an evening history course and my midterm is on Thursday. How much did the bread price spikes of 1788-89 contribute to the revolution compared with the fiscal crisis?",
+  "evidence": []
+ },
+ {
+  "id": "n_570a330bc61d",
+  "text": "Could you please explain the concept of opportunity cost? I understand it as the value of the next best alternative, but I am unsure how it applies to a decision such as choosing between two job offers.",
+  "evidence": []
+ },
+ {
+  "id": "t_1b3caaa1384e",
+  "text": "I take that back, what I said earlier. For everything I ask you, edits and explanations alike, please go into detail. Here's the paragraph from my college application essay that I'd like help editing: \"I have worked as an electrician for six years, and I want to go to college so I can become a engineer. My dad was a electrician too and he taught me alot.\"",
+  "evidence": [
+   {"value": "please go into detail", "scope": "For everything I ask you, edits and explanations alike", "duration": "", "update": "I take that back"}
+  ]
+ },
+ {
+  "id": "t_936667c657be",
+  "text": "I know this is a small thing, and I'm probably overthinking it since I'm only studying for the CPA exam, but when you're tutoring me on the material, from here on out could you keep your tone formal? It just helps me get into the right mindset.",
+  "evidence": [
+   {"value": "keep your tone formal", "scope": "when you're tutoring me on the material", "duration": "from here on out"}
+  ]
+ },
+ {
+  "id": "t_03d4e788cb63",
+  "text": "this is just tiny tweaks tbh. when i send u something to edit, just redo the whole thing",
+  "evidence": [
+   {"value": "just redo the whole thing", "scope": "when i send u something to edit", "duration": ""}
+  ]
+ }
+]

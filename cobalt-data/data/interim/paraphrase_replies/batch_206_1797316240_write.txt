@@ -1,0 +1,105 @@
+[
+ {
+  "id": "t_b951c1cff59e",
+  "text": "I'm sending the server room maintenance schedule to my colleagues in Lisbon tomorrow, and they get confused by anything that isn't metric. Only here, use metric units and add some emojis.",
+  "evidence": [
+   {"value": "use metric units", "scope": "", "duration": "Only here"},
+   {"value": "add some emojis", "scope": "", "duration": "Only here"}
+  ]
+ },
+ {
+  "id": "t_c56ef464372a",
+  "text": "Starting today, give me detailed answers. What are the steps of the scientific method?",
+  "evidence": [
+   {"value": "give me detailed answers", "scope": "", "duration": "Starting today"}
+  ]
+ },
+ {
+  "id": "n_1d96499904d0",
+  "text": "Hi! What is prose poetry, and who started writing it? Thanks!",
+  "evidence": []
+ },
+ {
+  "id": "t_cde715658c2e",
+  "text": "I would be grateful if you could explain how long short-term memory (LSTM) networks work, as the term came up in a forecasting tool we use to plan our butter orders. I would also ask that this explanation be given in flowing prose, without any lists.",
+  "evidence": [
+   {"value": "be given in flowing prose, without any lists", "scope": "this explanation", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_3dfdb4b79ef9",
+  "text": "hmm the wwi unit update is hard to skim. starting today can u do bullet points",
+  "evidence": [
+   {"value": "do bullet points", "scope": "", "duration": "starting today"}
+  ]
+ },
+ {
+  "id": "t_6104fe150ee4",
+  "text": "For all future requests when I ask you to edit my texts for the museum tours, please do a full rewrite and put also some emojis. I think this will be more easy for me, because I am only volunteer and my English is not perfect.",
+  "evidence": [
+   {"value": "do a full rewrite", "scope": "when I ask you to edit my texts for the museum tours", "duration": "For all future requests"},
+   {"value": "put also some emojis", "scope": "when I ask you to edit my texts for the museum tours", "duration": "For all future requests"}
+  ]
+ },
+ {
+  "id": "t_b316d14557f5",
+  "text": "Those small tweaks barely changed anything, and my manager wants this on her desk by 5 since I'm only the intern. For now, just redo the whole thing from the ground up.",
+  "evidence": [
+   {"value": "redo the whole thing from the ground up", "scope": "", "duration": "For now"}
+  ]
+ },
+ {
+  "id": "t_379c3f7ede57",
+  "text": "Edit this wireless headphones review: \"Bought these headphones for my commute. Sound is great but the case feels cheap and the battery dies fast.\" Also, any emails you write me should include some emojis.",
+  "evidence": [
+   {"value": "include some emojis", "scope": "any emails you write me", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_4a5a41713fbe",
+  "text": "I'm submitting a K99 grant application next month and need a letter from my former PI, Professor Alvarez, who supervised my PhD. Can you help me write an email asking her for a recommendation letter?",
+  "evidence": []
+ },
+ {
+  "id": "t_1e4d60fed886",
+  "text": "I'm going through the spring newsletter for my candle shop tonight, and I keep second-guessing every line, so what I'd really like is notes on what's off, with my own wording left exactly as it is, and, if it's not a bother, please go with the Oxford comma wherever it comes up.",
+  "evidence": [
+   {"value": "notes on what's off, with my own wording left exactly as it is", "scope": "", "duration": ""},
+   {"value": "go with the Oxford comma", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_2200d8ea4cd3",
+  "text": "Too long. Keep it short, comments only, leave my wording as is. Podcast episode description: \"This week we walk through how zoning reform could cut commute times in mid-sized cities.\"",
+  "evidence": [
+   {"value": "Keep it short", "scope": "", "duration": ""},
+   {"value": "comments only, leave my wording as is", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_f4319a9ba9ce",
+  "text": "Next is the acknowledgments section of my dissertation. Edit this: \"I would like to thank Dr. Okafor for her guidance, and the lab staff who kept the freezers running at 3 a.m.\"",
+  "evidence": []
+ },
+ {
+  "id": "t_b7249bb1cc4d",
+  "text": "Better. Now edit this menu description: \"Grilled salmon with lemon butter over rice and steamed greens.\" And from now on some emojis in your tutoring explanations.",
+  "evidence": [
+   {"value": "some emojis", "scope": "in your tutoring explanations", "duration": "from now on"}
+  ]
+ },
+ {
+  "id": "t_903f0c181da7",
+  "text": "sent that to my flour supplier lol. whatever i ask u for, keep ur answers short pls, im elbow deep in dough half the time",
+  "evidence": [
+   {"value": "keep ur answers short", "scope": "whatever i ask u for", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_d0c368e7f9a6",
+  "text": "I only get a few minutes between prescriptions, and that was a lot to get through. Please keep it short, permanently. Anyway, how do aperture and shutter speed trade off against each other when I'm shooting photos?",
+  "evidence": [
+   {"value": "keep it short", "scope": "", "duration": "permanently"}
+  ]
+ }
+]

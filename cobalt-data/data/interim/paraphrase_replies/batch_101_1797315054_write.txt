@@ -1,0 +1,105 @@
+[
+ {
+  "id": "t_19d32201c6fd",
+  "text": "lowkey writing to our reagent vendor about backordered pipette tips, so make this reply formal pls",
+  "evidence": [
+   {"value": "formal", "scope": "this reply", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_eb2ba58b3315",
+  "text": "Okay, I have one more thing what confuse me. I read many studies for my patients and my colleague say about this in her stats class. What's the casual inference fallacy people mention in stats class?",
+  "evidence": []
+ },
+ {
+  "id": "n_4a2a1c379b5a",
+  "text": "I am grateful for that explanation. I have a further question, if I may: what were the principal causes of the French Revolution? I recall reading that the price of bread and poor harvests played a part, which naturally interests me as a farmer.",
+  "evidence": []
+ },
+ {
+  "id": "t_a388119da7eb",
+  "text": "Edit this wireless headphones review, short reply for this one: \"Battery lasts forever and the sound is crisp, but the ear cups get hot after an hour.\"",
+  "evidence": [
+   {"value": "short reply", "scope": "this one", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_53598d5639aa",
+  "text": "Here's another one: please edit this paragraph from my book report. For all editing you do for me, use British spelling and no emojis. \"Bilbo's journey show that courage don't need to be loud, he earn respect of the dwarves by being calm and clever.\"",
+  "evidence": [
+   {"value": "use British spelling", "scope": "For all editing you do for me", "duration": ""},
+   {"value": "no emojis", "scope": "For all editing you do for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_5b4172a5d3f5",
+  "text": "I want to improve one paragraph of my scholarship essay, please edit it: \"Since I was child I work in laboratory with my uncle, and this make me want to study biochemistry.\" Also, please use bullet points for my editing requests in the future.",
+  "evidence": [
+   {"value": "use bullet points", "scope": "for my editing requests", "duration": "in the future"}
+  ]
+ },
+ {
+  "id": "t_48e3777f977e",
+  "text": "Can you explain how volcanoes erupt? I keep watching lava videos lately and I would like to understand the actual mechanism. Also, for any editing work I send you, keep the replies short and in a formal tone.",
+  "evidence": [
+   {"value": "short", "scope": "for any editing work I send you", "duration": ""},
+   {"value": "formal tone", "scope": "for any editing work I send you", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_376900bb9466",
+  "text": "Oh, that's quite a bit longer than I was hoping for, and I do appreciate the effort, really. I volunteer at the museum on weekends and I'm also handling a little rental unit on the side, so I'm asking about the note to my tenant Mr. Alvarez regarding the inspection next Thursday, and honestly I think any email you write for me should come out short, since I never read past the first few lines of anything myself, ha.",
+  "evidence": [
+   {"value": "come out short", "scope": "any email you write for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_3beae998e912",
+  "text": "So I'm in my second year of nursing school and our informatics professor mentioned these networks in passing, something about predicting patient vitals, and now I can't stop thinking about it, though I'm not a math person at all. Quick question: Can you explain how long short-term memory networks work? Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "t_527ddb4a160e",
+  "text": "I need to write to the city about a residential parking permit near the school, since my old one lapsed after I moved apartments. From this point on, please make any emails you write for me detailed, but for this one, keep it short.",
+  "evidence": [
+   {"value": "make any emails you write for me detailed", "scope": "any emails you write for me", "duration": "From this point on"},
+   {"value": "keep it short", "scope": "", "duration": "for this one"}
+  ]
+ },
+ {
+  "id": "t_e6d2fcdda3bc",
+  "text": "can u walk me thru the steps of the scientific method, helping my kid w her science fair project. also pls use bullet points for any editing stuff i send u, permanently",
+  "evidence": [
+   {"value": "use bullet points", "scope": "any editing stuff i send u", "duration": "permanently"}
+  ]
+ },
+ {
+  "id": "t_ce581f1dae16",
+  "text": "That draft is satisfactory in substance. I would be grateful if, for this particular one, you would place a summary first. The email is to the caterer regarding the menu change: we are replacing the salmon with a vegetarian lasagna for the open house on the 22nd.",
+  "evidence": [
+   {"value": "place a summary first", "scope": "", "duration": "for this particular one"}
+  ]
+ },
+ {
+  "id": "t_9589c6ecd739",
+  "text": "Make this reply casual. Writing up a note about the loading dock door found propped open at 3 a.m.",
+  "evidence": [
+   {"value": "casual", "scope": "this reply", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_bfc078a30a04",
+  "text": "Explaining topics to me: prose, no lists. Prepping a unit on the Industrial Revolution.",
+  "evidence": [
+   {"value": "prose, no lists", "scope": "Explaining topics to me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_8ffb250e3678",
+  "text": "You only fix few words here and there. I want the whole thing redone from zero, always. And no emojis, always, I do not like them in my shop messages.",
+  "evidence": [
+   {"value": "the whole thing redone from zero", "scope": "", "duration": "always"},
+   {"value": "no emojis", "scope": "", "duration": "always"}
+  ]
+ }
+]

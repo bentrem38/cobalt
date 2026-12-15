@@ -1,0 +1,111 @@
+[
+ {
+  "id": "t_d9e526de4a1b",
+  "text": "Regarding the abstract for my conference talk on how choral singers coordinate their breathing, here is the current draft: \"We studied breathing in amateur choirs. Singers tended to inhale together before long phrases.\" On this one, I would appreciate it if you would redo the whole abstract from the ground up.",
+  "evidence": [
+   {"value": "redo the whole abstract from the ground up", "scope": "the whole abstract", "duration": "On this one"}
+  ]
+ },
+ {
+  "id": "t_1f7ccdbd5d15",
+  "text": "This version is good, I can use it for my case summary. For all future requests, please add some emojis, I like to see them.",
+  "evidence": [
+   {"value": "please add some emojis", "scope": "", "duration": "For all future requests"}
+  ]
+ },
+ {
+  "id": "t_ce69498747e6",
+  "text": "For when you are editing my writing, please give detailed answers. But when you are teaching me some concept, keep it short.",
+  "evidence": [
+   {"value": "please give detailed answers", "scope": "when you are editing my writing", "duration": ""},
+   {"value": "keep it short", "scope": "when you are teaching me some concept", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_10e7f2032d79",
+  "text": "I am drafting my first novel and expect to lean on you for correspondence with literary agents. By default, please compose any emails I ask you for in flowing sentences, with no lists.",
+  "evidence": [
+   {"value": "in flowing sentences, with no lists", "scope": "any emails I ask you for", "duration": "By default"}
+  ]
+ },
+ {
+  "id": "t_8d835f755223",
+  "text": "Explain opportunity cost? Say I take on one more student vs. keep a free Saturday slot. No emojis for now.",
+  "evidence": [
+   {"value": "No emojis", "scope": "", "duration": "for now"}
+  ]
+ },
+ {
+  "id": "t_5940c520a09d",
+  "text": "I am revising a care-plan paper for my nursing course. This time, I would appreciate an answer with plenty of detail, and a complete redo from scratch.",
+  "evidence": [
+   {"value": "an answer with plenty of detail", "scope": "", "duration": "This time"},
+   {"value": "a complete redo from scratch", "scope": "", "duration": "This time"}
+  ]
+ },
+ {
+  "id": "n_2adbaaa276c9",
+  "text": "Hey, please fix the grammar here: “The formal dinner were held in the main hall.”",
+  "evidence": []
+ },
+ {
+  "id": "t_bc0d7568ba5b",
+  "text": "So last night I stayed up in the back field with my old camera and got a long-exposure shot of the stars wheeling over our barn, and I want to post it but I'm not sure the caption is any good: \"Star trails above the barn, forty minutes of exposure.\" Could you help me edit it, and add a few emojis while you're at it?",
+  "evidence": [
+   {"value": "add a few emojis", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_9606ae2d0971",
+  "text": "Next up is my grandfather's eulogy, which I'm honestly a little nervous about, since he's the one who taught me to love books, and the opening I have so far is: \"My grandfather read to me every night, and I never wanted him to stop.\" This time, could you give this eulogy a complete rewrite and put the key terms in bold?",
+  "evidence": [
+   {"value": "a complete rewrite", "scope": "this eulogy", "duration": "This time"},
+   {"value": "put the key terms in bold", "scope": "this eulogy", "duration": "This time"}
+  ]
+ },
+ {
+  "id": "t_9b6742cb09ea",
+  "text": "I'm an international student here and I will probably come to you quite a lot this semester, and I'm a little shy about asking, but I wanted to say it at the start: for all future requests please don't use any emojis at all.",
+  "evidence": [
+   {"value": "please don't use any emojis at all", "scope": "", "duration": "for all future requests"}
+  ]
+ },
+ {
+  "id": "t_9225122d18d8",
+  "text": "My team bought three tickets to the Harbor Tech Summit, but it got moved to a week when we're all at a client launch, so I need to ask the organizer for a refund. Could you write this email in bullet points and keep it short?",
+  "evidence": [
+   {"value": "in bullet points", "scope": "this email", "duration": ""},
+   {"value": "keep it short", "scope": "this email", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_d948f138f5ea",
+  "text": "As a rule, I would like the emails you draft for me to use bullet points, while your tutoring explanations should be written in prose, with no lists.",
+  "evidence": [
+   {"value": "use bullet points", "scope": "the emails you draft for me", "duration": "As a rule"},
+   {"value": "written in prose, with no lists", "scope": "your tutoring explanations", "duration": "As a rule"}
+  ]
+ },
+ {
+  "id": "t_cabe391995a0",
+  "text": "pls write an email to the formal-wear rental shop to move my suit fitting to thursday at 4. no emojis in any emails u write for me in general, but for the moment pls throw a few emojis in",
+  "evidence": [
+   {"value": "no emojis", "scope": "in any emails u write for me", "duration": ""},
+   {"value": "throw a few emojis in", "scope": "", "duration": "for the moment"}
+  ]
+ },
+ {
+  "id": "t_afe0552e2b55",
+  "text": "On second thought, I want emojis in my emails every time. Now please write one to the photographer about when he deliver the wedding photos, the proofs by 12 May and the final ones by 2 June.",
+  "evidence": [
+   {"value": "I want emojis", "scope": "in my emails", "duration": "every time", "update": "On second thought"}
+  ]
+ },
+ {
+  "id": "t_44e747bfe885",
+  "text": "That walkthrough was clear, and I need it for the safety-certification exam I'm sitting next Friday after long days on site. I've rethought this: from now on, please put some emojis in whenever you edit my writing.",
+  "evidence": [
+   {"value": "please put some emojis in", "scope": "whenever you edit my writing", "duration": "from now on", "update": "I've rethought this"}
+  ]
+ }
+]
