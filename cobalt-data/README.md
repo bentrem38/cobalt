@@ -16,9 +16,9 @@ Built from the templates alone; paraphrases and human-written messages are added
 
 | | |
 |---|---|
-| Messages | 5,015: train 3,144, validation 958, test 913 |
-| Preferences | 5,782, in 4,519 messages; the remaining 496 messages contain none |
-| Evaluation timelines | 40, with 496 turns and 849 leakage checks |
+| Messages | 5,197: train 3,281, validation 972, test 944 |
+| Preferences | 5,776, in 4,513 messages; the remaining 684 messages contain none |
+| Evaluation timelines | 40, with 498 turns and 841 leakage checks |
 | Build time | Under a minute on a CPU |
 
 ## Background
@@ -142,7 +142,7 @@ preference whose evidence and labels disagree with them.
 | Source | Description | How labels are obtained |
 |---|---|---|
 | Templates | Messages assembled from phrase lists in varied sentence orders | From the template slots used to build each message |
-| Paraphrases | Language-model rewrites of about three quarters of the template messages | Copied from the original message; the rewrite must contain the evidence for every label |
+| Paraphrases | Language-model versions of about three quarters of the template messages, written from their labels | Copied from the template; the new message must contain the evidence for every label |
 | Human-written | Messages written in natural language, independently of the templates | Labeled manually and checked against the rules |
 | Timelines | Multi-turn histories built from test messages | Computed by the reference settings store |
 
@@ -163,17 +163,17 @@ the time cue comes last ("... from now on").
 | `templates/preference_phrases.csv` | 59 | Phrasings of each preference, grouped into phrase families: 37 for training, 11 for validation, 11 for testing |
 | `templates/scope_phrases.csv` | 26 | Phrases naming a task (15), every task (5) or a single item (6) |
 | `templates/duration_cues.csv` | 24 | Lasting cues (6), one-off cues (6), revision phrases (5), openers and closers |
-| `templates/requests.csv` | 57 | Task requests for tutoring, email and editing: 38 used in messages, 19 reserved for timelines |
-| `templates/negatives.csv` | 24 | Hard negatives: style words used as content ("our short film"), with no preference |
+| `templates/requests.csv` | 130 | Task requests across many subjects and everyday situations, short and long, some quoting a full draft to reply to or edit, and some with words that look like preferences ("short selling", "a linked list", "formal attire"): 91 used in messages, 39 reserved for timelines |
+| `templates/negatives.csv` | 40 | Hard negatives: style words used as content ("our short film", "short-term memory"), with no preference |
 
 | Kind | Description | Example | Messages |
 |---|---|---|---|
-| single | One preference | "Going forward, keep it brief." | 3,256 |
+| single | One preference | "Going forward, keep it brief." | 3,250 |
 | pair | Two preferences with one scope and duration | "For my emails, keep it brief, and no emojis." | 695 |
 | contrast | One concept, two values, two scopes | "For everything, keep it short, but when you're tutoring me, go into depth." | 210 |
 | override | A lasting setting plus a one-off exception | "From now on, for tutoring, keep it short, but just this once, give me a detailed answer." | 208 |
 | mixed | Two concepts with different scopes | "For everything, avoid emojis, and for my emails, keep it formal." | 150 |
-| negative | No preference: style words as content, or plain requests | "Can you write an email to the film club about our short film screening on Friday?" | 496 |
+| negative | No preference: style words as content, or plain requests | "Can you write an email to the film club about our short film screening on Friday?" | 684 |
 
 **Splits.** The split is assigned by phrase family, through the `split` column of
 `templates/preference_phrases.csv`, so validation and test messages use phrasings that
@@ -182,19 +182,51 @@ leaves existing messages unchanged.
 
 ### Paraphrases
 
-`scripts/02_paraphrase.py` sends template messages, in batches of 30, to a language model
-that rewrites each whole message, request included, with free changes to wording and
-structure. The model also returns the words in its rewrite that carry each preference's
-value, scope and duration. The `import` step checks each rewrite against its original:
+`scripts/02_paraphrase.py` sends a share of the template messages (three quarters by
+default), in batches, to a language model. By default the model never sees the template
+sentence: it writes a new message from the template's labels, the task the message must
+also ask for, a situation in the chat and a writing style. With `--mode rewrite`, it
+rewords the template sentence instead. Either way the labels are copied from the
+template, never chosen by the model, and the records have `source` set to `paraphrase`.
 
-- **Hard checks** reject a rewrite: missing evidence, an altered quotation, or a broken
+Situation and style are assigned from each message's id, so every rebuild assigns the
+same ones.
+
+| Situation | Share | Description |
+|---|---|---|
+| opening | 26% | The first message of a new chat |
+| follow_up | 26% | Partway through a chat; may refer back to earlier turns |
+| reaction | 21% | Right after the assistant's answer; the preference is a reaction to it |
+| aside | 26% | The preference is mentioned in passing, before or after another request |
+
+Messages without a preference are written only as openings or follow-ups.
+
+| Style | Share | Description |
+|---|---|---|
+| terse | 11% | One quick line with only the essential words |
+| casual | 11% | Lowercase, abbreviations, loose punctuation |
+| neutral | 16% | Plain, polite full sentences |
+| formal | 16% | Careful grammar and courteous wording |
+| background | 16% | Adds a sentence or two about the writer's situation, such as a deadline |
+| wordy | 11% | Long and conversational, with an aside or a hedge |
+| second_language | 11% | Slightly unusual phrasing from a writer whose first language is not English |
+| direct | 11% | Businesslike imperatives, no greeting |
+
+The model also returns the words in its message that carry each preference's value,
+scope and duration. Accepted messages record their style in a `style` field. The `import`
+step checks each message against its template:
+
+- **Hard checks** reject a message: missing evidence, an altered quotation, or a broken
   labeling rule.
-- **Soft checks** flag a rewrite for review: a request that lost most of its content,
-  scope or time words that were dropped or added, or evidence returned for a message
-  that has no preference.
+- **Soft checks** flag a message for review: a request that lost most of its content,
+  scope or time words that were dropped or added, missing words for a preference that
+  replaces an earlier one, or evidence returned for a message that has no preference.
+  Replies to write-mode batches have file names ending in `_write`; for them these
+  heuristics use stricter word lists and ignore length, since a written message shares
+  no wording with its template.
 
-Rejected and flagged rewrites are listed in `data/interim/paraphrase_flagged.csv` with
-the reason. A flagged rewrite with `can_rescue` set to `yes` is accepted on the next
+Rejected and flagged messages are listed in `data/interim/paraphrase_flagged.csv` with
+the reason. A flagged message with `can_rescue` set to `yes` is accepted on the next
 import if its `keep` column is set to `yes`; that decision persists across rebuilds.
 
 | Route | Command | Notes |
@@ -202,13 +234,15 @@ import if its `keep` column is set to `yes`; that decision persists across rebui
 | Anthropic API (default) | `python3 scripts/02_paraphrase.py api` | Default model `claude-haiku-5-5`; `--model` selects another. `--limit N` sends only N batches |
 | OpenAI-compatible API | `... api --provider openai --model <model>` | |
 | Self-hosted server | `... api --provider openai --base-url http://localhost:8000/v1 --model <model>` | Any server with an OpenAI-compatible interface, such as vLLM or Ollama |
-| Manual | Paste a `batch_###_prompt.txt` into a chat interface | Save the answer in `data/interim/paraphrase_replies/` as a `.txt` or `.json` file |
+| Manual | Paste a `batch_###_prompt.txt` into a chat interface | Save the answer in `data/interim/paraphrase_replies/` as a `.txt` or `.json` file, with a name ending in `_write` for a write-mode batch |
 
 The API key is read from the environment variable `COBALT_API_KEY`. Batches that already
 have a reply are skipped, so an interrupted run resumes where it stopped. The `batches`
-command prints a token estimate before anything is sent (about 0.6 million input and 0.5
-million output tokens for the shipped templates), and each `api` run logs actual token
-use to `data/interim/paraphrase_usage.csv`.
+command prints a token estimate before anything is sent, and each `api` run logs actual
+token use to `data/interim/paraphrase_usage.csv`. Current Claude models think before
+answering, and thinking counts as output: `--effort` (low, medium or high; default low)
+sets how much, and `--max-tokens` (default 32,000) caps thinking and answer together. A
+reply cut off at that cap is reported and not saved.
 
 ### Human-written messages
 
@@ -233,8 +267,8 @@ These answers come from a reference settings store:
 - for a request in task T, each concept takes the current turn's one-off value, else the
   value stored for T, else the value stored for `all`.
 
-The 849 leakage checks fall into three groups: settings for another task (654), expired
-one-offs (59) and replaced settings (136). Messages with an `other` preference are
+The 841 leakage checks fall into three groups: settings for another task (623), expired
+one-offs (64) and replaced settings (154). Messages with an `other` preference are
 excluded, since no automatic checker can score them.
 
 ## Pipeline
@@ -247,7 +281,7 @@ rules and the record checks shared by every script.
 | `rebuild.py` | Runs 01, 02 import, 03, 04, 05 and 07 in order; stops at the first failure | | |
 | `00_check_setup.py` | Checks the Python version and folder layout | | |
 | `01_generate.py` | Generates labeled template messages | `templates/` | `data/raw/template_items.jsonl` |
-| `02_paraphrase.py` | Creates batches, calls a model, imports and checks rewrites | `data/raw/` | `data/interim/` |
+| `02_paraphrase.py` | Creates batches, calls a model, imports and checks the results | `data/raw/` | `data/interim/` |
 | `03_import_human.py` | Converts the human-written file into records | `annotation/human_written.csv` | `data/interim/human.jsonl` |
 | `04_build_dataset.py` | Merges sources, removes duplicates, adds spans, writes splits | `data/raw/`, `data/interim/` | `data/final/*.jsonl` |
 | `05_validate.py` | Checks every record and reports against targets | `data/final/` | `data/final/validation_report.md` |
@@ -334,7 +368,7 @@ or scripts.
 | Evidence | The exact words in a message that justify a label |
 | Basis | The labeling rule that turned evidence into a label |
 | Phrase family | A group of phrasings of one preference; the family determines the split |
-| Paraphrase | A model rewrite of a template message that keeps every label |
+| Paraphrase | A model-written version of a template message, written from its labels or reworded from its text, with every label kept |
 | Batch | A group of messages sent to a model in one request |
 | Hard negative | A message that uses style words as content and contains no preference |
 | Timeline | A multi-turn history used to evaluate the full system |

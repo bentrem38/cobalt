@@ -56,3 +56,76 @@ ed_18,editing,eval,Please proofread my acknowledgments: “We thanks the reviewe
 ed_19,editing,train,"Can you polish this email I wrote to my advisor: “Hi Dr. Lee, I wanted to ask if we could maybe move the meeting, if thats ok, thanks.”"
 ed_20,editing,train,"Here's my draft reply to a recruiter, can you improve it: “Thanks for reaching out, I am interested and available in summer, let me know next steps.”"
 ed_21,editing,eval,"Can you look over this email draft to my TA: “Sorry for the late submission, my laptop crashed and I lost the file.”"
+tu_19,tutoring,train,What is the difference between mitosis and meiosis?
+tu_20,tutoring,train,Can you walk me through how photosynthesis turns light into chemical energy?
+tu_21,tutoring,train,I'm studying for my organic chemistry final next week and I keep confusing SN1 and SN2 reactions. How do I tell them apart?
+tu_22,tutoring,train,Why did the Roman Republic turn into an empire?
+tu_23,tutoring,train,How does short selling a stock actually work?
+tu_24,tutoring,train,What is opportunity cost? An everyday example would help.
+tu_25,tutoring,train,Can you explain long division? My daughter is learning it at school and I have forgotten how it works.
+tu_26,tutoring,train,What makes a sonnet different from other kinds of poems?
+tu_27,tutoring,train,How do vaccines train the immune system?
+tu_28,tutoring,train,What is the difference between a linked list and an array?
+tu_29,tutoring,train,"What is a formal proof by induction, and when should I use one?"
+tu_30,tutoring,train,why is the sky blue
+tu_31,tutoring,train,Can you explain what supply and demand curves show? I have an intro economics quiz on Monday and the graphs confuse me.
+tu_32,tutoring,train,How do I conjugate regular -er verbs in French?
+tu_33,tutoring,train,What is a feedback loop in climate science?
+tu_34,tutoring,train,How does a bill become a law in the United States?
+tu_35,tutoring,train,What does it mean for a chord progression to resolve?
+tu_36,tutoring,train,What's the difference between weather and climate?
+tu_37,tutoring,train,How does compound interest work on a savings account?
+tu_38,tutoring,train,I'm a first-year pharmacy student. What is the difference between an agonist and an antagonist?
+tu_39,tutoring,train,"What is the central limit theorem, and why does it matter so much in statistics?"
+tu_40,tutoring,train,How does a bullet train stay stable at such high speeds?
+tu_41,tutoring,eval,What causes the seasons on Earth?
+tu_42,tutoring,eval,How do plate tectonics create mountains?
+tu_43,tutoring,eval,What is an unreliable narrator in a short story?
+tu_44,tutoring,eval,What is the difference between a virus and a bacterium?
+tu_45,tutoring,eval,How does a SQL JOIN work?
+tu_46,tutoring,eval,What was the main cause of the 2008 financial crisis?
+tu_47,tutoring,eval,I keep mixing up affect and effect. When do I use each one?
+tu_48,tutoring,eval,How do noise-cancelling headphones work?
+em_19,email,train,Write an email to my landlord asking when the broken heater will be fixed.
+em_20,email,train,Help me email my manager to request two days off next month.
+em_21,email,train,Can you write an email to the airline about my delayed bag? It has been five days and nobody has called me back.
+em_22,email,train,Draft an email to customer support asking for a refund on a blender that arrived damaged.
+em_23,email,train,Write an RSVP to my cousin's wedding saying I'll be there with one guest.
+em_24,email,train,Help me write to the volunteer coordinator at the animal shelter about weekend shifts.
+em_25,email,train,Draft an email to my team recapping the decisions from today's planning meeting.
+em_26,email,train,Can you help me reply to a job offer and ask whether the start date is flexible?
+em_27,email,train,Write an email to a client explaining that the project will be one week late.
+em_28,email,train,Help me email my son's teacher to set up a parent-teacher conference.
+em_29,email,train,Write an email to HR asking whether casual Friday applies to client-facing staff.
+em_30,email,train,Draft an email to the gym asking how to cancel my membership.
+em_31,email,train,I run a small bakery. Can you write an email to our supplier asking why the last flour delivery was short by ten bags?
+em_32,email,train,Can you write an email to my neighbor about the noise from their renovation?
+em_33,email,train,"Help me reply to this email from my building manager: “We will be doing a building inspection on Tuesday between 9 and 12. Please make sure someone is home, or let us know if that does not work.”"
+em_34,email,train,Write an email to the conference organizers asking whether formal attire is expected at the banquet.
+em_35,email,train,Draft an email to my book club with the details for our next meeting.
+em_36,email,eval,Write an email to a hotel asking whether they have a room for the weekend of the 14th.
+em_37,email,eval,Help me email the city about a pothole on my street.
+em_38,email,eval,Can you write an email to a former coworker asking for a reference?
+em_39,email,eval,Draft an email to the dentist's office to reschedule my cleaning.
+em_40,email,eval,Write an email to my sister about planning our mom's birthday dinner.
+em_41,email,eval,Help me reply to this message from a recruiter: “We liked your application and would like to schedule a 30-minute call. What times work for you?”
+ed_22,editing,train,"Can you edit this paragraph from my cover letter: “I am writing to apply for the data analyst position. I have three years of experience with Excel and SQL, and I am a fast learner who enjoy working with a team.”"
+ed_23,editing,train,"Please look over the opening line of my short story: “The rain had not stopped for six days, and Marta was beginning to think it never would.”"
+ed_24,editing,train,"Here is the first paragraph of my blog post about sourdough: “Making sourdough at home is easier then you think. All you need is flour, water, salt and alot of patience.”"
+ed_25,editing,train,Can you check this sentence from my lab report: “The solution was heated to 80 degrees and then it was cooled rapid in an ice bath.”
+ed_26,editing,train,"Please edit the opening of my personal statement: “Ever since I was young I have been fascinated by how cities work, which is why I want to study urban planning.”"
+ed_27,editing,train,"Can you improve this product description for my online shop: “Handmade ceramic mug, holds 12 oz, dishwasher safe, every one is a little different.”"
+ed_28,editing,train,"Here is my LinkedIn summary: “Marketing professional with five years experience in social media, content strategy and emoji-heavy brand voices.” Can you look it over?"
+ed_29,editing,train,"Can you look over the toast I'm giving at my brother's wedding: “I have known Sam his whole life, which mostly means I have years of embarrassing stories, but tonight I will only tell one.”"
+ed_30,editing,train,Please check the grammar in this line from my README: “This tool let you convert CSV files to JSON with one command.”
+ed_31,editing,train,"Can you look at this paragraph from my history essay: “The treaty ended the war, however it created new tensions that would last for decades. Many historians argue that it was to harsh on the losing side.”"
+ed_32,editing,train,Here's a sentence from my grant proposal: “This project will give teachers detailed feedback about how students use the reading app.” Can you improve it?
+ed_33,editing,train,"Can you edit this email I wrote to my landlord: “Hello, the kitchen faucet has been leaking since last week and it is getting worse. Could someone come take a look? I am home most evenings after 6.”"
+ed_34,editing,train,"Please proofread the caption for my photo post: “Sunrise over the lake, taken as a long exposure from the old pier.”"
+ed_35,editing,train,"Can you look at the abstract of my thesis: “This thesis examines how small farms in the region adapted to drought between 2010 and 2020. Using interviews and rainfall records, it shows that farms which diversified there crops lost less income.”"
+ed_36,editing,eval,"Can you edit this paragraph from our newsletter: “Our community garden had it's best harvest yet this year, thanks to everyone who volunteered.”"
+ed_37,editing,eval,Please look over this sentence from my cover letter: “I believe my background in retail have prepared me well for a customer-facing role.”
+ed_38,editing,eval,"Here is the opening of my op-ed: “City council should not cut funding for the public library, which serve thousands of residents every week.”"
+ed_39,editing,eval,Can you check this line from my recipe blog: “Whisk the eggs and sugar together until it become pale and fluffy.”
+ed_40,editing,eval,"Please edit this sentence from my lab report: “The results was consistent across all three trials, which suggest the method is reliable.”"
+ed_41,editing,eval,"Can you look over this message to my team: “Update: the launch moved to Thursday, please adjust your tasks and let me know if theres any blockers.”"

@@ -1,24 +1,34 @@
-"""02_paraphrase.py - rewrites template messages in natural, varied wording.
+"""02_paraphrase.py - has a language model produce natural versions of template messages.
 
 Purpose
 -------
-Template messages have exact labels but repetitive wording. A paraphrase keeps
-every label and changes the wording and sentence structure, so that a model
-trained on the data learns the language rather than the templates.
+Template messages have exact labels but repetitive wording. A language model
+produces a natural message with the same labels, so that a model trained on the
+data learns the language rather than the templates.
 
 Method
 ------
-The model rewrites the WHOLE message, request included, and may restructure it
-freely (preference after the request, split across sentences, hedged, informal).
-It never assigns labels: labels are copied from the original template message.
-It also returns the words in its rewrite that carry each preference's value,
-scope and duration (the evidence), which the import step verifies.
+Two modes, chosen when the batches are made:
+  write     (default) The model never sees the template sentence. It writes a new
+            message from the labels ("meaning"), the task the message must also
+            ask for, the chat situation and a writing style. Situations: opening
+            (first message of a chat), follow_up (partway through, may refer back),
+            reaction (right after the assistant's answer) and aside (mentioned in
+            passing). Replies to write-mode batches end in _write.
+  rewrite   The model rewords the template message, request included.
+In both modes the model never assigns labels: they are copied from the template
+message. It also returns the words in its text that carry each preference's
+value, scope and duration (the evidence), which the import step verifies.
+Each item is assigned one of eight writing styles (terse, casual, neutral,
+formal, background, wordy, second_language, direct), chosen from its id, so the
+messages vary in register and length; accepted messages record their style.
 
 Commands
 --------
   batches   Selects a share of the template messages (default 0.75) and writes
             them in batches (default 30 per batch), each with a ready-to-paste
-            prompt. Prints a token estimate for the selected batches.
+            prompt; --mode write (default) or --mode rewrite. Prints a token
+            estimate for the selected batches.
               -> data/interim/paraphrase_batches/batch_###.json
               -> data/interim/paraphrase_batches/batch_###_prompt.txt
 
@@ -36,9 +46,13 @@ Commands
                                                              a self-hosted OpenAI-compatible
                                                              server (e.g. vLLM, Ollama)
             The API key is read from the environment variable COBALT_API_KEY.
+            Anthropic requests ask for low thinking effort (--effort) and allow
+            32,000 output tokens, thinking included (--max-tokens). A reply cut
+            off at that limit is reported and not saved.
             Replies can also be produced manually: paste a batch's prompt file
             into a chat interface and save the answer in
-            data/interim/paraphrase_replies/ as a .txt or .json file.
+            data/interim/paraphrase_replies/ as a .txt or .json file, with a
+            name ending in _write (e.g. batch_001_ab_write.txt) for write mode.
 
   import    Checks every reply against its original message and keeps the
             rewrites that pass. Can be rerun at any time.
@@ -47,7 +61,10 @@ Commands
             Hard problems reject a rewrite (can_rescue = no): evidence missing
             from the rewrite, an altered quotation, or a broken labeling rule.
             Soft problems flag it (can_rescue = yes): the request lost most of
-            its content, or scope or time words were dropped or added. A flagged
+            its content, scope or time words were dropped or added, or the words
+            saying a preference replaces an earlier one are missing. For written
+            messages these heuristics use stricter word lists and ignore length,
+            since a written message shares no wording with its template. A flagged
             rewrite whose 'keep' column is set to yes is accepted on the next
             import, and the decision persists across rebuilds.
 
@@ -80,22 +97,36 @@ REPLY_DIR = INTERIM / "paraphrase_replies"
 ACCEPTED = INTERIM / "paraphrases.jsonl"
 FLAGGED = INTERIM / "paraphrase_flagged.csv"
 
-PROMPT_HEADER = """You are helping build a dataset of short messages that graduate students send to an AI assistant.
-Each item below has a "message" and a "meaning". Rewrite each message so it sounds like a different real student wrote it.
+PROMPT_HEADER = """You are helping build a dataset of messages that people send to an AI assistant: students,
+professionals and anyone else asking for an explanation, help with an email, or help editing their writing.
+Each item below has a "message", a "meaning" and a "style". Rewrite each message so it reads as if a
+different real person wrote it, in the item's style.
+
+Styles:
+- terse: one quick line with only the essential words, as if typed in a hurry; keep the request's key words.
+- casual: relaxed texting; lowercase, abbreviations such as u, pls and thx, loose punctuation.
+- neutral: plain and polite, ordinary full sentences, no slang.
+- formal: careful grammar and courteous wording, as if writing to a professional.
+- background: add one or two sentences about the person's situation (why they need this, a deadline,
+  what they already tried).
+- wordy: a long, conversational message with an aside or a hedge; a run-on sentence is fine.
+- second_language: written by someone whose first language is not English; slightly unusual word order or
+  a small grammar slip, but the meaning is clear.
+- direct: businesslike imperatives, no greeting and no thanks.
 
 Rules:
 1. Keep the meaning exactly: the same preference(s), the same tasks each one covers, and the same duration
    (this message only versus from now on). The "meaning" field lists each preference with a number.
-2. Rewrite the WHOLE message, including any task request in it. Keep what the request asks for, and keep
-   anything inside quotation marks word for word. Do not add a greeting, an explanation, or a new preference.
-3. Change the sentence structure, not just the words. Put the preference before, inside or after the
-   request; split it across two sentences; or phrase it as a polite hedge ("maybe keep it shorter?") when the
-   meaning stays the same. Make about one in three sound casual, the way students really type (lowercase,
-   abbreviations, missing punctuation and the odd typo are fine, but never inside quotation marks).
+2. Rewrite the WHOLE message, including any task request in it, and keep what the request asks for. Do not
+   add a new preference. Anything you add, such as background, must not say how answers should look, how
+   long they should be, which tasks they apply to, or how long a preference lasts.
+3. Follow the item's style, and change the sentence structure, not just the words: put the preference
+   before, inside or after the request; split it across sentences; or phrase it as a polite hedge ("maybe
+   keep it shorter?") when the meaning stays the same. Typos only where the style allows them.
 4. Where the meaning says "keep words that say which task(s)", name those tasks in your words. Where it says
    "keep words that say how long", keep a phrase that shows it ("from now on", "this time", "for now").
    Where it says "no task or time words", do not add any.
-5. Keep anything inside quotation marks exactly as it is.
+5. Keep anything inside quotation marks exactly as it is, character for character.
 6. Answer with a JSON list only: one object per item, with the keys "id" (copied exactly), "text" (your
    rewrite) and "evidence". "evidence" has one entry per numbered preference, in the same order. Each entry
    has "value", "scope" and "duration": the EXACT words, copied from your rewrite, that say what the
@@ -103,23 +134,103 @@ Rules:
    rewrite has no such words. If your rewrite says the user is changing an earlier preference ("actually,
    I changed my mind"), copy those words into "update". For a message with no preference, "evidence" is [].
 
-Example answer for one item:
-[{"id": "t_123", "text": "can u explain how attention works? oh and for emails pls keep things short from here on", "evidence": [{"value": "keep things short", "scope": "for emails", "duration": "from here on"}]}]
+Example answer for two items, the first in the formal style and the second in the background style:
+[{"id": "t_123", "text": "Could you explain how vaccines train the immune system? Also, from here on, please keep your replies brief whenever we work on emails.", "evidence": [{"value": "keep your replies brief", "scope": "whenever we work on emails", "duration": "from here on"}]},
+ {"id": "t_456", "text": "I'm applying for a research assistant job and the deadline is Friday. Just this once, could you point out the problems in my cover letter without rewriting it?", "evidence": [{"value": "point out the problems in my cover letter without rewriting it", "scope": "", "duration": "Just this once"}]}]
 
 Items:
 """
+
+WRITE_HEADER = """You are helping build a dataset of messages that people send to an AI assistant in the middle of
+real chats: students, professionals and anyone else asking for an explanation, help with an email, or help
+editing their writing. You write each message from scratch, as that person would type it.
+
+Each item has these fields:
+- "meaning": the preference(s) the message must express, numbered, with the tasks each one covers and how
+  long it lasts. "no preference" means the message only asks for its task.
+- "context": what the person is working on in this chat: tutoring, email or editing.
+- "task": something the message must also ask for, in the person's own words. Keep its subject, and copy
+  anything inside quotation marks exactly. If "task" is empty, the message may ask for something that fits
+  the context, or for nothing at all.
+- "situation": where the message falls in the chat.
+- "style": how the person writes.
+
+Situations:
+- opening: the first message of a new chat.
+- follow_up: partway through a chat; it can refer back to what came before ("ok, next one", "thanks, that helped").
+- reaction: sent right after the assistant's last answer; the preference comes as a reaction to that answer
+  ("that was a lot to read").
+- aside: the preference is mentioned in passing, before or after asking for something else.
+
+Styles:
+- terse: one quick line with only the essential words, as if typed in a hurry.
+- casual: relaxed texting; lowercase, abbreviations such as u, pls and thx, loose punctuation.
+- neutral: plain and polite, ordinary full sentences, no slang.
+- formal: careful grammar and courteous wording, as if writing to a professional.
+- background: one or two sentences about the person's situation (why they need this, a deadline, what they
+  already tried).
+- wordy: a long, conversational message with an aside or a hedge; a run-on sentence is fine.
+- second_language: written by someone whose first language is not English; slightly unusual word order or
+  a small grammar slip, but the meaning is clear.
+- direct: businesslike imperatives, no greeting and no thanks.
+
+Rules:
+1. Express exactly the preferences in "meaning", with the same tasks and the same duration, and nothing
+   else about how answers should look: no other wish about length, format, tone, emojis or editing, not even
+   in a reaction, an invented task or background.
+2. Write the way a real person would in that situation and style. Do not reuse the wording of "meaning":
+   say it the way that person would say it. Vary how messages start; not every message needs a greeting.
+3. Where the meaning says "keep words that say which task(s)", name those tasks in your own words. Where it
+   says "keep words that say how long", include a phrase that shows it ("from now on", "this time", "for
+   now"). Where it says "no task or time words", include neither.
+4. Where the meaning says the preference replaces an earlier one, say so ("actually, I changed my mind").
+5. Copy anything inside quotation marks in "task" exactly as it is, character for character.
+6. Answer with a JSON list only: one object per item, with the keys "id" (copied exactly), "text" (your
+   message) and "evidence". "evidence" has one entry per numbered preference, in the same order. Each entry
+   has "value", "scope" and "duration": the EXACT words, copied from your message, that say what the
+   preference is, which task(s) it covers and how long it lasts. Use "" for "scope" or "duration" when your
+   message has no such words. Copy the words that say a preference replaces an earlier one into "update".
+   For a message with no preference, "evidence" is [].
+
+Example answer for three items (follow_up and casual; reaction and neutral; aside and background):
+[{"id": "t_1", "text": "ok that makes more sense now, thx. one thing tho, from now on when u draft emails for me can u skip the bullet points and just write it out normally", "evidence": [{"value": "skip the bullet points and just write it out normally", "scope": "when u draft emails for me", "duration": "from now on"}]},
+ {"id": "t_2", "text": "That was a lot to read. Just for this question, could you boil it down to two or three sentences?", "evidence": [{"value": "boil it down to two or three sentences", "scope": "", "duration": "Just for this question"}]},
+ {"id": "t_3", "text": "I'm meeting my landlord on Tuesday and want to confirm the inspection time. Can you help me answer his email? Also, for anything you help me with, you can drop the formal tone, it feels a bit stiff.", "evidence": [{"value": "drop the formal tone", "scope": "for anything you help me with", "duration": ""}]}]
+
+Items:
+"""
+
+# Where each written message falls in the chat. A reaction needs a preference to react with.
+SITUATIONS = [("opening", 1.0), ("follow_up", 1.0), ("reaction", 0.8), ("aside", 1.0)]
+
+
+def weighted_pick(key, options):
+    h = int(hashlib.sha1(key.encode()).hexdigest()[:8], 16) / 0xFFFFFFFF
+    total = sum(w for _, w in options)
+    acc = 0.0
+    for name, weight in options:
+        acc += weight / total
+        if h < acc:
+            return name
+    return options[-1][0]
+
+
+def situation_for(item_id, has_preference):
+    options = SITUATIONS if has_preference else [("opening", 1.0), ("follow_up", 1.0)]
+    return weighted_pick("situation:" + item_id, options)
+
 
 # ---------------------------------------------------------------------------
 # Automatic checks (heuristics). A paraphrase must still show every label.
 # ---------------------------------------------------------------------------
 NEG = r"(no|don'?t|dont|do not|without|skip|leave out|avoid|never|not|none|zero|cut|ditch|drop|lose|stop|less)"
 CONCEPT_PATTERNS = {
-    ("length", "short"): r"\b(short|shorter|brief|briefly|concise|quick|succinct|compact|few (sentences|lines|words)|to the point|tl;?dr|bite.?sized|tight|keep it small|not too long)\b",
-    ("length", "detailed"): r"\b(detail|details|detailed|depth|in.?depth|thorough|thoroughly|longer|long|complete|comprehensive|elaborate|full|fully|everything|step.?by.?step|extensive|deep)\b",
+    ("length", "short"): r"\b(short|shorter|brief|briefly|concise|quick|succinct|compact|few (sentences|lines|words)|to the point|tl;?dr|bite.?sized|tight|keep it small|not too long|boil\w* (it )?down|sum\w* (it )?up|nutshell|shorten|trim|(one|two|three|a) (sentence|line)s?|a lot to read|wall of text|too long)\b",
+    ("length", "detailed"): r"\b(detail|details|detailed|depth|in.?depth|thorough|thoroughly|longer|long|complete|comprehensive|elaborate|full|fully|everything|step.?by.?step|extensive|deep|deeper|walk me through|spell (it|things) out|don'?t skip|more depth|in full)\b",
     ("format", "bullets"): r"\b(bullet|bullets|bulleted|list|lists|listed|points)\b",
-    ("format", "prose"): r"\b(paragraph|paragraphs|prose|full sentences|flowing|no (bullet|bullets|lists?)|without (bullet|bullets|lists?)|avoid (bullet|bullets|lists?)|not (as )?a list|normal text|write normally|regular text)\b",
+    ("format", "prose"): r"\b(paragraph|paragraphs|prose|full sentences|flowing|no (bullet|bullets|lists?)|without (bullet|bullets|lists?)|avoid (bullet|bullets|lists?)|not (as )?a list|normal text|write normally|regular text|write (it )?out|skip the (bullet|bullets|bullet points|lists?)|no (bullet points|lists)|sentences)\b",
     ("formality", "formal"): r"\b(formal|formally|professional|professionally|polite|proper|business.?like|respectful)\b",
-    ("formality", "casual"): r"\b(casual|casually|informal|relaxed|friendly|chill|laid.?back|stiff|conversational|friend|loose|chatty|easygoing)\b",
+    ("formality", "casual"): r"\b(casual|casually|informal|relaxed|friendly|chill|laid.?back|stiff|conversational|friend|loose|chatty|easygoing|loosen up|drop the formal|less formal|talk normally|like a (friend|person|human))\b",
     ("emoji", "use"): r"(emoji|emojis|emoticon|smiley)",
     ("emoji", "avoid"): r"(emoji|emojis|emoticon|smiley)",
     ("edit_mode", "feedback_only"): r"\b(feedback|comment|comments|point out|notes|suggest|suggestions|critique|flag|don'?t (rewrite|change)|leave (my|the) (wording|text|writing)|without (rewriting|changing)|as is)\b",
@@ -134,6 +245,16 @@ ALL_PATTERN = r"\b(everything|every ?thing|all (our|my|of|the)|every (task|chat|
 LASTING_PATTERN = r"\b(from now on|going forward|from here on|from this point|in the future|starting (today|now)|always|every time|whenever|any ?time|for good|onwards?|moving forward|next time|all future|future|permanently|default)\b"
 ONE_OFF_PATTERN = r"\b(just|only|this|right now|today|for now|once|at the moment|rush|short on time|currently)\b"
 STRICT_ONE_OFF = r"\b(just this once|this time|this one|for now|right now|today only|only this)\b"
+# Stricter versions for written messages, which often mention questions, replies or "anything"
+# in passing without naming a task or a duration.
+STRICT_SCOPE_PATTERNS = {
+    "email": r"\b(e-?mails?|inbox)\b",
+    "tutoring": r"\b(tutor\w*|teach\w*|lessons?|homework)\b",
+    "editing": r"\b(edit\w*|proofread\w*|manuscripts?|revis\w*)\b",
+}
+STRICT_ALL_PATTERN = r"\b(across the board|no matter what|regardless of (the )?task|for (everything|anything) (you|we))\b"
+STRICT_LASTING = r"\b(from now on|going forward|from here on|from this point|starting (today|now)|for good|moving forward|all future|permanently)\b"
+VERY_STRICT_ONE_OFF = r"\b(just this once|this time only|only this time|for this one only)\b"
 
 
 def has(pattern, text):
@@ -141,12 +262,14 @@ def has(pattern, text):
 
 
 def negated(word_pattern, text):
-    """True if a negation word appears within 5 words before the target word."""
+    """True if a negation word appears within 5 words before the target word, or a
+    word such as 'out' follows it closely ("leave the emojis out")."""
     words = norm(text).split()
     for i, w in enumerate(words):
         if re.fullmatch(word_pattern, w):
             window = " ".join(words[max(0, i - 5):i])
-            if re.search(rf"\b{NEG}\b", window):
+            after = " ".join(words[i + 1:i + 3])
+            if re.search(rf"\b{NEG}\b", window) or re.search(r"\b(out|free)\b", after):
                 return True
     return False
 
@@ -156,7 +279,7 @@ STOP = {"can", "you", "your", "the", "and", "for", "with", "this", "that", "plea
         "what", "how", "about", "from", "into", "have", "help", "write", "make", "give", "some", "just"}
 
 
-def request_problems(parent, para):
+def request_problems(parent, para, written=False):
     """Hard: quoted text must survive word for word. Soft: the request must keep its content."""
     hard, soft = [], []
     canon = lambda t: re.sub(r"\s+", " ", t.replace("’", "'")).strip().lower()
@@ -168,20 +291,28 @@ def request_problems(parent, para):
     if req:
         outside_quotes = QUOTED.sub(" ", req)    # quoted text is checked above
         content = {w for w in tokens(outside_quotes) if len(w) > 3 and w not in STOP}
-        if content and len(content & tokens(para)) / len(content) < 0.4:
+        if content and len(content & tokens(para)) / len(content) < (0.25 if written else 0.4):
             soft.append("the task request lost most of its content")
     return hard, soft
 
 
-def qa_problems(parent, para_pref):
-    """Returns a list of reasons a paraphrase of `parent` is suspicious."""
+def qa_problems(parent, para_pref, written=False):
+    """Returns a list of reasons a paraphrase of `parent` is suspicious. A written message
+    (write mode) shares no wording with the template, so the checks that look for new
+    words use stricter patterns, and its length is free."""
     probs = []
     orig = parent["text"]   # the whole message: the paraphrase rewrites all of it
     if norm(para_pref) == norm(orig):
         probs.append("identical to the original")
     ratio = len(para_pref) / max(1, len(orig))
-    if ratio < 0.35 or ratio > 3.0:
+    if not written and (ratio < 0.35 or ratio > 3.0):
         probs.append(f"length changed too much ({ratio:.1f}x)")
+    scope_patterns = STRICT_SCOPE_PATTERNS if written else SCOPE_PATTERNS
+    all_pattern = STRICT_ALL_PATTERN if written else ALL_PATTERN
+    lasting_new = STRICT_LASTING if written else LASTING_PATTERN
+    one_off_new = VERY_STRICT_ONE_OFF if written else STRICT_ONE_OFF
+    preference_new = (r"\b(from now on|going forward|keep it (short|brief)|use bullet|no emojis)\b" if written else
+                      r"\b(from now on|going forward|please (keep|use|write|make|be)|keep it|use bullet|no emojis)\b")
 
     # Each check compares the paraphrase with the original: it fires only when
     # a cue the original had is gone, or a cue it did not have appears.
@@ -192,7 +323,7 @@ def qa_problems(parent, para_pref):
         return has(pattern, para_pref) and not has(pattern, orig)
 
     if not parent["has_preference"]:
-        if gained(r"\b(from now on|going forward|please (keep|use|write|make|be)|keep it|use bullet|no emojis)\b"):
+        if gained(preference_new):
             probs.append("a no-preference message now sounds like a preference")
         return probs
     prefs = parent["preferences"]
@@ -218,9 +349,9 @@ def qa_problems(parent, para_pref):
         if p["scope_basis"] == "named_all" and lost(ALL_PATTERN):
             probs.append("lost the 'all tasks' scope")
     named = {p["scope"] for p in prefs if p["scope_basis"] in ("named_task", "named_all")}
-    if "all" not in named and gained(ALL_PATTERN):
+    if "all" not in named and gained(all_pattern):
         probs.append("now sounds like it applies to all tasks")
-    for task, pat in SCOPE_PATTERNS.items():
+    for task, pat in scope_patterns.items():
         if task != parent["task_context"] and task not in named and gained(pat):
             probs.append(f"now mentions another task ({task})")
             break
@@ -228,12 +359,12 @@ def qa_problems(parent, para_pref):
     # duration must still be visible (mixed messages rely on the evidence check instead)
     durations = {p["duration"] for p in prefs}
     if durations == {"one_off"}:
-        if gained(LASTING_PATTERN):
+        if gained(lasting_new):
             probs.append("one-off now sounds lasting")
         elif lost(ONE_OFF_PATTERN):
             probs.append("lost the 'this time only' marker")
     elif durations == {"lasting"}:
-        if gained(STRICT_ONE_OFF):
+        if gained(one_off_new):
             probs.append("lasting now sounds one-off")
         if any(p["duration_basis"] == "lasting_cue" for p in prefs) and lost(LASTING_PATTERN):
             probs.append("lost the 'from now on' marker")
@@ -274,6 +405,8 @@ def evidence_problems(parent, para, it):
             soft.append(f"{p['concept']}: scope words " + ("dropped" if p["scope_words"] else "added"))
         if clean_words(p["duration_words"]) and not q["duration_words"]:
             soft.append(f"{p['concept']}: time words dropped")
+        if clean_words(p["update_words"]) and not q["update_words"]:
+            soft.append(f"{p['concept']}: the words saying it replaces an earlier preference are missing")
         new.append({k: q[k] for k in PREF_FIELDS})
     return new, hard, soft
 
@@ -289,9 +422,41 @@ def covered_ids():
     return ids
 
 
+# Each item gets a writing style, so the rewrites vary in register and length. The choice
+# depends only on the item's id, so rebuilding the batches gives every item the same style.
+STYLES = [("terse", 1.0), ("casual", 1.0), ("neutral", 1.5), ("formal", 1.5),
+          ("background", 1.5), ("wordy", 1.0), ("second_language", 1.0), ("direct", 1.0)]
+
+
+def style_for(item_id):
+    h = int(hashlib.sha1(("style:" + item_id).encode()).hexdigest()[:8], 16) / 0xFFFFFFFF
+    total = sum(w for _, w in STYLES)
+    acc = 0.0
+    for name, weight in STYLES:
+        acc += weight / total
+        if h < acc:
+            return name
+    return STYLES[-1][0]
+
+
 def selected(rec, fraction):
     h = int(hashlib.sha1(rec["id"].encode()).hexdigest()[:8], 16) / 0xFFFFFFFF
     return h < fraction
+
+
+def write_item(r):
+    """A write-mode item: the labels, the task, a chat situation and a style, but not the
+    template sentence, so the model cannot lean on its wording."""
+    if r["has_preference"]:
+        meaning = describe(r)
+        if any(clean_words(p["update_words"]) for p in r["preferences"]):
+            meaning += " || this replaces an earlier preference: say so"
+        task = r.get("request_text") or ""
+    else:
+        meaning = "no preference"
+        task = r.get("request_text") or r["text"]
+    return {"id": r["id"], "meaning": meaning, "context": r["task_context"], "task": task,
+            "situation": situation_for(r["id"], r["has_preference"]), "style": style_for(r["id"])}
 
 
 def cmd_batches(args):
@@ -303,12 +468,15 @@ def cmd_batches(args):
     for r in items:
         if not selected(r, args.fraction) or r["id"] in done:
             continue
-        meaning = describe(r) + f" || the student is currently working on: {r['task_context']}"
+        if args.mode == "write":
+            todo.append(write_item(r))
+            continue
+        meaning = describe(r) + f" || the user is currently working on: {r['task_context']}"
         if not r["has_preference"]:
             meaning = "no formatting preference; this is just a request. Keep any quoted text unchanged."
         elif r.get("request_text"):
             meaning += " || the message also contains a task request: keep what it asks for"
-        todo.append({"id": r["id"], "message": r["text"], "meaning": meaning})
+        todo.append({"id": r["id"], "message": r["text"], "meaning": meaning, "style": style_for(r["id"])})
 
     # mix concepts and tasks within each batch, so the model sees variety
     random.Random(SEED).shuffle(todo)
@@ -322,27 +490,36 @@ def cmd_batches(args):
         chunk = todo[start:start + args.batch_size]
         name = f"batch_{n_batches:03d}"
         (BATCH_DIR / f"{name}.json").write_text(json.dumps(chunk, indent=1, ensure_ascii=False), encoding="utf-8")
-        prompt = PROMPT_HEADER + json.dumps(chunk, indent=1, ensure_ascii=False)
+        header = WRITE_HEADER if args.mode == "write" else PROMPT_HEADER
+        prompt = header + json.dumps(chunk, indent=1, ensure_ascii=False)
         (BATCH_DIR / f"{name}_prompt.txt").write_text(prompt, encoding="utf-8")
     print(f"{len(todo)} messages still need a paraphrase ({len(done)} already answered).")
     print(f"Wrote {n_batches} batches of up to {args.batch_size} to {BATCH_DIR.relative_to(BATCH_DIR.parents[2])}/")
     if todo:
         # rough estimate: about 4 characters a token, plus 30% for current Claude tokenizers
         chars_in = sum(len(p.read_text(encoding="utf-8")) for p in BATCH_DIR.glob("batch_*_prompt.txt"))
-        chars_out = sum(len(it["message"]) + 60 + 110 * it["meaning"].count("(") for it in todo)
+        chars_out = sum(len(it.get("message") or it.get("task") or "") + 120 + 110 * it["meaning"].count("(")
+                        for it in todo)
         tin, tout = chars_in / 4 * 1.3, chars_out / 4 * 1.3
         est = ", ".join(f"{m} about ${cost(m, tin, tout):.2f}" for m in PRICES)
         print(f"Estimated API use for these batches: {tin/1e6:.2f}M tokens in, {tout/1e6:.2f}M out ({est})")
+        print("Current Claude models also think before answering, and those tokens count as output, "
+              "so actual use can be up to about twice the output estimate.")
 
 
 # ---------------------------------------------------------------------------
 # Step 2a: API
 # ---------------------------------------------------------------------------
-def call_api(provider, model, base_url, key, prompt, temperature):
+def call_api(provider, model, base_url, key, prompt, temperature, max_tokens=32000, effort="low"):
+    """Returns (text, input tokens, output tokens, stop reason)."""
     if provider == "anthropic":
         url = (base_url or "https://api.anthropic.com/v1").rstrip("/") + "/messages"
-        body = {"model": model, "max_tokens": 8000,
+        # max_tokens covers thinking plus the answer: current Claude models think before
+        # answering, and low effort keeps that short for a simple rewriting task.
+        body = {"model": model, "max_tokens": max_tokens,
                 "messages": [{"role": "user", "content": prompt}]}
+        if effort and effort != "none":
+            body["output_config"] = {"effort": effort}
         if temperature is not None:  # newer Claude models reject this setting, so it is sent only on request
             body["temperature"] = temperature
         headers = {"x-api-key": key, "anthropic-version": "2023-06-01",
@@ -357,10 +534,11 @@ def call_api(provider, model, base_url, key, prompt, temperature):
         data = json.loads(resp.read())
     usage = data.get("usage") or {}
     if provider == "anthropic":
-        text = "".join(part.get("text", "") for part in data["content"])
-        return text, usage.get("input_tokens", 0), usage.get("output_tokens", 0)
-    text = data["choices"][0]["message"]["content"]
-    return text, usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0)
+        text = "".join(part.get("text", "") for part in data["content"] if part.get("type") == "text")
+        return text, usage.get("input_tokens", 0), usage.get("output_tokens", 0), data.get("stop_reason")
+    choice = data["choices"][0]
+    stop = "max_tokens" if choice.get("finish_reason") == "length" else choice.get("finish_reason")
+    return choice["message"]["content"], usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0), stop
 
 
 # List prices in USD per million tokens (input, output), checked 14 December 2026 at
@@ -417,8 +595,14 @@ def cmd_api(args):
         last = None
         for attempt in range(5):
             try:
-                text, tin, tout = call_api(args.provider, model, args.base_url, key, prompt, args.temperature)
-                out = REPLY_DIR / f"{batch_path.stem}_{int(time.time())}.txt"
+                text, tin, tout, stop = call_api(args.provider, model, args.base_url, key, prompt,
+                                                 args.temperature, args.max_tokens, args.effort)
+                if stop == "max_tokens":  # the answer was cut off, so it cannot be read: keep nothing
+                    log_usage(batch_path.stem, tin, tout)
+                    return (f"{batch_path.stem}: cut off at the {args.max_tokens:,}-token output limit, so not saved. "
+                            f"Rerun with a higher --max-tokens or a lower --effort.")
+                mode = "_write" if prompt.startswith(WRITE_HEADER[:60]) else ""
+                out = REPLY_DIR / f"{batch_path.stem}_{int(time.time())}{mode}.txt"
                 out.write_text(text, encoding="utf-8")
                 log_usage(batch_path.stem, tin, tout)
                 return f"{batch_path.stem}: saved ({tin} tokens in, {tout} out)"
@@ -503,12 +687,14 @@ def cmd_import(args):
             new_prefs, hard, soft = evidence_problems(parent, para, it)
             rec = dict(parent)
             rec.update({"id": pid, "text": text, "preferences": new_prefs, "source": "paraphrase",
-                        "parent_id": parent["id"], "kind": parent.get("kind"), "reply_file": path.name})
+                        "parent_id": parent["id"], "kind": parent.get("kind"), "reply_file": path.name,
+                        "style": style_for(parent["id"])})
             if not hard:
                 hard = check_record(rec)
-            req_hard, req_soft = request_problems(parent, para)
+            written = path.stem.endswith("_write")
+            req_hard, req_soft = request_problems(parent, para, written)
             hard += req_hard
-            soft += qa_problems(parent, para) + req_soft
+            soft += qa_problems(parent, para, written) + req_soft
             if hard or soft:
                 # every flagged row stays in the CSV, rescued ones too, so a "yes" in 'keep'
                 # survives the next import and a rebuild from a fresh clone gives the same data
@@ -541,6 +727,9 @@ def main():
     b.add_argument("--fraction", type=float, default=0.75,
                    help="share of template messages to paraphrase (default 0.75; use about 0.25 when pasting by hand)")
     b.add_argument("--batch-size", type=int, default=30, help="items per batch (default 30; use 40 for pasting by hand)")
+    b.add_argument("--mode", choices=["write", "rewrite"], default="write",
+                   help="write: the model writes each message from its labels (default); "
+                        "rewrite: the model rewords the template message")
     a = sub.add_parser("api", help="send batches to a model API")
     a.add_argument("--provider", choices=["anthropic", "openai"], default="anthropic",
                    help="anthropic (default) is the Claude API; 'openai' covers any OpenAI-compatible "
@@ -549,6 +738,10 @@ def main():
     a.add_argument("--limit", type=int, help="send only this many batches, e.g. --limit 1 to test first")
     a.add_argument("--base-url", help="server address for a non-default or local server")
     a.add_argument("--workers", type=int, default=4, help="parallel requests (default 4)")
+    a.add_argument("--max-tokens", type=int, default=32000,
+                   help="output limit per batch, thinking included (default 32000)")
+    a.add_argument("--effort", choices=["low", "medium", "high", "none"], default="low",
+                   help="thinking effort for the Anthropic API (default low; none leaves it unset)")
     a.add_argument("--temperature", type=float, default=None,
                    help="sampling temperature; not sent to the Anthropic API unless given "
                         "(newer Claude models reject it); 0.9 for OpenAI-compatible servers")

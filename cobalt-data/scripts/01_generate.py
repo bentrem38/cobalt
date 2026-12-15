@@ -432,7 +432,7 @@ def main():
         for req in reqs:
             rng = rng_for("reqneg", req["request_id"])
             split = rng.choices(["train", "val", "test"], weights=[0.7, 0.15, 0.15])[0]
-            for text in variants(rng, req["text"], 8):
+            for text in variants(rng, req["text"], 4):   # fewer per request: there are many requests
                 items.append(make_negative(text, task, f"req:{req['request_id']}", split, req))
 
     # 5. Drop exact duplicates (same text and same task context)
