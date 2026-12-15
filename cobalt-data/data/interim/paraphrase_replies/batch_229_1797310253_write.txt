@@ -1,0 +1,105 @@
+```json
+[
+ {
+  "id": "n_9861d67ac261",
+  "text": "Hello, I am studying machine learning and I do not understand well. What does the softmax function do?",
+  "evidence": []
+ },
+ {
+  "id": "t_ef28e516b062",
+  "text": "Actually, I changed my mind about how you explain things. From now on, when you help me with tutoring questions, please keep your answers short and use plain language.",
+  "evidence": [
+   {"value": "keep your answers short", "scope": "when you help me with tutoring questions", "duration": "From now on", "update": "Actually, I changed my mind"},
+   {"value": "use plain language", "scope": "when you help me with tutoring questions", "duration": "From now on", "update": "Actually, I changed my mind"}
+  ]
+ },
+ {
+  "id": "t_52ac5280bb2a",
+  "text": "ok next one. btw pls use emojis in my emails. but just this once no emojis, write an RSVP to my cousin's wedding saying I'll be there with one guest",
+  "evidence": [
+   {"value": "use emojis", "scope": "in my emails", "duration": ""},
+   {"value": "no emojis", "scope": "", "duration": "just this once"}
+  ]
+ },
+ {
+  "id": "t_10c946932ac1",
+  "text": "Could you explain how long division works? Also, just this once, please leave out the emojis.",
+  "evidence": [
+   {"value": "leave out the emojis", "scope": "", "duration": "just this once"}
+  ]
+ },
+ {
+  "id": "t_8bd3a4116cf8",
+  "text": "Okay, so I've been fiddling with this cover letter all afternoon and I think it's getting there, but I'd really like a second pair of eyes on it, so: Can you edit this paragraph from my cover letter: “I am writing to apply for the data analyst position. I have three years of experience with Excel and SQL, and I am a fast learner who enjoy working with a team.” Also, just this once, when you edit it, please don't use any emojis, they're not really my thing for job stuff.",
+  "evidence": [
+   {"value": "don't use any emojis", "scope": "when you edit it", "duration": "just this once"}
+  ]
+ },
+ {
+  "id": "t_133789d901d4",
+  "text": "Could you please draft a follow-up email to a professor I met at the research symposium? Also, when you edit my writing, I would appreciate it if you would give feedback only and not rewrite my text.",
+  "evidence": [
+   {"value": "give feedback only and not rewrite my text", "scope": "when you edit my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_332f89d2bb0d",
+  "text": "Hello again. Does this abstract sentence make sense: “We rewrite user preferences as named concepts.” Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "n_4d2843f33cf2",
+  "text": "Hey, my advisor wants a quick summary email of what I did this week. Can you help? Thanks!",
+  "evidence": []
+ },
+ {
+  "id": "t_5811ca773f86",
+  "text": "No emojis in your tutoring explanations. Next: can you walk me through how photosynthesis turns light into chemical energy?",
+  "evidence": [
+   {"value": "No emojis", "scope": "in your tutoring explanations", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_5684babf774d",
+  "text": "I got a blender last week and the jar was cracked when it arrived, so I want my money back. Please draft an email to customer support asking for a refund on a blender that arrived damaged. From now on please use emojis in my emails, but just this once leave them out.",
+  "evidence": [
+   {"value": "use emojis", "scope": "in my emails", "duration": "From now on"},
+   {"value": "leave them out", "scope": "", "duration": "just this once"}
+  ]
+ },
+ {
+  "id": "t_38e9c23785cc",
+  "text": "Thanks for the help earlier. My landlord has ignored this problem for about a week and I want to be sure my email sounds right. Can you edit this email I wrote to my landlord: “Hello, the kitchen faucet has been leaking since last week and it is getting worse. Could someone come take a look? I am home most evenings after 6.” Just this once, for this edit, give me feedback only and don't rewrite my text.",
+  "evidence": [
+   {"value": "give me feedback only and don't rewrite my text", "scope": "for this edit", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "t_5f94d74d5f33",
+  "text": "Thank you, that was helpful. From now on, when you assist me with editing, please include emojis in your responses.",
+  "evidence": [
+   {"value": "include emojis in your responses", "scope": "when you assist me with editing", "duration": "From now on"}
+  ]
+ },
+ {
+  "id": "n_90487082fa72",
+  "text": "ok next one, write an RSVP to my cousin's wedding saying I'll be there with one guest",
+  "evidence": []
+ },
+ {
+  "id": "t_d67550de1afb",
+  "text": "Thank you, now the next part. Here is the first paragraph of my blog post about sourdough: “Making sourdough at home is easier then you think. All you need is flour, water, salt and alot of patience.” When you edit it, please keep answer short and give feedback only, do not rewrite my text.",
+  "evidence": [
+   {"value": "keep answer short", "scope": "When you edit it", "duration": ""},
+   {"value": "give feedback only, do not rewrite my text", "scope": "When you edit it", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_e71d0484d922",
+  "text": "Thank you for that. From now on, please write your answers in paragraphs rather than bullet points. Might I also ask what it means for a chord progression to resolve?",
+  "evidence": [
+   {"value": "write your answers in paragraphs rather than bullet points", "scope": "", "duration": "From now on"}
+  ]
+ }
+]
+```

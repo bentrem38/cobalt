@@ -1,0 +1,105 @@
+[
+ {
+  "id": "t_03fb94263b0c",
+  "text": "Can you look at this paragraph from my history essay: “The treaty ended the war, however it created new tensions that would last for decades. Many historians argue that it was to harsh on the losing side.” Also, I keep meaning to say this, but from now on when you help me with editing I'd rather you use paragraphs instead of bullet points, they just read better to me, though just this once please use bullet points for this one.",
+  "evidence": [
+   {"value": "use paragraphs instead of bullet points", "scope": "when you help me with editing", "duration": "from now on"},
+   {"value": "please use bullet points", "scope": "", "duration": "just this once"}
+  ]
+ },
+ {
+  "id": "t_e8fc969b5383",
+  "text": "Help me reply to this email from my building manager: “We will be doing a building inspection on Tuesday between 9 and 12. Please make sure someone is home, or let us know if that does not work.” Keep responses short from now on.",
+  "evidence": [
+   {"value": "Keep responses short", "scope": "", "duration": "from now on"}
+  ]
+ },
+ {
+  "id": "n_dadd56ab36b8",
+  "text": "Hi! Ok, now I have one more thing. Can you check this tagline for my travel agency: “Short trips, long memories.” Thanks!",
+  "evidence": []
+ },
+ {
+  "id": "t_3c90c8c1830d",
+  "text": "Thank you, that explanation was very clear. In passing, I would be grateful if you would refrain from using emojis from now on. I will send my next question about quadratic equations shortly.",
+  "evidence": [
+   {"value": "refrain from using emojis", "scope": "", "duration": "from now on"}
+  ]
+ },
+ {
+  "id": "t_458269c08d4b",
+  "text": "Thank you, that was helpful. I have changed my mind about the tone I requested earlier: from now on, I would prefer that you keep things casual and relaxed.",
+  "evidence": [
+   {"value": "keep things casual and relaxed", "scope": "", "duration": "from now on", "update": "I have changed my mind about the tone I requested earlier"}
+  ]
+ },
+ {
+  "id": "t_d080f597e46d",
+  "text": "pls check the grammar in this line from my README: “This tool let you convert CSV files to JSON with one command.” just this once for the grammar check, just tell me whats wrong, dont rewrite it",
+  "evidence": [
+   {"value": "just tell me whats wrong, dont rewrite it", "scope": "for the grammar check", "duration": "just this once"}
+  ]
+ },
+ {
+  "id": "t_4b46b97dca0e",
+  "text": "Help me write an email to my advisor asking to move our Thursday meeting. Use emojis in all your answers.",
+  "evidence": [
+   {"value": "Use emojis", "scope": "in all your answers", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_853fde782669",
+  "text": "Draft a reply to my TA saying I'll submit the assignment by Friday. Formal, professional tone for the TA reply.",
+  "evidence": [
+   {"value": "Formal, professional tone", "scope": "for the TA reply", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_07b737acadd0",
+  "text": "Thanks for the last round. I'm submitting my application tomorrow and the rest of it is already done. Please edit the opening of my personal statement: “Ever since I was young I have been fascinated by how cities work, which is why I want to study urban planning.” Just this once, give me feedback only and don't rewrite it.",
+  "evidence": [
+   {"value": "give me feedback only and don't rewrite it", "scope": "", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "t_c37d8cc59bf2",
+  "text": "Here is the first paragraph of my blog post about sourdough: “Making sourdough at home is easier then you think. All you need is flour, water, salt and alot of patience.” Include emojis and give feedback only, no rewriting, for this blog paragraph.",
+  "evidence": [
+   {"value": "Include emojis", "scope": "for this blog paragraph", "duration": ""},
+   {"value": "give feedback only, no rewriting", "scope": "for this blog paragraph", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_6b2a85961d3a",
+  "text": "Good afternoon. Could you please write an email to the caterer confirming the casual buffet for 40 people? Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "t_91f6997ca870",
+  "text": "We just finished the planning meeting and I need to get the recap out before 5. Draft an email to my team recapping the decisions from today's planning meeting. And from now on, please include emojis.",
+  "evidence": [
+   {"value": "include emojis", "scope": "", "duration": "from now on"}
+  ]
+ },
+ {
+  "id": "t_674ad9e539a5",
+  "text": "ok next one. i run a small bakery. can u write an email to our supplier asking why the last flour delivery was short by ten bags? and pls make my emails sound formal and professional",
+  "evidence": [
+   {"value": "sound formal and professional", "scope": "my emails", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_a2359abdf1a1",
+  "text": "Too long. Write an RSVP to my cousin's wedding saying I'll be there with one guest. Make it short.",
+  "evidence": [
+   {"value": "Make it short", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_78833aac7d45",
+  "text": "Thank you, this is useful. Actually, I change my mind about the format I told you before: from now on please put a summary first.",
+  "evidence": [
+   {"value": "put a summary first", "scope": "", "duration": "from now on", "update": "I change my mind about the format I told you before"}
+  ]
+ }
+]

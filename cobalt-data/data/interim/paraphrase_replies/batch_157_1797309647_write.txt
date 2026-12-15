@@ -1,0 +1,101 @@
+[
+  {
+    "id": "t_95ac9e4804e0",
+    "text": "I'm finishing the methods section of my thesis and it's due Friday, so I want every sentence to be clean. Please proofread this sentence: “The experiment was ran on a single GPU and took approximatly six hours to complete.” Also, from now on, when you help me with emails, use bullet points.",
+    "evidence": [
+      {"value": "use bullet points", "scope": "when you help me with emails", "duration": "from now on"}
+    ]
+  },
+  {
+    "id": "n_6c8521757978",
+    "text": "I'm the best man at my brother's wedding this weekend and I'm nervous about how the opening sounds. Can you look over the toast I'm giving at my brother's wedding: “I have known Sam his whole life, which mostly means I have years of embarrassing stories, but tonight I will only tell one.”",
+    "evidence": []
+  },
+  {
+    "id": "t_7e16c6a356dc",
+    "text": "I'm studying for my stats midterm, and earlier I set things up so your answers were brief. Actually, I changed my mind. From now on, give long and detailed responses for everything, but for editing tasks keep them short. What is the central limit theorem, and why does it matter so much in statistics?",
+    "evidence": [
+      {"value": "give long and detailed responses", "scope": "for everything", "duration": "From now on", "update": "Actually, I changed my mind"},
+      {"value": "keep them short", "scope": "for editing tasks", "duration": "From now on", "update": "Actually, I changed my mind"}
+    ]
+  },
+  {
+    "id": "t_256c2bc01ffd",
+    "text": "Please proofread this sentence: “The experiment was ran on a single GPU and took approximatly six hours to complete.” Also, I have changed my mind about the tone: from now on, please use a casual, relaxed tone when you help me with editing tasks.",
+    "evidence": [
+      {"value": "use a casual, relaxed tone", "scope": "when you help me with editing tasks", "duration": "from now on", "update": "I have changed my mind about the tone"}
+    ]
+  },
+  {
+    "id": "t_764d6b827b2c",
+    "text": "Bullet points from now on, please. Can you write an email to the airline about my delayed bag? It has been five days and nobody has called me back.",
+    "evidence": [
+      {"value": "Bullet points", "scope": "", "duration": "from now on"}
+    ]
+  },
+  {
+    "id": "n_19c8125dfade",
+    "text": "hi! why do bullet ants have such a painful sting? thank you.",
+    "evidence": []
+  },
+  {
+    "id": "t_ea596820c89d",
+    "text": "I've been going back and forth on this essay all evening and I'm honestly not sure I'm making sense anymore, but one thing I do know is that for any editing you do for me, from now on please use the Oxford comma, since my professor is picky about it.",
+    "evidence": [
+      {"value": "use the Oxford comma", "scope": "for any editing you do for me", "duration": "from now on"}
+    ]
+  },
+  {
+    "id": "t_7eaf70bc8150",
+    "text": "Good afternoon. I previously asked for brief answers, but I have changed my mind: from now on, for tutoring questions, please give long and detailed responses. What does it mean for a chord progression to resolve?",
+    "evidence": [
+      {"value": "give long and detailed responses", "scope": "for tutoring questions", "duration": "from now on", "update": "I have changed my mind"}
+    ]
+  },
+  {
+    "id": "t_d5ad602e4c86",
+    "text": "Hello. When you help me write emails, please include emojis.",
+    "evidence": [
+      {"value": "include emojis", "scope": "When you help me write emails", "duration": ""}
+    ]
+  },
+  {
+    "id": "n_b1e7c3a914b3",
+    "text": "hey can u write an email to the library asking to renew two books?",
+    "evidence": []
+  },
+  {
+    "id": "t_9ef60da1bc6b",
+    "text": "I'm handing in this lab report tomorrow morning and want it to sound professional. Can you check this sentence from my lab report: “The solution was heated to 80 degrees and then it was cooled rapid in an ice bath.” Also, I changed my mind about emojis: from now on, don't use emojis when you help me edit anything.",
+    "evidence": [
+      {"value": "don't use emojis", "scope": "when you help me edit anything", "duration": "from now on", "update": "I changed my mind about emojis"}
+    ]
+  },
+  {
+    "id": "n_d38e8ed35d8d",
+    "text": "Check this sentence from my lab report: “The solution was heated to 80 degrees and then it was cooled rapid in an ice bath.”",
+    "evidence": []
+  },
+  {
+    "id": "t_821be56e3c29",
+    "text": "Good morning. I would be grateful if you would give me feedback only, and not rewrite my text.",
+    "evidence": [
+      {"value": "give me feedback only, and not rewrite my text", "scope": "", "duration": ""}
+    ]
+  },
+  {
+    "id": "t_2c44482c93ea",
+    "text": "Thanks, that last version was nice. I'm sending this to my advisor tonight. Quick note: for email tasks, don't use emojis, but for editing tasks, do include emojis. Can you polish this email I wrote to my advisor: “Hi Dr. Lee, I wanted to ask if we could maybe move the meeting, if thats ok, thanks.”",
+    "evidence": [
+      {"value": "don't use emojis", "scope": "for email tasks", "duration": ""},
+      {"value": "include emojis", "scope": "for editing tasks", "duration": ""}
+    ]
+  },
+  {
+    "id": "t_b1df0d96dcb0",
+    "text": "Good evening. I would appreciate it if you would refrain from using emojis.",
+    "evidence": [
+      {"value": "refrain from using emojis", "scope": "", "duration": ""}
+    ]
+  }
+]

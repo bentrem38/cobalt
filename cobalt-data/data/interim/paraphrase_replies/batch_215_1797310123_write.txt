@@ -1,0 +1,33 @@
+[
+ {"id": "t_c5daed6c08bf", "text": "Thank you for that explanation. From now on, please use bullet points when you help me with editing, but for tutoring questions please write in paragraphs rather than bullet points. Now, my next question: How do I compute the derivative of a sigmoid?", "evidence": [
+  {"value": "use bullet points", "scope": "when you help me with editing", "duration": "From now on"},
+  {"value": "write in paragraphs rather than bullet points", "scope": "for tutoring questions", "duration": "From now on"}]},
+ {"id": "t_5f8016395269", "text": "I'm polishing a stack of cover letters this week and have a lot of drafts to get through. From now on, when you edit my writing, please don't use any emojis, and rewrite my text in full instead of only pointing out issues.", "evidence": [
+  {"value": "don't use any emojis", "scope": "when you edit my writing", "duration": "From now on"},
+  {"value": "rewrite my text in full", "scope": "when you edit my writing", "duration": "From now on"}]},
+ {"id": "t_beb75c94015a", "text": "I'm updating my LinkedIn before a job fair on Friday, and your last answer was pretty technical for me. For this look-over of my summary, just this once, please use plain language. Here is my LinkedIn summary: “Marketing professional with five years experience in social media, content strategy and emoji-heavy brand voices.” Can you look it over?", "evidence": [
+  {"value": "please use plain language", "scope": "For this look-over of my summary", "duration": "just this once"}]},
+ {"id": "t_6f65f6248407", "text": "Thanks, those edits look good. From now on, whenever you tutor me on a subject, please use a formal, professional tone.", "evidence": [
+  {"value": "use a formal, professional tone", "scope": "whenever you tutor me on a subject", "duration": "From now on"}]},
+ {"id": "n_2adbaaa276c9", "text": "Hey, please fix the grammar here: “The formal dinner were held in the main hall.”", "evidence": []},
+ {"id": "t_167ed9ce97d9", "text": "That explanation was clear, thank you. From now on, please include emojis in your answers.", "evidence": [
+  {"value": "include emojis", "scope": "", "duration": "From now on"}]},
+ {"id": "t_cedc48107d97", "text": "Can you check this sentence from my lab report: “The solution was heated to 80 degrees and then it was cooled rapid in an ice bath.” Also, I've changed my mind about how you handle edits: from now on, when you edit my writing, just give me feedback and don't rewrite my text.", "evidence": [
+  {"value": "just give me feedback and don't rewrite my text", "scope": "when you edit my writing", "duration": "from now on", "update": "I've changed my mind about how you handle edits"}]},
+ {"id": "t_924da794f5fd", "text": "Actually, I've changed my mind about how I want your replies. For everything you help me with from now on, please start with a summary and include emojis.", "evidence": [
+  {"value": "start with a summary", "scope": "For everything you help me with", "duration": "from now on", "update": "Actually, I've changed my mind"},
+  {"value": "include emojis", "scope": "For everything you help me with", "duration": "from now on", "update": "Actually, I've changed my mind"}]},
+ {"id": "t_d44e072afa45", "text": "Good day. Could you please look at this paragraph from my history essay: “The treaty ended the war, however it created new tensions that would last for decades. Many historians argue that it was to harsh on the losing side.” From now on, I would like you to use bullet points whenever you help me with editing.", "evidence": [
+  {"value": "use bullet points", "scope": "whenever you help me with editing", "duration": "From now on"}]},
+ {"id": "t_ff7702eefc0a", "text": "Can you look at this: “Although the baseline perform well on the training set, it generalize poorly to new tasks.” Also, from now on I'd like your responses to be long and detailed.", "evidence": [
+  {"value": "your responses to be long and detailed", "scope": "", "duration": "from now on"}]},
+ {"id": "t_91a948b1b16a", "text": "Use bullet points in all your answers from now on. Got a few emails to work through.", "evidence": [
+  {"value": "Use bullet points", "scope": "in all your answers", "duration": "from now on"}]},
+ {"id": "t_296b1ecada30", "text": "Good afternoon. I would appreciate it if, from now on, you would include emojis whenever you help me with editing.", "evidence": [
+  {"value": "include emojis", "scope": "whenever you help me with editing", "duration": "from now on"}]},
+ {"id": "t_89fd861de990", "text": "Thanks for that, it was helpful, though honestly it read a bit casual for what I need, since I might paste part of it into a report, I think, and I'm not totally sure yet. So just this once, could you redo it in a formal, professional tone?", "evidence": [
+  {"value": "redo it in a formal, professional tone", "scope": "", "duration": "just this once"}]},
+ {"id": "t_593251c2fe57", "text": "Thanks, that helped. From now on, when you edit my writing, please use paragraphs instead of bullet points.", "evidence": [
+  {"value": "use paragraphs instead of bullet points", "scope": "when you edit my writing", "duration": "From now on"}]},
+ {"id": "n_3beae998e912", "text": "Hi there, I hope this isn't a silly thing to ask, since I've seen the name everywhere lately and never really got it. Quick question: Can you explain how long short-term memory networks work? Thank you.", "evidence": []}
+]
