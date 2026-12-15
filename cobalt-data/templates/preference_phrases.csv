@@ -58,3 +58,12 @@ oth_04,other,key terms in bold,put the key terms in bold,train
 oth_05,other,no exclamation marks,skip the exclamation marks,train
 oth_06,other,numbers as digits,write numbers as digits,val
 oth_07,other,Oxford comma,use the Oxford comma,test
+oth_08,other,metric units,use metric units,train
+oth_09,other,example first,lead with an example,train
+oth_10,other,check question at the end,end with a question to check I understood,train
+oth_11,other,sources mentioned,mention where the information comes from,train
+oth_12,other,LaTeX for math,write any math in LaTeX,train
+oth_13,other,American spelling,use American spelling,val
+oth_14,other,24-hour time,write times in 24-hour format,val
+oth_15,other,no rhetorical questions,skip the rhetorical questions,test
+oth_16,other,Python for code examples,use Python for any code examples,test

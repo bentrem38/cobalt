@@ -16,9 +16,9 @@ Built from the templates alone; paraphrases and human-written messages are added
 
 | | |
 |---|---|
-| Messages | 5,197: train 3,281, validation 972, test 944 |
-| Preferences | 5,776, in 4,513 messages; the remaining 684 messages contain none |
-| Evaluation timelines | 40, with 498 turns and 841 leakage checks |
+| Messages | 5,572: train 3,483, validation 1,061, test 1,028 |
+| Preferences | 6,257, in 4,888 messages; the remaining 684 messages contain none |
+| Evaluation timelines | 40, with 472 turns and 757 leakage checks |
 | Build time | Under a minute on a CPU |
 
 ## Background
@@ -160,7 +160,7 @@ the time cue comes last ("... from now on").
 
 | File | Rows | Contents |
 |---|---|---|
-| `templates/preference_phrases.csv` | 59 | Phrasings of each preference, grouped into phrase families: 37 for training, 11 for validation, 11 for testing |
+| `templates/preference_phrases.csv` | 68 | Phrasings of each preference, grouped into phrase families: 42 for training, 13 for validation, 13 for testing, including 16 kinds of `other` preference |
 | `templates/scope_phrases.csv` | 26 | Phrases naming a task (15), every task (5) or a single item (6) |
 | `templates/duration_cues.csv` | 24 | Lasting cues (6), one-off cues (6), revision phrases (5), openers and closers |
 | `templates/requests.csv` | 130 | Task requests across many subjects and everyday situations, short and long, some quoting a full draft to reply to or edit, and some with words that look like preferences ("short selling", "a linked list", "formal attire"): 91 used in messages, 39 reserved for timelines |
@@ -168,11 +168,11 @@ the time cue comes last ("... from now on").
 
 | Kind | Description | Example | Messages |
 |---|---|---|---|
-| single | One preference | "Going forward, keep it brief." | 3,250 |
-| pair | Two preferences with one scope and duration | "For my emails, keep it brief, and no emojis." | 695 |
+| single | One preference | "Going forward, keep it brief." | 3,519 |
+| pair | Two preferences with one scope and duration | "For my emails, keep it brief, and no emojis." | 803 |
 | contrast | One concept, two values, two scopes | "For everything, keep it short, but when you're tutoring me, go into depth." | 210 |
 | override | A lasting setting plus a one-off exception | "From now on, for tutoring, keep it short, but just this once, give me a detailed answer." | 208 |
-| mixed | Two concepts with different scopes | "For everything, avoid emojis, and for my emails, keep it formal." | 150 |
+| mixed | Two concepts with different scopes | "For everything, avoid emojis, and for my emails, keep it formal." | 148 |
 | negative | No preference: style words as content, or plain requests | "Can you write an email to the film club about our short film screening on Friday?" | 684 |
 
 **Splits.** The split is assigned by phrase family, through the `split` column of
@@ -184,12 +184,16 @@ leaves existing messages unchanged.
 
 `scripts/02_paraphrase.py` sends a share of the template messages (three quarters by
 default), in batches, to a language model. By default the model never sees the template
-sentence: it writes a new message from the template's labels, the task the message must
-also ask for, a situation in the chat and a writing style. With `--mode rewrite`, it
+sentence: it writes a new message from the template's labels, a situation in the chat, a
+writing style and a persona (one of 45 kinds of writer, such as a pharmacist or a retiree
+learning Spanish). Where the template message had a request, the model makes up a new one on
+a topic drawn from lists of 70 subjects, 63 email situations and 45 kinds of writing to edit,
+so the same few requests do not recur; hand-written hard negatives are passed as written,
+look-alike words included. With `--mode rewrite`, it
 rewords the template sentence instead. Either way the labels are copied from the
 template, never chosen by the model, and the records have `source` set to `paraphrase`.
 
-Situation and style are assigned from each message's id, so every rebuild assigns the
+Situation, style, persona and topic are assigned from each message's id, so every rebuild assigns the
 same ones.
 
 | Situation | Share | Description |
@@ -200,6 +204,12 @@ same ones.
 | aside | 26% | The preference is mentioned in passing, before or after another request |
 
 Messages without a preference are written only as openings or follow-ups.
+
+The labels are passed to the model as short codes (for example `length: short`) rather than
+sentences it could copy, and each message gets a suggested time phrase and, where needed, a
+phrase for replacing an earlier preference, taken from rotating lists of 15, 12 and 10 phrases.
+After each import, the script prints the most common time phrases and three-word phrases among
+the accepted messages, so a run that leans on a few stock phrases is easy to spot.
 
 | Style | Share | Description |
 |---|---|---|
@@ -267,8 +277,8 @@ These answers come from a reference settings store:
 - for a request in task T, each concept takes the current turn's one-off value, else the
   value stored for T, else the value stored for `all`.
 
-The 841 leakage checks fall into three groups: settings for another task (623), expired
-one-offs (64) and replaced settings (154). Messages with an `other` preference are
+The 757 leakage checks fall into three groups: settings for another task (571), expired
+one-offs (65) and replaced settings (121). Messages with an `other` preference are
 excluded, since no automatic checker can score them.
 
 ## Pipeline

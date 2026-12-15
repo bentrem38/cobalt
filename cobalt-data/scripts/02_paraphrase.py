@@ -10,12 +10,17 @@ Method
 ------
 Two modes, chosen when the batches are made:
   write     (default) The model never sees the template sentence. It writes a new
-            message from the labels ("meaning"), the task the message must also
-            ask for, the chat situation and a writing style. Situations: opening
+            message from the labels ("meaning"), a topic for the request it
+            makes up (from lists of 70 subjects, 63 email situations and 45
+            kinds of writing), the chat situation, a writing style and a
+            persona. Hand-written hard negatives are passed as written. Situations: opening
             (first message of a chat), follow_up (partway through, may refer back),
             reaction (right after the assistant's answer) and aside (mentioned in
             passing). Replies to write-mode batches end in _write.
   rewrite   The model rewords the template message, request included.
+In write mode the labels are given as short codes, and each message gets a suggested
+time phrase and revision phrase from rotating lists, so that a few stock phrases do
+not dominate; the import step prints the most common phrases so this can be checked.
 In both modes the model never assigns labels: they are copied from the template
 message. It also returns the words in its text that carry each preference's
 value, scope and duration (the evidence), which the import step verifies.
@@ -146,20 +151,25 @@ real chats: students, professionals and anyone else asking for an explanation, h
 editing their writing. You write each message from scratch, as that person would type it.
 
 Each item has these fields:
-- "meaning": the preference(s) the message must express, numbered, with the tasks each one covers and how
-  long it lasts. "no preference" means the message only asks for its task.
+- "meaning": the preference(s) the message must express, numbered. Each one gives what the person wants
+  (for example "length: short" or "tone: casual"), what it applies to, and either a suggested time phrase
+  or "no time phrase". "no preference" means the message only asks for its task.
 - "context": what the person is working on in this chat: tutoring, email or editing.
-- "task": something the message must also ask for, in the person's own words. Keep its subject, and copy
-  anything inside quotation marks exactly. If "task" is empty, the message may ask for something that fits
-  the context, or for nothing at all.
+- "topic": what the message should also ask for, described briefly. Write the actual request in the
+  person's own words, with concrete details you make up. When the topic is something to edit, include a short
+  draft (one to three sentences, in quotation marks) for the assistant to work on.
+- "task": a request already written out, which the message must contain. Keep its subject, and copy anything
+  inside quotation marks exactly.
+- An item with neither "topic" nor "task" states its preference(s) and asks for nothing else; a short remark
+  about what the person is doing is fine.
+- "persona": who is writing. Let it shape the details and the background, never the preferences.
 - "situation": where the message falls in the chat.
 - "style": how the person writes.
 
 Situations:
 - opening: the first message of a new chat.
-- follow_up: partway through a chat; it can refer back to what came before ("ok, next one", "thanks, that helped").
-- reaction: sent right after the assistant's last answer; the preference comes as a reaction to that answer
-  ("that was a lot to read").
+- follow_up: partway through a chat; it can refer back to something earlier in the conversation.
+- reaction: sent right after the assistant's last answer; the preference comes as a reaction to that answer.
 - aside: the preference is mentioned in passing, before or after asking for something else.
 
 Styles:
@@ -177,25 +187,36 @@ Styles:
 Rules:
 1. Express exactly the preferences in "meaning", with the same tasks and the same duration, and nothing
    else about how answers should look: no other wish about length, format, tone, emojis or editing, not even
-   in a reaction, an invented task or background.
-2. Write the way a real person would in that situation and style. Do not reuse the wording of "meaning":
-   say it the way that person would say it. Vary how messages start; not every message needs a greeting.
-3. Where the meaning says "keep words that say which task(s)", name those tasks in your own words. Where it
-   says "keep words that say how long", include a phrase that shows it ("from now on", "this time", "for
-   now"). Where it says "no task or time words", include neither.
-4. Where the meaning says the preference replaces an earlier one, say so ("actually, I changed my mind").
-5. Copy anything inside quotation marks in "task" exactly as it is, character for character.
-6. Answer with a JSON list only: one object per item, with the keys "id" (copied exactly), "text" (your
+   in a reaction, the request you write, a draft or the background.
+2. Say each preference the way this person would, in your own words. The labels in "meaning" are codes, not
+   wording to copy. Avoid these overused phrasings: "long and detailed", "formal, professional tone",
+   "casual, relaxed tone", "rewrite my text", "paragraphs rather than bullet points", "from now on" and
+   "just this once" (unless they are the suggested time phrase), and "I changed my mind" (unless it is the
+   suggested phrase).
+3. Where a time phrase is suggested, use it or a close variant, placed wherever it fits naturally. Where the
+   meaning says "no time phrase", include none: the duration then follows from what the preference applies to.
+4. Where the meaning says to name the task(s), name them in your own words, and vary how you do it. Where it
+   says "point at this one item", refer to the one thing at hand (this draft, this question). Where it says
+   "no words naming a task", include none.
+5. Where the meaning says the preference replaces an earlier one, say so with the suggested phrase or a close
+   variant.
+6. Copy anything inside quotation marks in "task" exactly as it is, character for character.
+   Do not reuse the persona's wording as an opening ("As a nurse, ..."); let it show through the details.
+7. Vary how messages begin. Most should not start with thanks, "ok" or a greeting.
+8. Answer with a JSON list only: one object per item, with the keys "id" (copied exactly), "text" (your
    message) and "evidence". "evidence" has one entry per numbered preference, in the same order. Each entry
    has "value", "scope" and "duration": the EXACT words, copied from your message, that say what the
-   preference is, which task(s) it covers and how long it lasts. Use "" for "scope" or "duration" when your
-   message has no such words. Copy the words that say a preference replaces an earlier one into "update".
-   For a message with no preference, "evidence" is [].
+   preference is, which task(s) or item it covers and how long it lasts. Use "" for "scope" or "duration"
+   when your message has no such words. Copy the words that say a preference replaces an earlier one into
+   "update". For a message with no preference, "evidence" is [].
 
-Example answer for three items (follow_up and casual; reaction and neutral; aside and background):
-[{"id": "t_1", "text": "ok that makes more sense now, thx. one thing tho, from now on when u draft emails for me can u skip the bullet points and just write it out normally", "evidence": [{"value": "skip the bullet points and just write it out normally", "scope": "when u draft emails for me", "duration": "from now on"}]},
- {"id": "t_2", "text": "That was a lot to read. Just for this question, could you boil it down to two or three sentences?", "evidence": [{"value": "boil it down to two or three sentences", "scope": "", "duration": "Just for this question"}]},
- {"id": "t_3", "text": "I'm meeting my landlord on Tuesday and want to confirm the inspection time. Can you help me answer his email? Also, for anything you help me with, you can drop the formal tone, it feels a bit stiff.", "evidence": [{"value": "drop the formal tone", "scope": "for anything you help me with", "duration": ""}]}]
+Example answer for three items:
+- t_1, follow_up and casual: "(1) format: prose, no lists | applies to: email tasks (name the task(s) in your own words) | time phrase: \"by default\" or a close variant"
+- t_2, reaction and neutral: "(1) length: short | applies to: only this message (no words naming a task) | time phrase: \"on this one\" or a close variant"
+- t_3, aside and background, persona "a farmer", topic "an email to a neighbor about a fallen tree branch": "(1) tone: casual | applies to: every task (name the task(s) in your own words) | no time phrase"
+[{"id": "t_1", "text": "got it. btw by default when ur writing emails for me can u just do normal sentences, no lists", "evidence": [{"value": "just do normal sentences, no lists", "scope": "when ur writing emails for me", "duration": "by default"}]},
+ {"id": "t_2", "text": "That was more than I needed. On this one, could you give me just the key point in two or three sentences?", "evidence": [{"value": "give me just the key point in two or three sentences", "scope": "", "duration": "On this one"}]},
+ {"id": "t_3", "text": "The storm last night dropped a big branch from my oak onto the Hendersons' fence, and I'd like to let them know before they spot it. Can you help me write to them? And whatever we're working on, you can loosen up the tone with me.", "evidence": [{"value": "loosen up the tone", "scope": "whatever we're working on", "duration": ""}]}]
 
 Items:
 """
@@ -241,9 +262,10 @@ SCOPE_PATTERNS = {
     "tutoring": r"\b(tutor\w*|explain\w*|stud(y|ying)|learn\w*|teach\w*|lessons?|concepts?|questions?|homework|class|course)\b",
     "editing": r"\b(edit\w*|drafts?|papers?|writing|paragraphs?|essays?|manuscripts?|revis\w*|proofread\w*)\b",
 }
-ALL_PATTERN = r"\b(everything|every ?thing|all (our|my|of|the)|every (task|chat|conversation|time)|across the board|no matter what|regardless|anything|whatever)\b"
-LASTING_PATTERN = r"\b(from now on|going forward|from here on|from this point|in the future|starting (today|now)|always|every time|whenever|any ?time|for good|onwards?|moving forward|next time|all future|future|permanently|default)\b"
-ONE_OFF_PATTERN = r"\b(just|only|this|right now|today|for now|once|at the moment|rush|short on time|currently)\b"
+ALL_PATTERN = (r"\b(everything|every ?thing|all (our|my|of|the|your|tasks|kinds|types)|every (task|chat|conversation|time|kind|type)"
+               r"|any (task|kind|type)|across the board|across (all|every)|no matter what|regardless|anything|whatever|in general|universally)\b")
+LASTING_PATTERN = r"\b(from now on|going forward|from here on|from this point|in the future|starting (today|now)|always|every time|whenever|any ?time|for good|onwards?|moving forward|next time|all future|future|permanently|default|as a rule|onward)\b"
+ONE_OFF_PATTERN = r"\b(just|only|this|right now|today|for now|once|at the moment|for the moment|rush|short on time|currently)\b"
 STRICT_ONE_OFF = r"\b(just this once|this time|this one|for now|right now|today only|only this)\b"
 # Stricter versions for written messages, which often mention questions, replies or "anything"
 # in passing without naming a task or a duration.
@@ -280,8 +302,11 @@ STOP = {"can", "you", "your", "the", "and", "for", "with", "this", "that", "plea
 
 
 def request_problems(parent, para, written=False):
-    """Hard: quoted text must survive word for word. Soft: the request must keep its content."""
+    """Hard: quoted text must survive word for word. Soft: the request must keep its content.
+    In write mode a template request is replaced by a made-up one, so neither check applies."""
     hard, soft = [], []
+    if written and parent.get("request_text"):
+        return hard, soft
     canon = lambda t: re.sub(r"\s+", " ", t.replace("’", "'")).strip().lower()
     for quote in QUOTED.findall(parent["text"]):
         if canon(quote) not in canon(para):
@@ -444,19 +469,158 @@ def selected(rec, fraction):
     return h < fraction
 
 
+# Short label codes for write mode: plain-English descriptions got copied word for word.
+WRITE_GLOSS = {
+    ("length", "short"): "length: short", ("length", "detailed"): "length: detailed",
+    ("format", "bullets"): "format: bullet points", ("format", "prose"): "format: prose, no lists",
+    ("formality", "formal"): "tone: formal", ("formality", "casual"): "tone: casual",
+    ("emoji", "use"): "emojis: include some", ("emoji", "avoid"): "emojis: none",
+    ("edit_mode", "feedback_only"): "editing: comments only, keep the person's wording",
+    ("edit_mode", "rewrite"): "editing: full rewrite",
+}
+# Suggested phrases, rotated by message id, so a few stock phrases do not dominate. Each
+# lasting phrase matches LASTING_PATTERN and each one-off phrase matches ONE_OFF_PATTERN.
+LASTING_HINTS = ["from now on", "going forward", "from here on out", "moving forward", "in the future",
+                 "starting today", "from this point on", "for good", "by default", "every time",
+                 "always", "from today onward", "for all future requests", "as a rule", "permanently"]
+ONE_OFF_HINTS = ["just this once", "this time", "for this one", "only for this request", "right now",
+                 "for now", "on this one", "just for today", "for this particular one", "only here",
+                 "this round", "for the moment"]
+UPDATE_HINTS = ["actually, I changed my mind", "scratch that", "on second thought", "forget what I said before",
+                "I've rethought this", "let's change that", "never mind my earlier request", "correction",
+                "I take that back", "new plan"]
+
+
+# Topics for the requests that write mode makes up, and the people writing. Each message
+# draws one of each from its id, so the same 91 template requests do not recur.
+TUTORING_TOPICS = [
+    "how photosynthesis works", "the causes of the French Revolution", "supply and demand",
+    "list comprehensions in Python", "the Krebs cycle", "when to use the Spanish subjunctive",
+    "probability with two dice", "Newton's three laws", "how the electoral college works",
+    "how vaccines train the immune system", "musical intervals", "how tax brackets work",
+    "plate tectonics", "SQL joins", "why the Sicilian Defense is popular in chess",
+    "how the stock market sets prices", "climate feedback loops", "the structure of a Shakespearean sonnet",
+    "derivatives in calculus", "how white blood cells fight infection", "the fall of the Roman Republic",
+    "how interest on a car loan works", "aperture and shutter speed in photography", "how to read a nutrition label",
+    "the water cycle", "overfitting in machine learning", "simple linear regression", "the origins of the Cold War",
+    "the difference between mitosis and meiosis", "how to approach logic grid puzzles", "how the periodic table is organized",
+    "reading Japanese hiragana", "why bread dough rises", "the separation of powers in the US Constitution",
+    "opportunity cost", "p-values and hypothesis testing", "how airplane wings create lift", "what a black hole is",
+    "iambic pentameter", "building a monthly budget", "how CRISPR changes DNA", "art of the Italian Renaissance",
+    "series and parallel circuits", "the difference between mean and median", "the causes of World War I",
+    "how volcanoes erupt", "recursion in programming", "Bayes' rule", "trade on the Silk Road", "what causes inflation",
+    "how the heart pumps blood", "shortest paths in a graph", "utilitarianism", "how search engines rank pages",
+    "the Greek myth of Persephone", "Impressionist painting", "the four tones of Mandarin", "adding fractions",
+    "the steps of the scientific method", "how long short-term memory networks work", "the short stories of Chekhov",
+    "formal logic and truth tables", "short selling", "the history of the bullet train",
+    "formal and casual registers in Spanish", "how emoji are encoded in Unicode", "detailed balance in physics",
+    "how credit scores are calculated", "the basics of the Python pandas library", "the Harlem Renaissance",
+]
+
+EMAIL_TOPICS = [
+    "your landlord about a broken heater", "your landlord about renewing the lease", "your landlord about a late rent payment",
+    "a professor about missing a class", "a professor about a recommendation letter", "a professor about joining their lab",
+    "your manager about taking Friday off", "your manager about a project running late", "your manager about working from home",
+    "a client about a missed deadline", "a client about an unpaid invoice", "a client about renewing a contract",
+    "customer support about a refund", "customer support about a damaged order", "customer support about a billing error",
+    "a coworker about covering a shift", "a coworker about a shared spreadsheet", "your team about a farewell lunch",
+    "a friend about a weekend camping trip", "a friend about returning a borrowed book", "a friend about a surprise party",
+    "your sister about holiday plans", "your parents about a family reunion", "your cousin about splitting a gift",
+    "a recruiter about an interview time", "a recruiter about declining an offer", "a hiring manager after an interview",
+    "your child's school office about an absence", "the school office about a field trip form",
+    "a hotel about changing a booking", "a hotel about a lost jacket", "a conference organizer about dietary needs",
+    "an event organizer about a ticket refund", "the city about a pothole", "the city about a parking permit",
+    "a contractor about a kitchen quote", "a contractor about a repair that failed", "a plumber about a leaking pipe",
+    "your soccer club about practice times", "a book club about the next meeting", "a choir director about missing rehearsal",
+    "a vet clinic about moving an appointment", "an airline about a delayed bag", "a car dealer about a test drive",
+    "a neighbor about a fallen tree branch", "a neighbor about a package delivered to them",
+    "a museum about volunteering", "a library about a lost book", "a gym about freezing a membership",
+    "a wedding venue about guest numbers", "a caterer about a menu change", "a photographer about delivery dates",
+    "a mentor about a career question", "an old classmate about reconnecting", "a journal office about a submission",
+    "a bank about a card that was declined", "an insurance company about a claim", "a tax preparer about missing forms",
+    "a tenant about an upcoming inspection", "a supplier about a short delivery", "a customer about a delayed order",
+    "the formal-wear rental shop about a suit fitting", "a film festival about short film submissions",
+]
+
+EDITING_TOPICS = [
+    "a cover letter paragraph for a barista job", "a eulogy for a grandfather", "a lab report conclusion on enzyme activity",
+    "a product review of wireless headphones", "a newsletter blurb for a running club", "a toast for a best friend's wedding",
+    "the opening of a short story", "a college application essay paragraph", "a grant abstract on coral reef recovery",
+    "a profile summary for a nurse's job page", "a restaurant menu description", "an apology note to a neighbor",
+    "a README section for a small Python tool", "a conference talk abstract", "a blog post intro about hiking",
+    "a policy memo summary", "a community bulletin announcement", "a resume bullet about leading a project",
+    "a museum exhibit label", "a podcast episode description", "a real estate listing", "an op-ed paragraph on bike lanes",
+    "a step in an assembly manual", "the first stanza of a poem", "meeting minutes for a neighborhood association",
+    "a scholarship essay paragraph", "a customer complaint letter", "a speech for a retirement party",
+    "a thesis abstract on urban heat islands", "a book report paragraph", "a fundraising appeal for an animal shelter",
+    "a lab safety notice", "a personal statement opening", "an Etsy shop description", "a volunteer recruitment flyer",
+    "a dissertation acknowledgments section", "a news article lede", "a travel blog paragraph about Lisbon",
+    "the methods section of a survey study", "a letter to the editor about school funding", "a recipe introduction",
+    "a project proposal summary", "a short bio for a conference program", "a formal invitation to a gala",
+    "a caption for a long-exposure photo",
+]
+
+PERSONAS = [
+    "a high-school history instructor", "a nursing student", "a small-business owner", "a retired engineer",
+    "a PhD student in sociology", "a software developer", "a parent of two young kids", "a graduate student in chemistry",
+    "a freelance graphic designer", "an international student", "a museum volunteer", "a project manager",
+    "a paralegal", "a community college student", "a marketing intern", "a lab technician", "a startup founder",
+    "a public librarian", "a farmer", "a physical therapist", "a night-shift security guard", "a real estate agent",
+    "a high-school senior", "a postdoc in neuroscience", "a restaurant manager", "a city planner", "a journalist",
+    "a pharmacist", "an accountant", "a piano instructor", "a retiree learning Spanish", "a construction foreman",
+    "a data analyst", "an undergraduate economics major", "a social worker", "a pastry chef", "a flight attendant",
+    "a policy researcher", "an electrician studying for a license", "a veterinary assistant", "a choir member",
+    "a novelist working on a first book", "an HR coordinator", "a medical resident", "a stay-at-home parent going back to school",
+]
+TOPICS = {"tutoring": [f"a question about {t}" for t in TUTORING_TOPICS],
+          "email": [f"an email to {t}" for t in EMAIL_TOPICS],
+          "editing": [f"help editing {t}" for t in EDITING_TOPICS]}
+
+
+def pick(options, key):
+    return options[int(hashlib.sha1(key.encode()).hexdigest()[:8], 16) % len(options)]
+
+
+def write_meaning(r):
+    """The labels as short codes, with suggested time and revision phrases."""
+    if not r["has_preference"]:
+        return "no preference"
+    hint = {"lasting": LASTING_HINTS[int(hashlib.sha1(("lasting:" + r["id"]).encode()).hexdigest()[:8], 16) % len(LASTING_HINTS)],
+            "one_off": ONE_OFF_HINTS[int(hashlib.sha1(("one_off:" + r["id"]).encode()).hexdigest()[:8], 16) % len(ONE_OFF_HINTS)]}
+    update = UPDATE_HINTS[int(hashlib.sha1(("update:" + r["id"]).encode()).hexdigest()[:8], 16) % len(UPDATE_HINTS)]
+    parts = []
+    for i, p in enumerate(r["preferences"], 1):
+        what = WRITE_GLOSS.get((p["concept"], p["value"])) or f"other: {p['value']}"
+        if p["duration"] == "one_off":
+            applies = "only this message"
+        elif p["scope"] == "all":
+            applies = "every task"
+        else:
+            applies = f"{p['scope']} tasks"
+        if clean_words(p["scope_words"]):
+            note = "point at this one item" if p["duration"] == "one_off" else "name the task(s) in your own words"
+        else:
+            note = "no words naming a task"
+        when = (f'time phrase: "{hint[p["duration"]]}" or a close variant' if clean_words(p["duration_words"])
+                else "no time phrase")
+        part = f"({i}) {what} | applies to: {applies} ({note}) | {when}"
+        if clean_words(p["update_words"]):
+            part += f' | replaces an earlier preference: "{update}" or a close variant'
+        parts.append(part)
+    return " ; ".join(parts)
+
+
 def write_item(r):
-    """A write-mode item: the labels, the task, a chat situation and a style, but not the
-    template sentence, so the model cannot lean on its wording."""
-    if r["has_preference"]:
-        meaning = describe(r)
-        if any(clean_words(p["update_words"]) for p in r["preferences"]):
-            meaning += " || this replaces an earlier preference: say so"
-        task = r.get("request_text") or ""
-    else:
-        meaning = "no preference"
-        task = r.get("request_text") or r["text"]
-    return {"id": r["id"], "meaning": meaning, "context": r["task_context"], "task": task,
-            "situation": situation_for(r["id"], r["has_preference"]), "style": style_for(r["id"])}
+    """A write-mode item: the labels, a topic or task, a chat situation, a style and a persona,
+    but not the template sentence, so the model cannot lean on its wording."""
+    item = {"id": r["id"], "meaning": write_meaning(r), "context": r["task_context"]}
+    if r.get("request_text"):            # the template had a request: make up a new one on another topic
+        item["topic"] = pick(TOPICS[r["task_context"]], "topic:" + r["id"])
+    elif not r["has_preference"]:        # a hand-written hard negative: keep it, look-alike words included
+        item["task"] = r["text"]
+    item.update({"situation": situation_for(r["id"], r["has_preference"]), "style": style_for(r["id"]),
+                 "persona": pick(PERSONAS, "persona:" + r["id"])})
+    return item
 
 
 def cmd_batches(args):
@@ -657,6 +821,24 @@ def iter_replies():
             print(f"WARNING: could not read {path.name}: {e}. Re-save it with only the JSON list.")
 
 
+def phrase_report(accepted):
+    """Prints the most common time phrases and three-word phrases among accepted messages,
+    so a run that leans on a few stock phrases is easy to spot."""
+    if not accepted:
+        return
+    times = Counter(clean_words(p["duration_words"]).lower() for r in accepted for p in r["preferences"]
+                    if clean_words(p["duration_words"]))
+    if times:
+        total = sum(times.values())
+        print("Most common time phrases:", ", ".join(f'"{t}" {n / total:.0%}' for t, n in times.most_common(5)))
+    grams = Counter()
+    for r in accepted:
+        w = re.findall(r"[a-z']+", r["text"].lower())
+        grams.update({" ".join(w[i:i + 3]) for i in range(len(w) - 2)})
+    print("Most repeated three-word phrases (share of messages):",
+          ", ".join(f'"{g}" {n / len(accepted):.0%}' for g, n in grams.most_common(5)))
+
+
 def cmd_import(args):
     parents = {r["id"]: r for r in read_jsonl(RAW / "template_items.jsonl")}
     rescued = set()
@@ -713,6 +895,7 @@ def cmd_import(args):
     write_csv(FLAGGED, flagged, ["keep", "can_rescue", "paraphrase_id", "problems", "original", "paraphrase",
                                  "evidence", "meaning", "task_context"])
     print("Import summary:", dict(stats))
+    phrase_report(accepted)
     print(f"Accepted paraphrases: {len(accepted)}  -> {ACCEPTED.name}")
     print(f"Flagged for review:   {stats['flagged']}  -> {FLAGGED.name} (rescued rows stay listed with keep=yes)")
     reasons = Counter(p.split(" (")[0] for row in flagged for p in row["problems"].split("; "))
