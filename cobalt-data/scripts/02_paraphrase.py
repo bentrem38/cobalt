@@ -341,13 +341,15 @@ def cmd_batches(args):
 def call_api(provider, model, base_url, key, prompt, temperature):
     if provider == "anthropic":
         url = (base_url or "https://api.anthropic.com/v1").rstrip("/") + "/messages"
-        body = {"model": model, "max_tokens": 8000, "temperature": temperature,
+        body = {"model": model, "max_tokens": 8000,
                 "messages": [{"role": "user", "content": prompt}]}
+        if temperature is not None:  # newer Claude models reject this setting, so it is sent only on request
+            body["temperature"] = temperature
         headers = {"x-api-key": key, "anthropic-version": "2023-06-01",
                    "content-type": "application/json"}
     else:  # any OpenAI-compatible server: OpenAI, Together, vLLM, Ollama, LM Studio
         url = (base_url or "https://api.openai.com/v1").rstrip("/") + "/chat/completions"
-        body = {"model": model, "temperature": temperature,
+        body = {"model": model, "temperature": 0.9 if temperature is None else temperature,
                 "messages": [{"role": "user", "content": prompt}]}
         headers = {"Authorization": f"Bearer {key}", "Content-Type": "application/json"}
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers, method="POST")
@@ -547,7 +549,9 @@ def main():
     a.add_argument("--limit", type=int, help="send only this many batches, e.g. --limit 1 to test first")
     a.add_argument("--base-url", help="server address for a non-default or local server")
     a.add_argument("--workers", type=int, default=4, help="parallel requests (default 4)")
-    a.add_argument("--temperature", type=float, default=0.9)
+    a.add_argument("--temperature", type=float, default=None,
+                   help="sampling temperature; not sent to the Anthropic API unless given "
+                        "(newer Claude models reject it); 0.9 for OpenAI-compatible servers")
     sub.add_parser("import", help="check replies and save accepted paraphrases")
     args = ap.parse_args()
     {"batches": cmd_batches, "api": cmd_api, "import": cmd_import}[args.cmd](args)
