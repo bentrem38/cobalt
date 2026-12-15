@@ -6,7 +6,7 @@ name: Dataset check
 
 on:
   push:
-    branches: [main]
+    branches: [main, master]
     paths: ["cobalt-data/**", ".github/workflows/dataset-check.yml"]
   pull_request:
     paths: ["cobalt-data/**", ".github/workflows/dataset-check.yml"]
