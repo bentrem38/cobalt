@@ -1,0 +1,25 @@
+family_id,task_context,text,split
+neg_01,email,Can you write an email to the film club about our short film screening on Friday?,train
+neg_02,email,Help me email the registrar about the formal complaint I filed last week.,train
+neg_03,email,Draft an email asking if the bullet journal workshop still has open seats.,test
+neg_04,email,Write an email to my friend about the emoji keyboard bug on my phone.,train
+neg_05,email,Can you reply to my professor's question about the detailed project budget?,val
+neg_06,email,Help me write an email to the casual dining place near campus to book a table for six.,train
+neg_07,email,My advisor wants a quick summary email of what I did this week. Can you help?,train
+neg_08,email,Can you write an email to the conference asking about the paper rewrite deadline?,test
+neg_09,tutoring,Can you explain the difference between formal and informal logic?,train
+neg_10,tutoring,What is short-circuit evaluation in Python?,train
+neg_11,tutoring,How do bullet charts differ from bar charts?,val
+neg_12,tutoring,Why do emojis take up more bytes in UTF-8?,train
+neg_13,tutoring,Explain what the detailed balance condition is in Markov chains.,test
+neg_14,tutoring,What does a rewrite rule mean in a formal grammar?,train
+neg_15,tutoring,Can you explain how long short-term memory networks work?,train
+neg_16,tutoring,What's the casual inference fallacy people mention in stats class?,val
+neg_17,editing,Can you check whether this sentence is grammatical: “The formal definition appears in Section 2.”,train
+neg_18,editing,Please fix the citation format here: “As shown by (Lee 2020) the effect is small.”,train
+neg_19,editing,Can you check the spelling in this line: “We recieved detailed feedback from the reviewers.”,test
+neg_20,editing,Does this sentence read clearly: “Short answers were preferred by 62% of participants.”,train
+neg_21,editing,Please check the grammar here: “Each bullet point summarize one finding.”,val
+neg_22,editing,Is this sentence too vague: “Results were good overall.”,train
+neg_23,editing,"Can you check if this title works: “Not Everywhere, Not Forever: Scoped Preference Memory”",train
+neg_24,editing,Does this abstract sentence make sense: “We rewrite user preferences as named concepts.”,test
