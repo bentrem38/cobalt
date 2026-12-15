@@ -1,0 +1,101 @@
+[
+ {
+  "id": "t_d00b906ca2b1",
+  "text": "I have another paragraph from my op-ed on the Maple Avenue bike lanes that I would be grateful if you could edit: \"The new bike lanes will cost the city two million dollars, yet the lost parking spaces could hurt every shop that lines the street.\" For this paragraph, please keep the tone casual.",
+  "evidence": [{"value": "keep the tone casual", "scope": "For this paragraph", "duration": ""}]
+ },
+ {
+  "id": "t_bc69b859cd10",
+  "text": "Writing the overnight incident email to the property manager before my shift ends. Bullet points for this reply.",
+  "evidence": [{"value": "Bullet points", "scope": "for this reply", "duration": ""}]
+ },
+ {
+  "id": "t_11c5f00c40ab",
+  "text": "Keep all answers short, but edits detailed. Now: email to Dana about Sam's surprise party, Saturday 7pm at my shop.",
+  "evidence": [
+   {"value": "short", "scope": "all answers", "duration": ""},
+   {"value": "detailed", "scope": "edits", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_9ea252627f63",
+  "text": "I'm studying journalism abroad and my lede for class is due tomorrow, so I would like help editing it: \"City council has voted on Tuesday night to close three libraries, which many residents are upset about.\" Whatever I ask you, please start with an example.",
+  "evidence": [{"value": "start with an example", "scope": "Whatever I ask you", "duration": ""}]
+ },
+ {
+  "id": "t_81f875d0b8cd",
+  "text": "I've been juggling design deadlines plus the duplex I rent out, and now I need an email to my tenant Marcus about the inspection on March 12. Generally, keep any emails you write for me short, that's how I like them, but this round make it detailed, because he's a bit nervous and I'd like to walk him through everything the inspector will look at.",
+  "evidence": [
+   {"value": "short", "scope": "any emails you write for me", "duration": ""},
+   {"value": "make it detailed", "scope": "", "duration": "this round"}
+  ]
+ },
+ {
+  "id": "t_641c3dd1119b",
+  "text": "Could you please help me draft an email to customer support regarding a mechanical keyboard that arrived with a cracked case (order number 48213)? Also, a correction to what I said before: when you are tutoring me, please use British spelling and keep your explanations in running sentences rather than lists.",
+  "evidence": [
+   {"value": "use British spelling", "scope": "when you are tutoring me", "duration": "", "update": "a correction to what I said before"},
+   {"value": "keep your explanations in running sentences rather than lists", "scope": "when you are tutoring me", "duration": "", "update": "a correction to what I said before"}
+  ]
+ },
+ {
+  "id": "t_8e17f66466a6",
+  "text": "I run a small print shop and my accountant warned me I might move into a higher bracket this year. How do tax brackets actually work, and is all of my income taxed at the higher rate once I cross the line? Also, from now on, make any emails you write for me formal, and when you're explaining things to me, no rhetorical questions.",
+  "evidence": [
+   {"value": "formal", "scope": "any emails you write for me", "duration": "from now on"},
+   {"value": "no rhetorical questions", "scope": "when you're explaining things to me", "duration": "from now on"}
+  ]
+ },
+ {
+  "id": "t_f91405c2d62a",
+  "text": "After a week of drafting contracts at the firm, I'm finally writing the toast for my best friend Priya's wedding, and I'd like help editing it: \"Priya, you've been my person since we shared a dorm in 2012, and I could not be happier to see you marry Dev.\" Also, going forward, when you're teaching me stuff, keep it casual and use regular prose, no lists.",
+  "evidence": [
+   {"value": "keep it casual", "scope": "when you're teaching me stuff", "duration": "going forward"},
+   {"value": "regular prose, no lists", "scope": "when you're teaching me stuff", "duration": "going forward"}
+  ]
+ },
+ {
+  "id": "t_4d31a60aa3bf",
+  "text": "A set of resistance bands I ordered for my clinic arrived with the box crushed and two bands snapped, and I need replacements before Monday. Please write an email to customer support about it. I generally like detailed answers for everything, but on this one keep it short.",
+  "evidence": [
+   {"value": "detailed answers", "scope": "for everything", "duration": ""},
+   {"value": "keep it short", "scope": "", "duration": "on this one"}
+  ]
+ },
+ {
+  "id": "t_dfc6208b78c3",
+  "text": "Better. Now edit this Lisbon bit: \"Lisbon is a city of hills and tiles, where every tram ride feels like a little adventure. We ate pastel de nata on every corner and never got tired of it.\" In the future: some emojis when you tutor me, Python for code examples in emails.",
+  "evidence": [
+   {"value": "some emojis", "scope": "when you tutor me", "duration": "In the future"},
+   {"value": "Python for code examples", "scope": "in emails", "duration": "In the future"}
+  ]
+ },
+ {
+  "id": "t_0aabd98cbd63",
+  "text": "Let's change that. Starting today, use a formal tone whenever you teach me something. Now explain how the periodic table is organized; my 9-year-old asked why the elements sit in rows and columns.",
+  "evidence": [{"value": "use a formal tone", "scope": "whenever you teach me something", "duration": "Starting today", "update": "Let's change that"}]
+ },
+ {
+  "id": "t_28fc622e2c46",
+  "text": "I've got a first-aid refresher to run for my framing crew next week, and I want to understand it myself first: how does the heart actually pump blood through its chambers and valves? Also, whenever you write emails for me, please make them detailed.",
+  "evidence": [{"value": "make them detailed", "scope": "whenever you write emails for me", "duration": ""}]
+ },
+ {
+  "id": "t_43562d985027",
+  "text": "On second thought, by default do full rewrites and lead with a summary. Fixing our weekend specials menu blurb btw.",
+  "evidence": [
+   {"value": "do full rewrites", "scope": "", "duration": "by default", "update": "On second thought"},
+   {"value": "lead with a summary", "scope": "", "duration": "by default", "update": "On second thought"}
+  ]
+ },
+ {
+  "id": "t_2b526bd3d497",
+  "text": "I run a little pet supply shop and we're doing a fundraiser for the Oak Hollow animal shelter, so I've been fiddling with an appeal and I'd love your help editing it, here's the draft: \"Every year hundreds of animals arrive at Oak Hollow Shelter with nowhere to go. Your donation of any size help us feed, vaccinate, and find them homes.\" And, I guess while I'm at it, from here on out when you write emails for me, could you keep the tone casual? It just suits how I talk to my customers.",
+  "evidence": [{"value": "keep the tone casual", "scope": "when you write emails for me", "duration": "from here on out"}]
+ },
+ {
+  "id": "t_53b6f79fd636",
+  "text": "I write short stories on weekends between patients, and I would like help with the opening of my current one: \"Ruth arrived at the clinic and noticed the water was already up to her ankles. She sighed, because it was the third time this year.\" From here on out, I would like a full rewrite from you.",
+  "evidence": [{"value": "a full rewrite", "scope": "", "duration": "From here on out"}]
+ }
+]

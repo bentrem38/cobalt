@@ -1,0 +1,107 @@
+[
+ {
+  "id": "t_85f731f3574b",
+  "text": "Finishing a placement reflection tonight. Use British spelling every time you proofread my coursework.",
+  "evidence": [
+   {"value": "Use British spelling", "scope": "you proofread my coursework", "duration": "every time"}
+  ]
+ },
+ {
+  "id": "t_e4cf3ca88fd6",
+  "text": "So I've been going back and forth on the toast for my best friend Dana's wedding (it's in three weeks, and I'm honestly a little nervous about it), and I think the opening line is where I need the most help. Here it is: \"Dana, I met you in a dorm room with one working hairdryer, and I have been borrowing yours ever since.\" For any editing you do for me, please keep the tone formal, even if that feels odd for a toast. Can you go through that line for me?",
+  "evidence": [
+   {"value": "keep the tone formal", "scope": "For any editing you do for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_9f7e4a3bc4db",
+  "text": "Next one. Edit this blog intro about hiking: \"Last spring I took my dog up the Ridge Trail, and it rained the entire time, which neither of us had planned for.\"",
+  "evidence": []
+ },
+ {
+  "id": "n_578662caf755",
+  "text": "I'm a freelance graphic designer taking an evening poetry class for fun, and we're on Shakespeare this week. I'm confused about how a Shakespearean sonnet is structured. How are the three quatrains and the couplet at the end supposed to work together?",
+  "evidence": []
+ },
+ {
+  "id": "t_f82832a73c95",
+  "text": "I'm on deadline for a story this afternoon. From now on, please keep the tone casual with me.",
+  "evidence": [
+   {"value": "keep the tone casual", "scope": "", "duration": "From now on"}
+  ]
+ },
+ {
+  "id": "t_56e74698ed2d",
+  "text": "It's tax season and I'm sending client emails all day, so I'd like to settle this once. Permanently, I want the emails you draft for me to be thorough, covering every point fully, and written in flowing sentences with no lists.",
+  "evidence": [
+   {"value": "thorough, covering every point fully", "scope": "the emails you draft for me", "duration": "Permanently"},
+   {"value": "written in flowing sentences with no lists", "scope": "the emails you draft for me", "duration": "Permanently"}
+  ]
+ },
+ {
+  "id": "t_e54731210ae8",
+  "text": "I would be grateful if, in the future, you would adopt a casual tone when you edit the emails I send to the other doctoral students in my research group. At present I am revising a note about our reading schedule for the sociology seminar.",
+  "evidence": [
+   {"value": "adopt a casual tone", "scope": "when you edit the emails I send to the other doctoral students in my research group", "duration": "in the future"}
+  ]
+ },
+ {
+  "id": "t_d865eb253d22",
+  "text": "That altered only a few words, which is not quite what I had in mind. In the future, please use a formal tone and carry out a thorough rewrite from top to bottom.",
+  "evidence": [
+   {"value": "use a formal tone", "scope": "", "duration": "In the future"},
+   {"value": "carry out a thorough rewrite from top to bottom", "scope": "", "duration": "In the future"}
+  ]
+ },
+ {
+  "id": "t_9a4a9bbab11c",
+  "text": "btw from now on when u draft my investor update emails, plain sentences only, no bullets. we're closing the round soon and i send like five a week",
+  "evidence": [
+   {"value": "plain sentences only, no bullets", "scope": "when u draft my investor update emails", "duration": "from now on"}
+  ]
+ },
+ {
+  "id": "t_daca8553e212",
+  "text": "Could you explain how the periodic table is organized, including what the rows and columns mean? I'm helping my niece study for a test. Only for this request, I'd like a thorough answer with plenty of depth.",
+  "evidence": [
+   {"value": "a thorough answer with plenty of depth", "scope": "this request", "duration": "Only for this request"}
+  ]
+ },
+ {
+  "id": "t_8573df1d0efb",
+  "text": "By default, I would appreciate it if your replies were kept short, as my two young children leave me very little free time.",
+  "evidence": [
+   {"value": "kept short", "scope": "", "duration": "By default"}
+  ]
+ },
+ {
+  "id": "t_f88718f6ac56",
+  "text": "Could you please explain Bayes' rule? I came across it in a report on ridership forecasting at work. This time, a short answer to this question will suffice.",
+  "evidence": [
+   {"value": "a short answer", "scope": "to this question", "duration": "This time"}
+  ]
+ },
+ {
+  "id": "t_fe5e89f0ff19",
+  "text": "A customer at my shop mentioned the Harlem Renaissance the other day and now I can't stop wondering about it, so here's my question: what role did Langston Hughes actually play in it? I know I'm not being very consistent here, because every time you help me learn something I'd like a thorough, in-depth explanation, but for this particular one a short answer is plenty.",
+  "evidence": [
+   {"value": "a thorough, in-depth explanation", "scope": "you help me learn something", "duration": "every time"},
+   {"value": "a short answer is plenty", "scope": "", "duration": "for this particular one"}
+  ]
+ },
+ {
+  "id": "t_6eaec638743c",
+  "text": "Review this blog intro about hiking: \"Every fall I hike the ridge behind my pasture after the last hay cutting, and it clears my head better than anything.\" Only here, comments only, leave my wording as is.",
+  "evidence": [
+   {"value": "comments only, leave my wording as is", "scope": "this blog intro about hiking", "duration": "Only here"}
+  ]
+ },
+ {
+  "id": "t_31388b51acd7",
+  "text": "That cleared up the basics, and I'm using this for a workshop on rental costs at my agency. Next, what happens to the price when supply drops but demand stays put? Also, no emojis in emails you write for me, and keep any edits you make to my writing short.",
+  "evidence": [
+   {"value": "no emojis", "scope": "emails you write for me", "duration": ""},
+   {"value": "short", "scope": "any edits you make to my writing", "duration": ""}
+  ]
+ }
+]

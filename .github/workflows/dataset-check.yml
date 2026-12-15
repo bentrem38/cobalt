@@ -1,0 +1,48 @@
+# Rebuilds the COBALT dataset from its inputs and validates it on every pull request and
+# every push to main. A red X means the dataset has an error: open the run to see which.
+# The run page shows the validation report, and the built dataset can be downloaded from
+# the run's "Artifacts" box.
+name: Dataset check
+
+on:
+  push:
+    branches: [main, master]
+    paths: ["cobalt-data/**", ".github/workflows/dataset-check.yml"]
+  pull_request:
+    paths: ["cobalt-data/**", ".github/workflows/dataset-check.yml"]
+  workflow_dispatch:
+
+jobs:
+  rebuild-and-validate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cobalt-data
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Rebuild and validate the dataset
+        shell: bash
+        run: python scripts/rebuild.py 2>&1 | tee rebuild.log
+      - name: Put the reports on the run page
+        if: always()
+        shell: bash
+        run: |
+          if grep -q "Import human-written messages ===$" rebuild.log 2>/dev/null; then
+            echo "## Human-written rows" >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            sed -n '/=== 3. Import human-written messages ===$/,/=== 4\./p' rebuild.log | grep -v "^===" >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ -f data/final/validation_report.md ]; then
+            cat data/final/validation_report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload the built dataset
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cobalt-dataset
+          path: cobalt-data/data/final/
+          if-no-files-found: ignore

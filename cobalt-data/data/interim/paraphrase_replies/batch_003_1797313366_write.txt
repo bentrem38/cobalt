@@ -1,0 +1,108 @@
+[
+ {
+  "id": "t_1d0a9d9e4b40",
+  "text": "ok so i have this abstract for a talk on unreliable narrators in debut fiction: \"Debut novelists often turns to unreliable narrators to win readers trust, and this talk examines why that gamble pays off.\" can u look it over? new plan btw, from today onward add some emojis and just leave comments, keep my wording as is",
+  "evidence": [
+   {"value": "add some emojis", "scope": "", "duration": "from today onward", "update": "new plan"},
+   {"value": "just leave comments, keep my wording as is", "scope": "", "duration": "from today onward", "update": "new plan"}
+  ]
+ },
+ {
+  "id": "t_4269a9ed712c",
+  "text": "I volunteer at a railway museum on weekends, and a visitor asked me last Saturday how Japan's bullet train actually came to be, and I realized I only know the foggy version, so could you walk me through the history of the bullet train, starting around the 1964 opening? Oh, and for this explanation, please finish with a question that checks whether I understood it, so I know if I'm ready to tell visitors.",
+  "evidence": [
+   {"value": "finish with a question that checks whether I understood it", "scope": "for this explanation", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_1c2e616b6cb0",
+  "text": "Could you explain why Persephone must spend part of every year in the underworld according to the Greek myth? One of my piano students is playing a piece inspired by it and asked me, and I would like to answer accurately. Separately, from now on, when you edit my writing, I would ask that you keep your replies brief and in continuous prose with no lists.",
+  "evidence": [
+   {"value": "keep your replies brief", "scope": "when you edit my writing", "duration": "from now on"},
+   {"value": "continuous prose with no lists", "scope": "when you edit my writing", "duration": "from now on"}
+  ]
+ },
+ {
+  "id": "t_dc279fa77114",
+  "text": "ok so the contractor fixed the leaking pipe in our break room last month and it's leaking again lol. can u write him an email about it, make this one short pls",
+  "evidence": [
+   {"value": "short", "scope": "this one", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_29f36caab90c",
+  "text": "when i send you something to edit, every time just comment, don't change my wording",
+  "evidence": [
+   {"value": "just comment, don't change my wording", "scope": "when i send you something to edit", "duration": "every time"}
+  ]
+ },
+ {
+  "id": "t_22716671824c",
+  "text": "Spot fixes won't cut it. Moving forward, give me a full rewrite. Start with these minutes: \"The association met on May 6 at the library. Parking on Elm Street was discussed and no decision was made.\"",
+  "evidence": [
+   {"value": "give me a full rewrite", "scope": "", "duration": "Moving forward"}
+  ]
+ },
+ {
+  "id": "n_eb0832cbdaee",
+  "text": "I run A/B tests for an online retailer and keep getting tripped up when I explain results to my team. If a test gives me a p-value of 0.03, does that mean there's a 3% chance the null hypothesis is true?",
+  "evidence": []
+ },
+ {
+  "id": "t_9c5f350524e2",
+  "text": "Regarding the next section, when you edit my dissertation drafts, I would ask that you leave out emojis and rewrite the passages in full.",
+  "evidence": [
+   {"value": "leave out emojis", "scope": "when you edit my dissertation drafts", "duration": ""},
+   {"value": "rewrite the passages in full", "scope": "when you edit my dissertation drafts", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_243c003c7938",
+  "text": "That's close. I run a small biotech startup and this notice goes on our lab door. Permanently, I want emojis kept out of anything you edit for me, but only for this request, please add a few emojis to this notice: \"Wear goggles and gloves at all times in the lab. Report any spills to the safety officer immediately.\"",
+  "evidence": [
+   {"value": "I want emojis kept out", "scope": "anything you edit for me", "duration": "Permanently"},
+   {"value": "add a few emojis", "scope": "", "duration": "only for this request"}
+  ]
+ },
+ {
+  "id": "t_5c47e406bb3a",
+  "text": "The flyer we just finished is for parents on my caseload, and I've noticed families respond much better to friendly language. So by default, please keep the tone casual whenever you edit my writing.",
+  "evidence": [
+   {"value": "keep the tone casual", "scope": "whenever you edit my writing", "duration": "by default"}
+  ]
+ },
+ {
+  "id": "n_28cba013b812",
+  "text": "Need an email to my manager: the clinic's new intake software rollout is running two weeks behind.",
+  "evidence": []
+ },
+ {
+  "id": "t_1d7c1a2c9cb8",
+  "text": "Those emojis don't suit what I'm going for. Please leave the emojis out of this draft this time. I volunteer at the shelter between study sessions, and here it is again: \"Our shelter is caring for 40 dogs this winter and we need your help to keep them warm and fed.\"",
+  "evidence": [
+   {"value": "leave the emojis out", "scope": "this draft", "duration": "this time"}
+  ]
+ },
+ {
+  "id": "t_3f001e7a3514",
+  "text": "From now on no rhetorical questions when you tutor me.",
+  "evidence": [
+   {"value": "no rhetorical questions", "scope": "when you tutor me", "duration": "From now on"}
+  ]
+ },
+ {
+  "id": "t_ed7900ac3f26",
+  "text": "New plan: from today onward, please keep emojis out entirely. During the summer I sell hand-drawn historical maps online, and a customer's order of the 1848 Europe map has been delayed by about a week. Would you kindly draft an email to apologize to her and give the new shipping estimate?",
+  "evidence": [
+   {"value": "keep emojis out entirely", "scope": "", "duration": "from today onward", "update": "New plan"}
+  ]
+ },
+ {
+  "id": "t_3b193335eaa7",
+  "text": "That draft reads a bit stiff for my landlord. Going forward, please keep emojis out and make the tone casual in everything you write for me. Could you redo the email about the broken heater? It's been out since Sunday and my apartment is around 55°F.",
+  "evidence": [
+   {"value": "keep emojis out", "scope": "in everything you write for me", "duration": "Going forward"},
+   {"value": "make the tone casual", "scope": "in everything you write for me", "duration": "Going forward"}
+  ]
+ }
+]

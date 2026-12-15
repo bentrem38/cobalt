@@ -1,0 +1,86 @@
+[
+ {
+  "id": "t_68e57b762c6e",
+  "text": "I'm a few weeks from my qualifying exam and one of my questions covers historical exchange networks, which is new ground for me since my training is in sociology. Please keep the tone formal in your explanations. How did goods like silk, spices and glassware actually travel along the Silk Road, and who profited at each stage?",
+  "evidence": [{"value": "keep the tone formal", "scope": "in your explanations", "duration": ""}]
+ },
+ {
+  "id": "t_22b481be671a",
+  "text": "Edit this museum label: \"Bronze mirror, Han dynasty. Polished daily by court women, kept in lacquered box.\" By default, full rewrite for any edit.",
+  "evidence": [{"value": "full rewrite", "scope": "for any edit", "duration": "By default"}]
+ },
+ {
+  "id": "t_ddb55af27680",
+  "text": "For this particular one, I would appreciate a complete rewrite instead of minor corrections. The draft reads: \"Participants were recruited by email and completed the questionnaire online between March and May.\"",
+  "evidence": [{"value": "a complete rewrite instead of minor corrections", "scope": "", "duration": "For this particular one"}]
+ },
+ {
+  "id": "n_9102c990f3b4",
+  "text": "Hello again. What does a rewrite rule mean in a formal grammar? Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "t_b5d5236a0085",
+  "text": "I'm sending this to Dr. Patel before the afternoon appointments start at the clinic. This time, lead with the summary before the details.",
+  "evidence": [{"value": "lead with the summary before the details", "scope": "", "duration": "This time"}]
+ },
+ {
+  "id": "t_97809fdce350",
+  "text": "Starting today: for edits, give comments only, keep my wording.",
+  "evidence": [{"value": "give comments only, keep my wording", "scope": "for edits", "duration": "Starting today"}]
+ },
+ {
+  "id": "t_fa00a02938cc",
+  "text": "Please can you edit the intro for my recipe? \"This soup is my grandmother recipe, she make it every winter when we are sick.\" I want you rewrite everything, and no emojis please.",
+  "evidence": [
+   {"value": "rewrite everything", "scope": "", "duration": ""},
+   {"value": "no emojis", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_4ede9d9b13f5",
+  "text": "I've rethought this: please no emojis in everything you explain to me. I study during the quiet hours of my night shift and they distract me.",
+  "evidence": [{"value": "no emojis", "scope": "in everything you explain to me", "duration": "", "update": "I've rethought this"}]
+ },
+ {
+  "id": "n_bc0ecc7c7aa7",
+  "text": "Hi! What's the casual inference fallacy people mention in stats class?",
+  "evidence": []
+ },
+ {
+  "id": "t_0f5b46061b59",
+  "text": "That helps, thanks. For now, please put the summary first and then the rest. I'm reading this on a layover between flights.",
+  "evidence": [{"value": "put the summary first and then the rest", "scope": "", "duration": "For now"}]
+ },
+ {
+  "id": "t_f81b898bcbb6",
+  "text": "I like where this is going, though as a rule I'd want any emails you write for me to be short, and I know that sounds picky and I'm probably overthinking it since I'm squeezing this in while my toddler naps. Anyway, could you write one to my mentor, Dr. Alvarez, asking whether moving into nursing informatics makes sense for me given I'm finishing my degree part-time?",
+  "evidence": [{"value": "to be short", "scope": "any emails you write for me", "duration": "as a rule"}]
+ },
+ {
+  "id": "t_7a82042021e3",
+  "text": "As a rule, add some emojis to everything, but none in tutoring explanations.",
+  "evidence": [
+   {"value": "add some emojis", "scope": "to everything", "duration": "As a rule"},
+   {"value": "none", "scope": "in tutoring explanations", "duration": "As a rule"}
+  ]
+ },
+ {
+  "id": "t_d3427b0d58eb",
+  "text": "Could you help me write an email to my tenant, Mr. Okafor, about the inspection on the 14th? He rents the garden-level flat in the house I own while I finish my novel. Also, when I ask you to edit my writing, I'd like just comments, leaving my wording as it is.",
+  "evidence": [{"value": "just comments, leaving my wording as it is", "scope": "when I ask you to edit my writing", "duration": ""}]
+ },
+ {
+  "id": "t_49acc2e931ec",
+  "text": "Next q, formal tone on this one: how is a pandas DataFrame different from a Series?",
+  "evidence": [{"value": "formal tone", "scope": "", "duration": "on this one"}]
+ },
+ {
+  "id": "t_5cc74f7357c9",
+  "text": "That draft works for me. Going forward, please make every email you draft for me formal in tone and set out in bullet points.",
+  "evidence": [
+   {"value": "formal in tone", "scope": "every email you draft for me", "duration": "Going forward"},
+   {"value": "set out in bullet points", "scope": "every email you draft for me", "duration": "Going forward"}
+  ]
+ }
+]

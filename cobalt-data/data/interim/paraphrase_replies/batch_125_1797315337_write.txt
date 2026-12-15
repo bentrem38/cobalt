@@ -1,0 +1,107 @@
+[
+ {
+  "id": "t_969a1fcc0449",
+  "text": "Could you help me edit a short apology to my neighbor? My draft reads: \"Sorry about the noise from my team's board-game night on Saturday; I should have warned you beforehand.\" Incidentally, I would appreciate it if, whenever you assist me with editing, your tone remained formal.",
+  "evidence": [
+   {"value": "your tone remained formal", "scope": "whenever you assist me with editing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_317a459ba08e",
+  "text": "Small correction to how I had things set up before, and forgive me for rambling since I'm typing this on a tractor break: whenever you help me edit my writing, I'd like you to keep it easygoing and conversational and to answer in flowing sentences instead of lists, and I mean that permanently, not just for the day.",
+  "evidence": [
+   {"value": "keep it easygoing and conversational", "scope": "whenever you help me edit my writing", "duration": "permanently", "update": "Small correction"},
+   {"value": "answer in flowing sentences instead of lists", "scope": "whenever you help me edit my writing", "duration": "permanently", "update": "Small correction"}
+  ]
+ },
+ {
+  "id": "t_5af7db22e5f1",
+  "text": "Your last answer felt a bit skimpy to me. Whenever you're explaining a concept or tutoring me, I'd like a thorough, in-depth walkthrough. Also, I'm a flight attendant just back from a red-eye and I need to fix this apology to my neighbor about my suitcase wheels at 5am: \"Sorry for waking you with my luggage, I'll try to be quieter next time.\"",
+  "evidence": [
+   {"value": "a thorough, in-depth walkthrough", "scope": "Whenever you're explaining a concept or tutoring me", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_c8bf85c3262e",
+  "text": "I've been recommending journaling to my patients for stress, and now I want to try it myself. Draft an email asking if the bullet journal workshop still has open seats. Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "t_1a18e25d8ed8",
+  "text": "From now on, no emojis in your edits.",
+  "evidence": [
+   {"value": "no emojis", "scope": "in your edits", "duration": "From now on"}
+  ]
+ },
+ {
+  "id": "t_3bded2190ec4",
+  "text": "I have a follow-up about taxes for my bakery: if my profit crosses into a higher bracket, does all of my income get taxed at the higher rate, or only the part above the line? For now, I only need a brief reply to this one.",
+  "evidence": [
+   {"value": "a brief reply", "scope": "to this one", "duration": "For now"}
+  ]
+ },
+ {
+  "id": "t_2218c0e31983",
+  "text": "I am reviewing for a cataloguing certification at the library. For this particular one, I would appreciate it if you would present your answer in bullet points.",
+  "evidence": [
+   {"value": "present your answer in bullet points", "scope": "", "duration": "For this particular one"}
+  ]
+ },
+ {
+  "id": "t_085dca32688f",
+  "text": "I work nights as a security guard and spend the slow hours playing chess online, and I keep running into the Sicilian Defense. Why is it so popular with strong players? Right now I'm in the mood for a really thorough, in-depth answer on that.",
+  "evidence": [
+   {"value": "a really thorough, in-depth answer", "scope": "", "duration": "Right now"}
+  ]
+ },
+ {
+  "id": "t_e2fb17cc2bef",
+  "text": "You swapped my words. Going forward, when you edit, comments only, keep my wording.",
+  "evidence": [
+   {"value": "comments only, keep my wording", "scope": "when you edit", "duration": "Going forward"}
+  ]
+ },
+ {
+  "id": "t_5550b829eea7",
+  "text": "So I've been messing around with automating some stuff at the vet clinic where I assist, and I'm honestly not much of a programmer, but from today onward, whenever you show me a code example, could you please make it Python, since that's the one language I've half learned?",
+  "evidence": [
+   {"value": "make it Python", "scope": "", "duration": "from today onward"}
+  ]
+ },
+ {
+  "id": "t_fab5ea28325f",
+  "text": "hey can u help me edit this README bit for my little python tool that renames scanned primary-source files? it says \"Run rename.py in the folder with your scans and it will add the date to each filename.\" oh and when u edit stuff for me just talk in flowing sentences, no lists",
+  "evidence": [
+   {"value": "just talk in flowing sentences, no lists", "scope": "when u edit stuff for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_0100af6ece65",
+  "text": "Please always use a formal tone when you help me with emails. I mostly write to building management about incident reports.",
+  "evidence": [
+   {"value": "use a formal tone", "scope": "when you help me with emails", "duration": "always"}
+  ]
+ },
+ {
+  "id": "t_532c371136ae",
+  "text": "when do i use the spanish subjunctive?? i'm trying to talk better with spanish-speaking families at work. just this once can u go super in-depth on this question",
+  "evidence": [
+   {"value": "go super in-depth", "scope": "on this question", "duration": "just this once"}
+  ]
+ },
+ {
+  "id": "t_40902268a384",
+  "text": "Picking up from the camera basics we covered, I'm a lab tech trying to photograph microscope slides and I'm still fuzzy on how aperture and shutter speed trade off when the light is low. Could you explain? And with anything you answer for me, please mention your sources.",
+  "evidence": [
+   {"value": "mention your sources", "scope": "with anything you answer for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_071fb0f82edc",
+  "text": "So for pretty much everything you do for me, I want bullet points, permanently, because that helps when I'm cramming code-book material for my license exam, but when it comes to editing my writing, I want plain prose with no lists, also permanently, since bullets just get messy there.",
+  "evidence": [
+   {"value": "I want bullet points", "scope": "for pretty much everything you do for me", "duration": "permanently"},
+   {"value": "plain prose with no lists", "scope": "when it comes to editing my writing", "duration": "permanently"}
+  ]
+ }
+]

@@ -1,0 +1,105 @@
+[
+ {
+  "id": "t_7042c3be65a4",
+  "text": "How do vaccines train the immune system? Want an in-depth, thorough answer for this one.",
+  "evidence": [
+   {"value": "an in-depth, thorough answer", "scope": "this one", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_badc530b0cb4",
+  "text": "Could you look over an apology note to my neighbor? \"I'm sorry that the equipment delivery for my clinic blocked your driveway on Tuesday morning.\" Also, I always want only comments and suggestions, with my own wording left as it is.",
+  "evidence": [
+   {"value": "only comments and suggestions, with my own wording left as it is", "scope": "", "duration": "always"}
+  ]
+ },
+ {
+  "id": "n_78cc56c688c8",
+  "text": "Does this abstract sentence make sense: “We rewrite user preferences as named concepts.”",
+  "evidence": []
+ },
+ {
+  "id": "t_bf4d809c0939",
+  "text": "I would appreciate your help with a paragraph of my cover letter for a barista position: \"I ran a small startup for three years, so I know how to stay calm during a rush and keep customers happy.\" Separately, from today onward, when you tutor me on any subject, please keep your explanations in a formal register and write any mathematics in LaTeX.",
+  "evidence": [
+   {"value": "keep your explanations in a formal register", "scope": "when you tutor me on any subject", "duration": "from today onward"},
+   {"value": "write any mathematics in LaTeX", "scope": "when you tutor me on any subject", "duration": "from today onward"}
+  ]
+ },
+ {
+  "id": "t_bae4d41d351f",
+  "text": "I am revising a pharmacology paper at the moment. When you tutor me on my course material, I would appreciate bullet points in your answers.",
+  "evidence": [
+   {"value": "bullet points in your answers", "scope": "When you tutor me on my course material", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_61cb26c994c7",
+  "text": "can u explain opportunity cost? im back in school after ten yrs home w the kids and my econ class lost me on it. oh and when u help me w emails keep the tone chill and friendly pls",
+  "evidence": [
+   {"value": "keep the tone chill and friendly", "scope": "when u help me w emails", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_18ae9f39a451",
+  "text": "Okay, so going back to what we were talking about earlier, I've been thinking, and when I hand you my case notes or really any piece of my writing to look over, I'd like you to just leave comments and keep my wording exactly as I wrote it, and then, separately, when you're tutoring me for my licensing exam, I'd love really thorough, in-depth explanations, if that's not too much trouble.",
+  "evidence": [
+   {"value": "just leave comments and keep my wording exactly as I wrote it", "scope": "when I hand you my case notes or really any piece of my writing to look over", "duration": ""},
+   {"value": "really thorough, in-depth explanations", "scope": "when you're tutoring me for my licensing exam", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_2bcb817d1093",
+  "text": "I'm putting together an incident report from last night's shift. When you edit my drafts, please redo the whole thing from scratch in your own words.",
+  "evidence": [
+   {"value": "redo the whole thing from scratch in your own words", "scope": "When you edit my drafts", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_950c8a2600fd",
+  "text": "That was stiff. Only here, explain it casually, like we're chatting: why does the derivative of x² come out as 2x?",
+  "evidence": [
+   {"value": "explain it casually, like we're chatting", "scope": "", "duration": "Only here"}
+  ]
+ },
+ {
+  "id": "t_cdbc43ec0b54",
+  "text": "Correction to my earlier instruction: I would like thorough, in-depth explanations whenever you tutor me, and I mean that for good. With that in mind, could you explain how short selling works and what happens if the stock price rises sharply?",
+  "evidence": [
+   {"value": "thorough, in-depth explanations", "scope": "whenever you tutor me", "duration": "for good", "update": "Correction to my earlier instruction"}
+  ]
+ },
+ {
+  "id": "t_e459821e4f77",
+  "text": "I am preparing a formal invitation to our restaurant's spring gala and would be grateful for your assistance: \"You are cordially invited to join us for an evening of fine desserts on April 12 at Rosewood Hall.\" When you edit my writing, kindly confine yourself to comments and leave my own wording intact.",
+  "evidence": [
+   {"value": "confine yourself to comments and leave my own wording intact", "scope": "When you edit my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_958e6139ad3e",
+  "text": "I manage a restaurant and I'm taking a night civics course, with a quiz on Friday. Could you explain how the electoral college works? From here on out, please put your answers in bullet points.",
+  "evidence": [
+   {"value": "put your answers in bullet points", "scope": "", "duration": "From here on out"}
+  ]
+ },
+ {
+  "id": "t_600d25b23aef",
+  "text": "Edit the methods section of my survey study: \"We surveyed 412 households by phone between March and May, using random-digit dialing.\" Keep your reply short on this one.",
+  "evidence": [
+   {"value": "Keep your reply short", "scope": "", "duration": "on this one"}
+  ]
+ },
+ {
+  "id": "t_ed3b8081499b",
+  "text": "About the puzzles we talk before, how I should start with a logic grid puzzle when there are five clues and four categories? Also from here on out, when you teach me, please do not use rhetorical questions in your explanation.",
+  "evidence": [
+   {"value": "do not use rhetorical questions in your explanation", "scope": "when you teach me", "duration": "from here on out"}
+  ]
+ },
+ {
+  "id": "n_098b01d2feb7",
+  "text": "Quick question: My advisor wants a quick summary email of what I did this week. Can you help? Thanks!",
+  "evidence": []
+ }
+]

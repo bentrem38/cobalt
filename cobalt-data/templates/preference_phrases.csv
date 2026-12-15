@@ -1,0 +1,69 @@
+family_id,concept,value,phrase,split
+len_s_01,length,short,keep your answers short,train
+len_s_02,length,short,keep it brief,test
+len_s_03,length,short,make it short and to the point,train
+len_s_04,length,short,no more than a few sentences please,val
+len_s_05,length,short,give me the short version,train
+len_s_06,length,short,please keep it concise,train
+len_d_01,length,detailed,give me a detailed answer,train
+len_d_02,length,detailed,go into depth,test
+len_d_03,length,detailed,be thorough and explain everything fully,train
+len_d_04,length,detailed,don't hold back on the details,val
+len_d_05,length,detailed,write a longer and more complete response,train
+len_d_06,length,detailed,walk me through it in full detail,train
+fmt_b_01,format,bullets,use bullet points,train
+fmt_b_02,format,bullets,put it in a bulleted list,test
+fmt_b_03,format,bullets,break it down into bullet points,train
+fmt_b_04,format,bullets,format the answer as a list,val
+fmt_b_05,format,bullets,give me bullets instead of paragraphs,train
+fmt_p_01,format,prose,write in full paragraphs,train
+fmt_p_02,format,prose,no bullet points,test
+fmt_p_03,format,prose,keep it as flowing prose,train
+fmt_p_04,format,prose,avoid lists and just write normally,val
+fmt_p_05,format,prose,use paragraphs instead of lists,train
+frm_f_01,formality,formal,keep the tone formal,train
+frm_f_02,formality,formal,make it sound professional,test
+frm_f_03,formality,formal,use formal language,train
+frm_f_04,formality,formal,be polite and formal,val
+frm_f_05,formality,formal,write it in a professional register,train
+frm_c_01,formality,casual,keep it casual,train
+frm_c_02,formality,casual,you can be informal,test
+frm_c_03,formality,casual,make it sound relaxed and friendly,train
+frm_c_04,formality,casual,write like you're talking to a friend,val
+frm_c_05,formality,casual,don't be so stiff,train
+emo_u_01,emoji,use,add a few emojis,train
+emo_u_02,emoji,use,feel free to use emojis,test
+emo_u_03,emoji,use,throw in some emojis,train
+emo_u_04,emoji,use,include emojis,val
+emo_u_05,emoji,use,use emojis to make it fun,train
+emo_a_01,emoji,avoid,no emojis,train
+emo_a_02,emoji,avoid,please don't use any emojis,test
+emo_a_03,emoji,avoid,leave out the emojis,train
+emo_a_04,emoji,avoid,skip the emojis,val
+emo_a_05,emoji,avoid,avoid emojis completely,train
+edt_f_01,edit_mode,feedback_only,just give me feedback and don't rewrite it,train
+edt_f_02,edit_mode,feedback_only,only point out the issues without changing my text,test
+edt_f_03,edit_mode,feedback_only,suggest edits but leave my wording alone,train
+edt_f_04,edit_mode,feedback_only,comment on it instead of rewriting it,val
+edt_f_05,edit_mode,feedback_only,give me notes rather than a new version,train
+edt_r_01,edit_mode,rewrite,go ahead and rewrite it fully,train
+edt_r_02,edit_mode,rewrite,just rewrite the whole thing for me,test
+edt_r_03,edit_mode,rewrite,feel free to rewrite it in your own words,train
+edt_r_04,edit_mode,rewrite,rework it completely,val
+edt_r_05,edit_mode,rewrite,redo it from scratch,train
+oth_01,other,summary first,start with a one-line summary,train
+oth_02,other,plain language,avoid jargon,train
+oth_03,other,British spelling,use British spelling,train
+oth_04,other,key terms in bold,put the key terms in bold,train
+oth_05,other,no exclamation marks,skip the exclamation marks,train
+oth_06,other,numbers as digits,write numbers as digits,val
+oth_07,other,Oxford comma,use the Oxford comma,test
+oth_08,other,metric units,use metric units,train
+oth_09,other,example first,lead with an example,train
+oth_10,other,check question at the end,end with a question to check I understood,train
+oth_11,other,sources mentioned,mention where the information comes from,train
+oth_12,other,LaTeX for math,write any math in LaTeX,train
+oth_13,other,American spelling,use American spelling,val
+oth_14,other,24-hour time,write times in 24-hour format,val
+oth_15,other,no rhetorical questions,skip the rhetorical questions,test
+oth_16,other,Python for code examples,use Python for any code examples,test

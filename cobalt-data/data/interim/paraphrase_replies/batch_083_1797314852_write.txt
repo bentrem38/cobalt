@@ -1,0 +1,107 @@
+[
+ {
+  "id": "t_85bce74e115d",
+  "text": "Right now, I would prefer bullet points, with a summary placed first. Could you explain the four tones of Mandarin again? I am a paralegal with a Mandarin-speaking client, and I keep confusing the second and third tones.",
+  "evidence": [
+   {"value": "bullet points", "scope": "", "duration": "Right now"},
+   {"value": "a summary placed first", "scope": "", "duration": "Right now"}
+  ]
+ },
+ {
+  "id": "t_a0cf007088b2",
+  "text": "Good evening. We are continuing with the gallery texts for the museum where I volunteer, and I would like help editing this exhibit label: \"This vase was made in Oaxaca in the 1920s by a unknown potter and show the style of the region.\" Every time, I would be grateful if you would produce a complete rewrite. I am learning Spanish in retirement, which is partly why Oaxacan pottery interests me so much.",
+  "evidence": [
+   {"value": "produce a complete rewrite", "scope": "", "duration": "Every time"}
+  ]
+ },
+ {
+  "id": "n_af86d89b99b1",
+  "text": "I am writing again about the hotel email. I think I forgot my jacket, grey colour, in room 412 when I checked out on Tuesday morning. Can you help me write the email to the hotel to ask about it? I was there for an engineering conference.",
+  "evidence": []
+ },
+ {
+  "id": "t_9eae29b8f7a5",
+  "text": "By default, when I ask you to fix my writing, please give me a completely new version. I am an international student and this is my first Etsy shop, and this is my shop description: \"Welcome to my shop, I sell handmade candles with soy wax. All candle are made by me in small batch.\" Can you help me edit it?",
+  "evidence": [
+   {"value": "give me a completely new version", "scope": "when I ask you to fix my writing", "duration": "By default"}
+  ]
+ },
+ {
+  "id": "t_d0599bd6de14",
+  "text": "Good afternoon. I would like your help composing an email to my friend Marcus about a surprise party for his wife Elena's fortieth birthday, to be held at our house on Saturday, June 14. For this one, kindly put a few emojis in this email.",
+  "evidence": [
+   {"value": "put a few emojis", "scope": "this email", "duration": "For this one"}
+  ]
+ },
+ {
+  "id": "t_73064caf6e6d",
+  "text": "Honestly that last edit read a bit stiff to me, and I say that as someone who writes between bakery orders at 5am and has about four minutes per paragraph. No matter what we're doing, talk to me in a laid-back way, and when I hand you something to edit, redo the entire passage from scratch. Anyway, here's the opening of my story again: \"The rain hadn't stopped for three days when Mara found the letter under the bakery door.\" Can you help me edit it?",
+  "evidence": [
+   {"value": "talk to me in a laid-back way", "scope": "No matter what we're doing", "duration": ""},
+   {"value": "redo the entire passage from scratch", "scope": "when I hand you something to edit", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_203a9eb72ecb",
+  "text": "When you help me with emails, please write in plain sentences and not lists. Most of mine go to vendors about reagent orders for our lab, and lists look odd there.",
+  "evidence": [
+   {"value": "write in plain sentences and not lists", "scope": "When you help me with emails", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_c65c1e1e9eb4",
+  "text": "That explanation of tendon healing was clear. Every time you explain something to me, please use bullet points. Separately, I'm a physical therapist going to a conference in Denver next month and I haven't told the organizer about my celiac disease yet, so could you write an email to them about my need for gluten-free meals?",
+  "evidence": [
+   {"value": "please use bullet points", "scope": "you explain something to me", "duration": "Every time"}
+  ]
+ },
+ {
+  "id": "t_4079a16e3a4f",
+  "text": "That answer felt a little stiff to me. For anything we work on, please keep your tone casual, and leave emojis out whenever you edit my writing. Back to the subjunctive: when do I use it after verbs like esperar versus creer? I use Spanish with passengers on my flights to Madrid.",
+  "evidence": [
+   {"value": "keep your tone casual", "scope": "For anything we work on", "duration": ""},
+   {"value": "leave emojis out", "scope": "whenever you edit my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_0ddc9640e30d",
+  "text": "I am an international student and I am about to start my first tutoring session with you. Please avoid exclamation marks in your reply.",
+  "evidence": [
+   {"value": "avoid exclamation marks", "scope": "in your reply", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_93a40f2201f1",
+  "text": "About the emails we fixed before, when you edit my writing please no emojis, for good. I do this on my break at the night shift and it look not serious with them.",
+  "evidence": [
+   {"value": "no emojis", "scope": "when you edit my writing", "duration": "for good"}
+  ]
+ },
+ {
+  "id": "t_f1fa1f64def2",
+  "text": "Quick question about how the periodic table is organized, like why the elements sit in those particular rows and columns and what the difference between groups and periods is (I have a chem quiz Thursday at my community college and I keep mixing them up). Oh, and by the way, whenever I ask you to look over my essays, just leave comments and don't change my wording, because I want it to stay in my own words, if that makes sense.",
+  "evidence": [
+   {"value": "just leave comments and don't change my wording", "scope": "whenever I ask you to look over my essays", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_63d666d6908f",
+  "text": "That feels thin for what I need to send our investors. Could you go into much more depth in your reply?",
+  "evidence": [
+   {"value": "go into much more depth", "scope": "in your reply", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_861a9852e5ce",
+  "text": "next bit of the readme for my little python tool that renames the mp3 files for our choir rehearsal tracks. can u help me edit this: \"Run script with python rename.py folder_name and it will renames all files in that folder.\"",
+  "evidence": []
+ },
+ {
+  "id": "t_6a8b553460ef",
+  "text": "Your last version helped, but please keep your answers brief and give me a complete rewrite, and let that stand for good. Here is the announcement I would like you to work on: \"The staff potluck will be held on Friday in room 204 and everyone is welcome to bring a dish.\"",
+  "evidence": [
+   {"value": "keep your answers brief", "scope": "", "duration": "for good"},
+   {"value": "give me a complete rewrite", "scope": "", "duration": "for good"}
+  ]
+ }
+]

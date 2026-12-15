@@ -1,0 +1,110 @@
+[
+ {
+  "id": "t_45fd11303453",
+  "text": "By default, please use some emojis in your answers, and give me only comments on my sentences, my own wording you keep. I am volunteer at a city museum and now I help to edit a summary of policy memo: \"The council propose to reduce the parking near the old town, and this will affect the museum visitors.\"",
+  "evidence": [
+   {"value": "use some emojis in your answers", "scope": "", "duration": "By default"},
+   {"value": "give me only comments on my sentences, my own wording you keep", "scope": "", "duration": "By default"}
+  ]
+ },
+ {
+  "id": "n_2a87631e8336",
+  "text": "so back to the factorial example, why does the function even need a base case? like what actually happens if i leave it out, cause my python script for fitting spectra keeps giving me a stack overflow",
+  "evidence": []
+ },
+ {
+  "id": "t_1fd71be94cda",
+  "text": "That answer ran longer than I have time for, I'm squeezing this in before a team meeting at my internship. Could you keep it short this time and explain how Newton's three laws apply to a car braking suddenly?",
+  "evidence": [
+   {"value": "keep it short", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_06f53b81e029",
+  "text": "on second thought, whenever i ask u to edit stuff just redo the whole thing from scratch. anyway here's my lisbon blog paragraph: \"Lisbon is a nice city with alot of hills and the yellow trams are everywhere, we ate pastries every day and walked till our feet hurt.\"",
+  "evidence": [
+   {"value": "just redo the whole thing from scratch", "scope": "whenever i ask u to edit stuff", "duration": "", "update": "on second thought"}
+  ]
+ },
+ {
+  "id": "t_ef5a9bad77d3",
+  "text": "That explanation of the slope finally clicked for me, and I should admit I'm only asking because the narrator of my first novel is a very unhappy statistician (long story, and no, it's not autobiographical). From today onward, could you tell me which sources you're drawing on? And while you're at it, what does the intercept actually mean in simple linear regression?",
+  "evidence": [
+   {"value": "tell me which sources you're drawing on", "scope": "", "duration": "From today onward"}
+  ]
+ },
+ {
+  "id": "t_a0445672a6e0",
+  "text": "moving forward, when i ask u to edit my essays for comp class, just redo the whole thing instead of tweaking little bits",
+  "evidence": [
+   {"value": "just redo the whole thing instead of tweaking little bits", "scope": "when i ask u to edit my essays for comp class", "duration": "moving forward"}
+  ]
+ },
+ {
+  "id": "t_7f976037619d",
+  "text": "I have a question about how the periodic table is organized, namely why the elements are arranged into groups and periods. Separately, when I ask you to edit my essays, I would appreciate it if you would keep your feedback brief and limit it to comments, leaving my own wording intact.",
+  "evidence": [
+   {"value": "keep your feedback brief", "scope": "when I ask you to edit my essays", "duration": ""},
+   {"value": "limit it to comments, leaving my own wording intact", "scope": "when I ask you to edit my essays", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_5a3672abbfb2",
+  "text": "Next I need an email to our caterer about changing the menu for the harvest dinner: we have to swap the beef course for a vegetarian dish because several guests cancelled their meat orders, and the dinner is still on the 14th. When you write emails for me, give plenty of detail and keep everything in flowing sentences, no lists.",
+  "evidence": [
+   {"value": "give plenty of detail", "scope": "When you write emails for me", "duration": ""},
+   {"value": "keep everything in flowing sentences, no lists", "scope": "When you write emails for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_b84703bdcda2",
+  "text": "I'm using this to brush up on statistics before my licensing exam. Whatever we work on, please include some emojis in your answers.",
+  "evidence": [
+   {"value": "include some emojis in your answers", "scope": "Whatever we work on", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_d023702d2b86",
+  "text": "Could you help me edit the next part of my policy memo summary? It reads: \"The proposed tax on sugary drinks would lower consumption but may disproportionately burden low-income households.\" In your reply to this message, please use no emojis and give a detailed response.",
+  "evidence": [
+   {"value": "use no emojis", "scope": "In your reply to this message", "duration": ""},
+   {"value": "give a detailed response", "scope": "In your reply to this message", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_92824e218b34",
+  "text": "Please help me edit my Etsy shop description: \"Handmade soaps with natural oils, is good for sensitive skin and make a nice gift.\" Just this once, give only comments and keep my wording. And from today onward, when I ask you to edit something, write the whole thing again in your own words.",
+  "evidence": [
+   {"value": "write the whole thing again in your own words", "scope": "when I ask you to edit something", "duration": "from today onward"},
+   {"value": "give only comments and keep my wording", "scope": "", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "t_5dfa6c160ce4",
+  "text": "That last version has the right details, but could you redo this email to Priya about Jordan's surprise party using bullet points and no emojis?",
+  "evidence": [
+   {"value": "using bullet points", "scope": "this email", "duration": ""},
+   {"value": "no emojis", "scope": "this email", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_9f75fb933972",
+  "text": "also need to email dave about covering my saturday night shift, i've got a conference that weekend and it's pretty last minute. can u draft it?",
+  "evidence": []
+ },
+ {
+  "id": "t_5eb08fc5e439",
+  "text": "I take that back, going forward add emojis to all answers and fully rewrite whenever you edit. Also: aperture vs shutter speed, what's the difference?",
+  "evidence": [
+   {"value": "add emojis", "scope": "to all answers", "duration": "going forward", "update": "I take that back"},
+   {"value": "fully rewrite", "scope": "whenever you edit", "duration": "going forward", "update": "I take that back"}
+  ]
+ },
+ {
+  "id": "t_8e618a669d11",
+  "text": "can u help me edit my speech for my host dad's retirement party? it goes: \"We are here to celebrate Mr. Okafor, who worked at the school for thirty years and never missed a single day.\" and for everything u help me with, talk to me in a laid-back way, im kinda nervous lol",
+  "evidence": [
+   {"value": "talk to me in a laid-back way", "scope": "for everything u help me with", "duration": ""}
+  ]
+ }
+]

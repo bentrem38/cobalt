@@ -1,0 +1,105 @@
+[
+ {
+  "id": "t_72ceb9d265f8",
+  "text": "That clears it up, though I'll admit I was reading it on a long layover in Dallas and kept losing my place with all the fractions typed out in plain text. So from today onward, whenever any math shows up in anything you explain or work through with me, please write it in LaTeX.",
+  "evidence": [
+   {"value": "write it in LaTeX", "scope": "whenever any math shows up in anything you explain or work through with me", "duration": "from today onward"}
+  ]
+ },
+ {
+  "id": "t_10d817542318",
+  "text": "Good afternoon. I am using these sessions to strengthen the prose of my housing policy briefs, and I've rethought this: whenever I ask you to edit a piece of my writing, please deliver a complete rewrite of it, for good.",
+  "evidence": [
+   {"value": "deliver a complete rewrite of it", "scope": "whenever I ask you to edit a piece of my writing", "duration": "for good", "update": "I've rethought this"}
+  ]
+ },
+ {
+  "id": "t_249bd0bbfe19",
+  "text": "I'm a pastry chef and I need to polish the start of a eulogy for my grandfather. It currently says: \"Grandpa Leo was up at four every morning to knead bread, and he taught me that patience tastes better than sugar.\" Could you help me edit it? Moving forward, please lead with an example before you explain anything.",
+  "evidence": [
+   {"value": "lead with an example before you explain anything", "scope": "", "duration": "Moving forward"}
+  ]
+ },
+ {
+  "id": "n_550fad65b2a6",
+  "text": "hey so i was reading about the silk road at work during a slow shift, what did merchants actually trade along it besides silk? and did anyone travel the whole route or was it mostly passed hand to hand",
+  "evidence": []
+ },
+ {
+  "id": "t_4c44f3e277b9",
+  "text": "Too light. Do a full rewrite of this paragraph: \"I have worked behind a pharmacy counter for six years and want to bring that calm, friendly service to your coffee bar.\"",
+  "evidence": [
+   {"value": "Do a full rewrite", "scope": "of this paragraph", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_051d9f8d53c3",
+  "text": "Please help me write email to the journal office about my manuscript on apprenticeship training. I submitted it three weeks ago and I want to ask about the status and if reviewers are assigned. Also scratch that what I said before, by default in emails please use British spelling and write in sentences, no bullet lists.",
+  "evidence": [
+   {"value": "use British spelling", "scope": "in emails", "duration": "by default", "update": "scratch that"},
+   {"value": "write in sentences, no bullet lists", "scope": "in emails", "duration": "by default", "update": "scratch that"}
+  ]
+ },
+ {
+  "id": "t_d6ae8fdd9922",
+  "text": "I would be grateful for your help editing a museum exhibit label for our university's geology display. The current text reads: \"This rock is very old and was found in a cave near the river.\" Additionally, I prefer detailed answers in everything you help me with.",
+  "evidence": [
+   {"value": "detailed answers", "scope": "in everything you help me with", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_6717c992d77f",
+  "text": "Can you help me write an email to the hotel I stayed at in Lisbon about a grey wool jacket I left in the room? I checked out on March 3 and my booking was under my work email. For this email, please make it as detailed as possible.",
+  "evidence": [
+   {"value": "make it as detailed as possible", "scope": "For this email", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_5fe252e444c7",
+  "text": "Good evening. I am applying to a master's program in data science after ten years in accounting, and I would appreciate your help editing the opening of my personal statement. It currently reads: \"Throughout my career as an accountant, I have spent countless hours with numbers, and I have come to realise they tell stories.\"",
+  "evidence": []
+ },
+ {
+  "id": "t_ee108797cab3",
+  "text": "Now is next part, the methods section of my survey study: \"We sent a questionnaire to 120 clinic owners and they answered it by email in March.\" Can you help me edit it? From this point on, please give detailed answers for everything I ask you.",
+  "evidence": [
+   {"value": "give detailed answers", "scope": "for everything I ask you", "duration": "From this point on"}
+  ]
+ },
+ {
+  "id": "t_e027e5b2e5ec",
+  "text": "Could you help me edit a volunteer recruitment flyer for our animal shelter? The current line reads: \"Come help the animals, we need volunteers on Saturdays.\" Just this once, I would be grateful if you would include some emojis and give a detailed response.",
+  "evidence": [
+   {"value": "include some emojis", "scope": "", "duration": "Just this once"},
+   {"value": "give a detailed response", "scope": "", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "n_29471f41f903",
+  "text": "Loops finally clicked for me earlier, and now my manager wants me to clean up our campaign spreadsheets with a script, but I've only ever done basic stuff. Hey, can you explain how list comprehensions work in Python? Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "t_43c1d8cce4c3",
+  "text": "Hello, when you teach me things I want a casual tone. But for this one, please answer in a formal tone. Why is the Sicilian Defense so popular in chess?",
+  "evidence": [
+   {"value": "a casual tone", "scope": "when you teach me things", "duration": ""},
+   {"value": "answer in a formal tone", "scope": "", "duration": "for this one"}
+  ]
+ },
+ {
+  "id": "t_3e353d128caa",
+  "text": "On my break, right now use digits for numbers.",
+  "evidence": [
+   {"value": "use digits for numbers", "scope": "", "duration": "right now"}
+  ]
+ },
+ {
+  "id": "t_1fbabbe26d59",
+  "text": "That response stayed too close to my original sentences. By default, whenever I ask you to edit something, I'd like a formal tone and a complete rewrite.",
+  "evidence": [
+   {"value": "a formal tone", "scope": "whenever I ask you to edit something", "duration": "By default"},
+   {"value": "a complete rewrite", "scope": "whenever I ask you to edit something", "duration": "By default"}
+  ]
+ }
+]

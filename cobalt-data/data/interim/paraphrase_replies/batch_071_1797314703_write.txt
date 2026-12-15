@@ -1,0 +1,108 @@
+[
+ {
+  "id": "t_a6a8c0662ce6",
+  "text": "My pharmacy rota changed so I can't go to the Lakeside Jazz Fest anymore, and I need the organizers to refund my two tickets (order #5521). The draft you just gave me has a smiley in it, and I don't want emoji in any email you write for me. Can you redo that refund email?",
+  "evidence": [
+   {"value": "I don't want emoji", "scope": "in any email you write for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_76e4fcd8e8be",
+  "text": "Need an email to the caterer: swapping the chicken for vegetarian lasagna for 40 guests at our dept symposium May 3. Prose, no lists this round.",
+  "evidence": [
+   {"value": "Prose, no lists", "scope": "", "duration": "this round"}
+  ]
+ },
+ {
+  "id": "n_a70a5a8462f9",
+  "text": "Could you help me edit this invitation for our college's scholarship gala? Here is my draft: \"You are cordially invited to join us for an evening of dinner and dancing on Saturday, March 9, at the Grand Hall to benefit student scholarships.\"",
+  "evidence": []
+ },
+ {
+  "id": "t_5535ce443ed5",
+  "text": "Moving forward, keep your tone formal. I'll be asking about fMRI analysis.",
+  "evidence": [
+   {"value": "keep your tone formal", "scope": "", "duration": "Moving forward"}
+  ]
+ },
+ {
+  "id": "t_953c83f1ec26",
+  "text": "This answer is too short for me. Going forward, I want you give detailed answer for every request I make. Now please write the email to the car dealer about a test drive of the Toyota Sienna on Saturday morning, I will bring my two small kids for check the car seats.",
+  "evidence": [
+   {"value": "I want you give detailed answer", "scope": "for every request I make", "duration": "Going forward"}
+  ]
+ },
+ {
+  "id": "t_810d1231f613",
+  "text": "Email to support re double charge of $89 on my March bill. When I ask for edits, rewrite the whole thing.",
+  "evidence": [
+   {"value": "rewrite the whole thing", "scope": "When I ask for edits", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_5465a835520f",
+  "text": "I run a bakery and somehow got made secretary of our neighborhood association, so I'm stuck editing last night's minutes, and honestly I'm not sure my phrasing is right, but here's the bit I'm stuck on: \"We met at 7 and everybody agreed the street fair needs more volunteers, Dave is gonna call the city about permits.\" Could you help me edit it? Also, keep this one formal in tone, since it goes in the official file.",
+  "evidence": [
+   {"value": "formal in tone", "scope": "this one", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_c84d73a8c767",
+  "text": "Please keep your tone casual this round. I've been teaching piano all day and my brain is fried.",
+  "evidence": [
+   {"value": "keep your tone casual", "scope": "", "duration": "this round"}
+  ]
+ },
+ {
+  "id": "t_abe3372f62f6",
+  "text": "From this point on, I would like any emails you draft for me to be written in a formal tone. Only for this request, please keep the tone casual: I need to write to my tax preparer, Mr. Alvarez, about a missing 1099 and a W-2 from the university lab where I work.",
+  "evidence": [
+   {"value": "written in a formal tone", "scope": "any emails you draft for me", "duration": "From this point on"},
+   {"value": "keep the tone casual", "scope": "", "duration": "Only for this request"}
+  ]
+ },
+ {
+  "id": "t_fe633165b556",
+  "text": "Next I need an email to my insurance company about my claim for the laptop stolen during my trip to Oaxaca, claim number 48213. Please make this one formal in tone.",
+  "evidence": [
+   {"value": "formal in tone", "scope": "this one", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_779047f5e574",
+  "text": "By default, when I send you my emails for editing, please give only comments and keep my words. Also, by default for the editing, I want casual tone.",
+  "evidence": [
+   {"value": "give only comments and keep my words", "scope": "when I send you my emails for editing", "duration": "By default"},
+   {"value": "I want casual tone", "scope": "for the editing", "duration": "by default"}
+  ]
+ },
+ {
+  "id": "t_30e9004a8a78",
+  "text": "Please use Python for any code examples, and let that be settled for good. I would also be grateful for your help in editing an apology note to my neighbor, Mrs. Okafor, whose hedge I damaged while hauling equipment: \"Dear Mrs. Okafor, I am sorry about your hedge. I should of been more careful when I was moving my things.\"",
+  "evidence": [
+   {"value": "use Python for any code examples", "scope": "", "duration": "for good"}
+  ]
+ },
+ {
+  "id": "t_120f5c645332",
+  "text": "I've been photographing listings with my new mirrorless camera and I'm muddled on how aperture and shutter speed trade off when the light in a living room is dim, so could you explain that to me? And, on this one, keep the tone formal, if you don't mind.",
+  "evidence": [
+   {"value": "keep the tone formal", "scope": "", "duration": "on this one"}
+  ]
+ },
+ {
+  "id": "t_29b294264b32",
+  "text": "That cleared up the thesis statement thing, thanks, and since I'm rambling anyway: whenever I hand you something to edit, always rewrite the whole thing instead of tweaking bits, and in any email you write for me, always use the Oxford comma, because my AP Lit teacher notices that stuff.",
+  "evidence": [
+   {"value": "rewrite the whole thing instead of tweaking bits", "scope": "whenever I hand you something to edit", "duration": "always"},
+   {"value": "use the Oxford comma", "scope": "in any email you write for me", "duration": "always"}
+  ]
+ },
+ {
+  "id": "t_434e5e70dba3",
+  "text": "Your last reply was clear, but for this particular one I would prefer that you lead with an example. Could you draft an email to my sister, Margaret, regarding our holiday plans? We are hosting on Christmas Eve and would like to know whether her family can arrive on the 23rd.",
+  "evidence": [
+   {"value": "lead with an example", "scope": "", "duration": "for this particular one"}
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+author,task_context,text,concept,value,value_words,scope,scope_words,duration,duration_words,update_words,notes
+EXAMPLE,email,"ugh my advisor hates long emails, so keep all my emails super short from now on pls",length,short,super short,email,all my emails,lasting,from now on,,
+EXAMPLE,tutoring,"can you explain eigenvalues? and this time go slow, give me every step",length,detailed,give me every step,tutoring,,one_off,this time,,no scope words: it is about this question
+EXAMPLE,tutoring,"from now on keep my emails formal, but when you're tutoring me just be casual",formality,formal,formal,email,my emails,lasting,from now on,,
+,,,formality,casual,just be casual,tutoring,when you're tutoring me,lasting,from now on,,an empty text cell continues the message above
+EXAMPLE,editing,"fix the grammar in my abstract but don't rewrite it, and pls start with a one-line summary of what you changed",edit_mode,feedback_only,don't rewrite it,editing,,one_off,,,no time words and no scope words: this message only
+,,,other,summary of changes first,start with a one-line summary of what you changed,editing,,one_off,,,'other' covers anything outside the five concepts
+EXAMPLE,editing,Could you proofread my abstract? It's below.,,,,,,,,,no preference: leave the label cells blank

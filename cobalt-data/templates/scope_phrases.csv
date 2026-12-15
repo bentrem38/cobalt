@@ -1,0 +1,27 @@
+scope_mention,task,phrase
+explicit_task,email,for my emails
+explicit_task,email,whenever you help me write emails
+explicit_task,email,when we're drafting emails
+explicit_task,email,for email replies
+explicit_task,email,any time I ask for an email
+explicit_task,tutoring,when you're tutoring me
+explicit_task,tutoring,for my study questions
+explicit_task,tutoring,whenever you explain concepts to me
+explicit_task,tutoring,in our tutoring sessions
+explicit_task,tutoring,when I'm learning something new
+explicit_task,editing,when you edit my papers
+explicit_task,editing,for paper editing
+explicit_task,editing,whenever I send you a draft to edit
+explicit_task,editing,when we work on my writing
+explicit_task,editing,for anything you proofread for me
+explicit_all,all,for everything
+explicit_all,all,no matter what we're working on
+explicit_all,all,in all our conversations
+explicit_all,all,across the board
+explicit_all,all,for every task
+explicit_instance,email,for this email
+explicit_instance,email,for this reply
+explicit_instance,tutoring,for this question
+explicit_instance,tutoring,for this explanation
+explicit_instance,editing,for this paragraph
+explicit_instance,editing,for this draft

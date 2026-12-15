@@ -1,0 +1,109 @@
+[
+ {
+  "id": "t_2c1c536a8090",
+  "text": "I've spent fifteen years covering city hall and now I'm trying to finally get my head around basic statistics for a data-reporting course, which is a whole saga, but anyway, for this reply, feel free to throw in a few emojis.",
+  "evidence": [
+   {"value": "throw in a few emojis", "scope": "for this reply", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_9b034b784c3b",
+  "text": "That is a helpful start. Kindly omit emojis from everything you write for me, with one exception: when you are editing my writing, please include a few. Next, I need an email to my neighbor, Mr. Alvarez, about the large branch from my maple that fell across his driveway during Tuesday's storm.",
+  "evidence": [
+   {"value": "omit emojis", "scope": "everything you write for me", "duration": ""},
+   {"value": "include a few", "scope": "when you are editing my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_13a3ead80700",
+  "text": "lol that was way too much. always keep it short pls. anyway how is a shakespearean sonnet put together? like the rhyme scheme and where the turn happens",
+  "evidence": [
+   {"value": "keep it short", "scope": "", "duration": "always"}
+  ]
+ },
+ {
+  "id": "t_02188804a0de",
+  "text": "I'm post-call and running on no sleep so bear with me, but I've been trying to write a letter to the editor about school funding in our county and I'd love help editing it, starting with this opening: \"Our district cut the arts budget by a third, and nobody on the school board has explained why.\" Also, whenever you edit my writing, I'd like your feedback in plain flowing sentences, with no lists.",
+  "evidence": [
+   {"value": "in plain flowing sentences, with no lists", "scope": "whenever you edit my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_d7c737b32809",
+  "text": "Between a stack of ungraded Reconstruction essays and a handout I still need to finish for my juniors, I'm fried, so right now I'd love for you to keep things loose and chatty with me.",
+  "evidence": [
+   {"value": "keep things loose and chatty with me", "scope": "", "duration": "right now"}
+  ]
+ },
+ {
+  "id": "t_3bcd3ef8b8d4",
+  "text": "I'm folding this into a briefing note for my director before a 3 p.m. call on housing vouchers. Just this once, bullet points please.",
+  "evidence": [
+   {"value": "bullet points", "scope": "", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "t_ebbba9b737d4",
+  "text": "Make this answer brief. No emojis in it. Choir rehearsal starts soon.",
+  "evidence": [
+   {"value": "brief", "scope": "this answer", "duration": ""},
+   {"value": "No emojis", "scope": "in it", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_c4421438e77d",
+  "text": "hey, i borrowed a copy of the norton intro to psychology from my campus library and now its like two weeks overdue and i cant find it anywhere. can u help me write an email to them about it",
+  "evidence": []
+ },
+ {
+  "id": "t_c5fe48db9210",
+  "text": "my sous chef Marco retires friday and i have to give a speech at his party, opener so far is \"Thirty years of croissants and he never once let me forget a burnt tray.\" can u help me edit it? on this one just redo the whole thing from scratch",
+  "evidence": [
+   {"value": "redo the whole thing from scratch", "scope": "", "duration": "on this one"}
+  ]
+ },
+ {
+  "id": "t_d803af0e3b09",
+  "text": "That makes sense. I write gadget reviews for a small blog on weekends when I'm not in the lab, and I'm stuck on this bit of my wireless headphones review: \"The battery lasts about 30 hours, but the ear cups get warm after an hour.\" Could you edit it? Every time, please keep your tone casual with me.",
+  "evidence": [
+   {"value": "keep your tone casual with me", "scope": "", "duration": "Every time"}
+  ]
+ },
+ {
+  "id": "t_32d8f0b30893",
+  "text": "I teach piano all afternoon and my students' parents keep asking me about the enzyme experiment I did in a night class, so I'm finishing the write-up. Could you help me edit my conclusion? \"The data show that catalase activity peaked at 37 degrees and dropped sharply at 60.\" Just for today, no emojis please.",
+  "evidence": [
+   {"value": "no emojis", "scope": "", "duration": "Just for today"}
+  ]
+ },
+ {
+  "id": "t_97546a7cecc1",
+  "text": "ur tone w me can be casual for everything we do, but this round pls go formal. can u help edit my review of some wireless headphones: \"These headphones sound great but the case feels cheap and the app keeps crashing.\"",
+  "evidence": [
+   {"value": "can be casual", "scope": "for everything we do", "duration": ""},
+   {"value": "go formal", "scope": "", "duration": "this round"}
+  ]
+ },
+ {
+  "id": "t_57557678ea54",
+  "text": "Separately from the email we have been drafting, I would like to settle how you tutor me. Whenever you are explaining a concept to me, please close with a question that checks my understanding, and write the explanation in ordinary prose without lists. I would like that to hold for good.",
+  "evidence": [
+   {"value": "close with a question that checks my understanding", "scope": "Whenever you are explaining a concept to me", "duration": "for good"},
+   {"value": "write the explanation in ordinary prose without lists", "scope": "Whenever you are explaining a concept to me", "duration": "for good"}
+  ]
+ },
+ {
+  "id": "t_5c0636b62702",
+  "text": "I'm best man this Saturday, and between job-site walkthroughs I've been fiddling with my toast for my best friend's wedding: \"Dave, you've been my best friend since we poured our first slab together, and I've never seen you as happy as you are with Carla.\" Can you help me edit it? On second thought, when you edit my writing, just leave me comments and keep my own wording.",
+  "evidence": [
+   {"value": "just leave me comments and keep my own wording", "scope": "when you edit my writing", "duration": "", "update": "On second thought"}
+  ]
+ },
+ {
+  "id": "t_3a33828333b3",
+  "text": "need help editing my toast for my best friend's wedding: \"To Jess and Tom: may your coffee stay hot and your fights stay silly.\" also in the future pls keep ur replies short whenever ur editing stuff for me",
+  "evidence": [
+   {"value": "keep ur replies short", "scope": "whenever ur editing stuff for me", "duration": "in the future"}
+  ]
+ }
+]

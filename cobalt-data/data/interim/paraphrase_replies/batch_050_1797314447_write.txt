@@ -1,0 +1,105 @@
+[
+ {
+  "id": "t_fa0f4a61a0cf",
+  "text": "I am going through a stack of onboarding materials this afternoon. As a rule, I would prefer that you leave emojis out of whatever you return to me.",
+  "evidence": [
+   {"value": "leave emojis out of whatever you return to me", "scope": "", "duration": "As a rule"}
+  ]
+ },
+ {
+  "id": "t_851ebdd0f1b8",
+  "text": "I run a small print shop, and at 41 I'm applying to a part-time business degree program, so this is my first college application essay since high school. From today onward, when you go over my writing, please only leave comments and keep my wording as it is. For this particular one, though, do a complete rewrite: \"I started my shop with two used presses and a loan I barely understood, and I have learned something new every single week since.\"",
+  "evidence": [
+   {"value": "only leave comments and keep my wording as it is", "scope": "when you go over my writing", "duration": "From today onward"},
+   {"value": "do a complete rewrite", "scope": "", "duration": "For this particular one"}
+  ]
+ },
+ {
+  "id": "t_01d8c488ede1",
+  "text": "on second thought, by default can u stick to normal flowing sentences and skip the lists? still getting my head around attribution models for my internship",
+  "evidence": [
+   {"value": "stick to normal flowing sentences and skip the lists", "scope": "", "duration": "by default", "update": "on second thought"}
+  ]
+ },
+ {
+  "id": "t_f31d8a0f71d7",
+  "text": "Always include a few emojis when you're teaching me something. I'm refreshing the calculus I last touched in college.",
+  "evidence": [
+   {"value": "include a few emojis", "scope": "when you're teaching me something", "duration": "Always"}
+  ]
+ },
+ {
+  "id": "t_83b754444654",
+  "text": "Correction: permanently, I want every email you draft for me to be detailed. My sprint demo is Thursday and I need to ask my manager, Priya, for this Friday off so I can drive my sister to her surgery, and I'd like to offer a handoff plan for my tickets. Can you write that one?",
+  "evidence": [
+   {"value": "to be detailed", "scope": "every email you draft for me", "duration": "permanently", "update": "Correction"}
+  ]
+ },
+ {
+  "id": "n_772aa3feea80",
+  "text": "Next, could you help me draft an email to a client about an unpaid invoice? It's invoice #2087 for $3,400, for the leadership workshop we ran in March, and it's now three weeks overdue. Her name is Dana Ortiz.",
+  "evidence": []
+ },
+ {
+  "id": "t_e2047c3f89b6",
+  "text": "What causes inflation? Answer this one in prose, no lists. I'm a developer with zero econ background.",
+  "evidence": [
+   {"value": "in prose, no lists", "scope": "this one", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_f1e94ac30082",
+  "text": "Hi, so I've spent about five years in a hospital lab and I'm hoping to switch to a barista job at a cafe near my apartment, and this is the paragraph from my cover letter that I'm least happy with: \"I have worked in a lab for five years and I am very detail oriented, which I think would make me a good barista at your cafe.\" I don't want small tweaks here, I'd like you to redo the whole thing from scratch.",
+  "evidence": [
+   {"value": "redo the whole thing from scratch", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_5350314ed57a",
+  "text": "I've been a construction foreman for twenty years and I'm taking a night class in logic. I know I asked for feet and inches before, but let's change that: from now on, use metric units in anything you teach me. First question: how do I build a truth table for (P → Q) ∧ ¬Q?",
+  "evidence": [
+   {"value": "use metric units", "scope": "in anything you teach me", "duration": "from now on", "update": "let's change that"}
+  ]
+ },
+ {
+  "id": "t_425db7f14961",
+  "text": "That is a little more relaxed than I had in mind. From today onward, please keep the tone formal in every email you compose for me. Could you take another pass at the note to my cousin Margaret about splitting the cost of the gift for our aunt's 80th birthday?",
+  "evidence": [
+   {"value": "keep the tone formal", "scope": "in every email you compose for me", "duration": "From today onward"}
+  ]
+ },
+ {
+  "id": "t_8d64a7c0406d",
+  "text": "That reply was somewhat thin for my purposes, and I only get to this once the children are asleep. In the future, please give me a more detailed response.",
+  "evidence": [
+   {"value": "give me a more detailed response", "scope": "", "duration": "In the future"}
+  ]
+ },
+ {
+  "id": "t_7d3af3cb7532",
+  "text": "Op-ed paragraph on bike lanes. For this particular one, rewrite it completely: \"Bike lanes on Main Street would hurt local business, since customers need parking to reach the shops and restaurants.\"",
+  "evidence": [
+   {"value": "rewrite it completely", "scope": "it", "duration": "For this particular one"}
+  ]
+ },
+ {
+  "id": "t_3b45aa7e5b5d",
+  "text": "I would like to write to the city about a pothole at the corner of Alder Street and 5th Avenue that damaged my tire. Could you help me draft the email? It will include a short cost calculation (two tires at $142 each plus $60 labor), and in this email please write the math in LaTeX.",
+  "evidence": [
+   {"value": "write the math in LaTeX", "scope": "in this email", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_29f5c832e1e6",
+  "text": "One more label, if you don't mind, and sorry, I know I keep sending these. I'm volunteering at the county history museum on weekends, mostly because they heard I used to run a diner, and this one goes beside a framed menu from 1923: \"This menu is from 1923 when the Rosewood Diner first opened it's doors on Fourth Street.\" Could you help me edit it?",
+  "evidence": []
+ },
+ {
+  "id": "t_aaaf86b3366a",
+  "text": "Scratch that. When you edit my library event notices, please write times in 24-hour format and leave out emojis.",
+  "evidence": [
+   {"value": "write times in 24-hour format", "scope": "When you edit my library event notices", "duration": "", "update": "Scratch that"},
+   {"value": "leave out emojis", "scope": "When you edit my library event notices", "duration": "", "update": "Scratch that"}
+  ]
+ }
+]

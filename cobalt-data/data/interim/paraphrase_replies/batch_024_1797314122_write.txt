@@ -1,0 +1,111 @@
+[
+ {
+  "id": "t_b18986e600f5",
+  "text": "I work the reference desk at our branch library, and a patron just asked me about this, so I'm trying to get up to speed before my shift ends. Could you walk me through what happens to citrate in the Krebs cycle? For this particular one, a quick few-line answer is plenty.",
+  "evidence": [
+   {"value": "a quick few-line answer is plenty", "scope": "", "duration": "For this particular one"}
+  ]
+ },
+ {
+  "id": "t_dfebe882d02f",
+  "text": "hi! need an email to my kid's school office saying she was absent monday bc of a fever and a doctor visit. also for all future requests pls tell me which sources ur info comes from",
+  "evidence": [
+   {"value": "pls tell me which sources ur info comes from", "scope": "", "duration": "for all future requests"}
+  ]
+ },
+ {
+  "id": "t_01433e1ceaa0",
+  "text": "I am preparing a flyer for our school's beach cleanup and would appreciate your help editing it: \"Volunteers needed! Join us Saturday at 9 a.m. for the beach cleanup, no experience necessary, bring gloves.\" I prefer brief answers for everything I ask you. For the moment, however, I would like a thorough, detailed response.",
+  "evidence": [
+   {"value": "I prefer brief answers", "scope": "for everything I ask you", "duration": ""},
+   {"value": "I would like a thorough, detailed response", "scope": "", "duration": "For the moment"}
+  ]
+ },
+ {
+  "id": "t_bf6489f061db",
+  "text": "Would you kindly help me edit this paragraph from a book report I am writing for my evening course: \"In Jane Jacobs' book, she argues that sidewalks keep neighborhoods safe because of eyes on the street.\" For this draft, please use no emojis and write your feedback as continuous prose, with no lists.",
+  "evidence": [
+   {"value": "use no emojis", "scope": "For this draft", "duration": ""},
+   {"value": "write your feedback as continuous prose, with no lists", "scope": "For this draft", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_08c826662a06",
+  "text": "I've been fiddling with a demand letter at work all afternoon, and it gets clunkier with every tweak I make. Just this once, I'd like the whole thing redone from scratch instead of getting more touch-ups.",
+  "evidence": [
+   {"value": "I'd like the whole thing redone from scratch instead of getting more touch-ups", "scope": "", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "t_112f5f1d1838",
+  "text": "Here is the conclusion of my lab report: \"Enzyme activity increased with temperature up to 37°C and then dropped sharply, which suggests denaturation.\" Could you help me edit it? Also, from here on out, please give me thorough, in-depth answers whenever you're explaining a concept to me.",
+  "evidence": [
+   {"value": "give me thorough, in-depth answers", "scope": "whenever you're explaining a concept to me", "duration": "from here on out"}
+  ]
+ },
+ {
+  "id": "t_e2cdea444a1a",
+  "text": "That response was longer than I require. When you explain programming topics to me, I would appreciate concise answers. Could you tell me what a DataFrame is in pandas and how it differs from a Series?",
+  "evidence": [
+   {"value": "I would appreciate concise answers", "scope": "When you explain programming topics to me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_9d7d21cf2489",
+  "text": "Okay, so picking up where we left off, I've got the blurb for my little Etsy store (I'm a developer by day and a potter on weekends, long story), and the current draft says \"Handmade ceramic mugs, each one unique, glazed in small batches in my garage studio.\" Could you help me edit it? Please answer in plain flowing sentences with no lists, I think that'll suit this blurb better.",
+  "evidence": [
+   {"value": "answer in plain flowing sentences with no lists", "scope": "this blurb", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_31865971d37a",
+  "text": "Back to our study session. I run a framing crew and I'm working toward a project management cert on the side. Whatever you explain to me, start with a worked example before getting into the theory.",
+  "evidence": [
+   {"value": "start with a worked example before getting into the theory", "scope": "Whatever you explain to me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_bc94e0bd3b98",
+  "text": "Explain inner vs left join in SQL. for this one use US spelling and add some emojis",
+  "evidence": [
+   {"value": "use US spelling", "scope": "", "duration": "for this one"},
+   {"value": "add some emojis", "scope": "", "duration": "for this one"}
+  ]
+ },
+ {
+  "id": "t_a47b36859f41",
+  "text": "In the future, when I send you something to edit, I would prefer that you produce a complete rewrite instead of line-by-line corrections.",
+  "evidence": [
+   {"value": "produce a complete rewrite instead of line-by-line corrections", "scope": "when I send you something to edit", "duration": "In the future"}
+  ]
+ },
+ {
+  "id": "t_34810eade779",
+  "text": "From today onward, please you use British spelling and write in normal sentences, no lists. I am studying music theory for my choir, so it is helpful.",
+  "evidence": [
+   {"value": "use British spelling", "scope": "", "duration": "From today onward"},
+   {"value": "write in normal sentences, no lists", "scope": "", "duration": "From today onward"}
+  ]
+ },
+ {
+  "id": "t_8dffc9e3160c",
+  "text": "Put the key terms in bold when you're tutoring me on the cabin safety exam material.",
+  "evidence": [
+   {"value": "Put the key terms in bold", "scope": "when you're tutoring me on the cabin safety exam material", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_6806addfe7d0",
+  "text": "I will be polishing several listing descriptions this week. In each response you give me, please begin with a summary before any other content.",
+  "evidence": [
+   {"value": "begin with a summary before any other content", "scope": "In each response you give me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_b7af8720da9e",
+  "text": "I'm walking into an investor call in a few minutes and can't parse all of that. Right now I need it as bullet points.",
+  "evidence": [
+   {"value": "I need it as bullet points", "scope": "", "duration": "Right now"}
+  ]
+ }
+]

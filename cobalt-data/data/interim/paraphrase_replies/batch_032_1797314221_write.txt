@@ -1,0 +1,110 @@
+[
+ {
+  "id": "t_8203997bf3ce",
+  "text": "The checks and balances part is clear now. How does the separation of powers actually limit the president in practice, for example with executive orders? Also, when I send you copy to edit, please don't put any emojis in it.",
+  "evidence": [
+   {"value": "please don't put any emojis in it", "scope": "when I send you copy to edit", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_01946ca229ba",
+  "text": "That reply was useful, though I'm a chemist and still can't quite picture how a vaccine trains the immune system step by step, and I may be overthinking it, so could you take one more pass at it? On this one, please leave out the emojis, they distracted me from the content.",
+  "evidence": [
+   {"value": "leave out the emojis", "scope": "", "duration": "On this one"}
+  ]
+ },
+ {
+  "id": "t_123e6483a215",
+  "text": "On second thought, give me bullet points every time. I teach high-school history and I'm usually turning your answers into class handouts between periods.",
+  "evidence": [
+   {"value": "give me bullet points", "scope": "", "duration": "every time", "update": "On second thought"}
+  ]
+ },
+ {
+  "id": "t_c101209ae97e",
+  "text": "Too stiff. Hotel email about my lost jacket (navy, room 412, left on the 9th): this time casual, metric units.",
+  "evidence": [
+   {"value": "casual", "scope": "", "duration": "this time"},
+   {"value": "metric units", "scope": "", "duration": "this time"}
+  ]
+ },
+ {
+  "id": "n_83a721a609d9",
+  "text": "Could you help me draft an email to my landlord about the broken heater in unit 3B? It has been out since Monday, and it is getting quite cold at night.",
+  "evidence": []
+ },
+ {
+  "id": "t_c9742f2ea467",
+  "text": "From now on, I would be grateful if you would adopt a formal tone with me. I am studying for my board examinations between shifts at the hospital.",
+  "evidence": [
+   {"value": "adopt a formal tone with me", "scope": "", "duration": "From now on"}
+  ]
+ },
+ {
+  "id": "t_f24662e9d51a",
+  "text": "So I'm helping my brother-in-law with his restaurant menu, and I'm no food writer (I mostly write grant applications), but anyway: starting today, I'd like every edit or suggestion you give me to be short. Just this once, though, please go into real depth. Here's the description: \"Our slow-braised short rib comes with creamy polenta and a red wine sauce that is really good.\" Can you edit it?",
+  "evidence": [
+   {"value": "to be short", "scope": "every edit or suggestion you give me", "duration": "starting today"},
+   {"value": "go into real depth", "scope": "", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "t_60dd01e60f42",
+  "text": "On this one, I would appreciate a brief answer: how do airplane wings create lift? I have read both the Bernoulli and the Newton explanations during my night shifts and am unsure which is correct.",
+  "evidence": [
+   {"value": "a brief answer", "scope": "", "duration": "On this one"}
+  ]
+ },
+ {
+  "id": "t_3a3afb12a982",
+  "text": "My daughter's biology homework got me curious about the Krebs cycle, and I'm trying to follow along while both kids nap, so could you walk me through what happens in it? Also, in everything you write for me, please keep the tone formal and write in flowing prose without lists.",
+  "evidence": [
+   {"value": "keep the tone formal", "scope": "in everything you write for me", "duration": ""},
+   {"value": "write in flowing prose without lists", "scope": "in everything you write for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_c41ba7e0c0c6",
+  "text": "On second thought, please use bullet points for all of your answers to me, permanently. Could you explain the difference between mean and median, maybe using daily sales figures from a restaurant?",
+  "evidence": [
+   {"value": "please use bullet points", "scope": "for all of your answers to me", "duration": "permanently", "update": "On second thought"}
+  ]
+ },
+ {
+  "id": "t_6e4430ee3995",
+  "text": "The explanation of the preterite was useful, though I had trouble following it. From this point on, could you use bullet points?",
+  "evidence": [
+   {"value": "could you use bullet points", "scope": "", "duration": "From this point on"}
+  ]
+ },
+ {
+  "id": "t_328bb1472fdc",
+  "text": "My essay for intro psych is due tomorrow and I'm finishing it after the kids are in bed. Just for today, please redo the whole thing from scratch rather than tweaking individual sentences.",
+  "evidence": [
+   {"value": "redo the whole thing from scratch rather than tweaking individual sentences", "scope": "", "duration": "Just for today"}
+  ]
+ },
+ {
+  "id": "t_b7cb9c43d576",
+  "text": "I'm going back to school while raising my kids, and I'll be asking for help with emails to professors and to the school office. For every email you write for me, please make it thorough and in-depth, and stick to American spelling.",
+  "evidence": [
+   {"value": "make it thorough and in-depth", "scope": "For every email you write for me", "duration": ""},
+   {"value": "stick to American spelling", "scope": "For every email you write for me", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_36297392e0b0",
+  "text": "I noticed the closing line of your draft contained a smiley face. By default, please omit emojis from any email you compose for me. Now, could you draft a note to my neighbor, Mr. Alvarez, regarding the branch from his maple that fell across my driveway on Tuesday?",
+  "evidence": [
+   {"value": "please omit emojis", "scope": "from any email you compose for me", "duration": "By default"}
+  ]
+ },
+ {
+  "id": "t_74ff978f6e98",
+  "text": "That answer was too casual for me. Correction: please use a formal tone for everything you write for me, and for any editing job I hand you, redo the whole piece rather than patching it. I manage a restaurant by day and take night classes in biology, so could you explain the difference between mitosis and meiosis?",
+  "evidence": [
+   {"value": "please use a formal tone", "scope": "for everything you write for me", "duration": "", "update": "Correction"},
+   {"value": "redo the whole piece rather than patching it", "scope": "for any editing job I hand you", "duration": "", "update": "Correction"}
+  ]
+ }
+]

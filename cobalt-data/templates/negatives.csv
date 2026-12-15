@@ -1,0 +1,41 @@
+family_id,task_context,text,split
+neg_01,email,Can you write an email to the film club about our short film screening on Friday?,train
+neg_02,email,Help me email the registrar about the formal complaint I filed last week.,train
+neg_03,email,Draft an email asking if the bullet journal workshop still has open seats.,test
+neg_04,email,Write an email to my friend about the emoji keyboard bug on my phone.,train
+neg_05,email,Can you reply to my professor's question about the detailed project budget?,val
+neg_06,email,Help me write an email to the casual dining place near campus to book a table for six.,train
+neg_07,email,My advisor wants a quick summary email of what I did this week. Can you help?,train
+neg_08,email,Can you write an email to the conference asking about the paper rewrite deadline?,test
+neg_09,tutoring,Can you explain the difference between formal and informal logic?,train
+neg_10,tutoring,What is short-circuit evaluation in Python?,train
+neg_11,tutoring,How do bullet charts differ from bar charts?,val
+neg_12,tutoring,Why do emojis take up more bytes in UTF-8?,train
+neg_13,tutoring,Explain what the detailed balance condition is in Markov chains.,test
+neg_14,tutoring,What does a rewrite rule mean in a formal grammar?,train
+neg_15,tutoring,Can you explain how long short-term memory networks work?,train
+neg_16,tutoring,What's the casual inference fallacy people mention in stats class?,val
+neg_17,editing,Can you check whether this sentence is grammatical: “The formal definition appears in Section 2.”,train
+neg_18,editing,Please fix the citation format here: “As shown by (Lee 2020) the effect is small.”,train
+neg_19,editing,Can you check the spelling in this line: “We recieved detailed feedback from the reviewers.”,test
+neg_20,editing,Does this sentence read clearly: “Short answers were preferred by 62% of participants.”,train
+neg_21,editing,Please check the grammar here: “Each bullet point summarize one finding.”,val
+neg_22,editing,Is this sentence too vague: “Results were good overall.”,train
+neg_23,editing,"Can you check if this title works: “Not Everywhere, Not Forever: Scoped Preference Memory”",train
+neg_24,editing,Does this abstract sentence make sense: “We rewrite user preferences as named concepts.”,test
+neg_25,tutoring,What is the difference between a formal and an informal economy?,train
+neg_26,tutoring,How do short-term and long-term memory differ in psychology?,train
+neg_27,tutoring,Why do bullet ants have such a painful sting?,val
+neg_28,tutoring,"What is prose poetry, and who started writing it?",train
+neg_29,tutoring,Can you explain how list comprehensions work in Python?,test
+neg_30,tutoring,What goes into a detailed balance sheet for a small business?,train
+neg_31,email,Can you write an email to the caterer confirming the casual buffet for 40 people?,train
+neg_32,email,Help me email the theater about tickets for the short film festival.,val
+neg_33,email,Draft an email asking my landlord for a detailed breakdown of the utility charges.,train
+neg_34,email,Write an email to the print shop about the long banner for our booth.,test
+neg_35,email,Can you write an email to my manager with feedback on the new onboarding process?,train
+neg_36,editing,"Can you check the spelling in my grocery list: “tomatos, brocoli, chesse, bred”",train
+neg_37,editing,Please fix the grammar here: “The formal dinner were held in the main hall.”,val
+neg_38,editing,"Does this sentence from my essay read well: “Long before the railroad, the town was a quiet trading post.”",train
+neg_39,editing,"Can you check this tagline for my travel agency: “Short trips, long memories.”",test
+neg_40,editing,Is this caption grammatical: “Our team rewrote the rules of casual gaming.”,train

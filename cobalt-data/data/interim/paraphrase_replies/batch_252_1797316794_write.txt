@@ -1,0 +1,105 @@
+[
+ {
+  "id": "t_1346c2a60529",
+  "text": "I'm finishing a policy brief for the state health department that's due Friday, and the methods section is the weakest part. Starting today, I'd like bullet points. Could you help me edit this sentence: \"We surveyed 1,200 adults by phone between March and May, and the sample was weighted to match the census.\"",
+  "evidence": [
+   {"value": "I'd like bullet points", "scope": "", "duration": "Starting today"}
+  ]
+ },
+ {
+  "id": "t_e12f18539eb0",
+  "text": "Good morning. I run a framing crew and am studying for my estimating exam in the evenings. By default, I would appreciate it if you would present your explanations of concepts to me in bullet points.",
+  "evidence": [
+   {"value": "present your explanations of concepts to me in bullet points", "scope": "your explanations of concepts to me", "duration": "By default"}
+  ]
+ },
+ {
+  "id": "t_037a784eaba0",
+  "text": "Write an email to customer support about a billing error: I was charged $89.99 twice on my March 4 invoice for the analytics plan, account 55821, and I want one charge refunded. Keep this email short.",
+  "evidence": [
+   {"value": "Keep this email short", "scope": "this email", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_1acdad7a6ef6",
+  "text": "Your tweaks barely changed anything, and I'm sending my application to a litigation firm tomorrow. For this bullet, redo it completely from scratch: \"Led a project to move case files to a new system and trained staff.\"",
+  "evidence": [
+   {"value": "redo it completely from scratch", "scope": "For this bullet", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_52357c99db3b",
+  "text": "New plan, since I'm cramming for a Rust interview next month: by default, go into thorough depth on things.",
+  "evidence": [
+   {"value": "go into thorough depth on things", "scope": "", "duration": "by default"}
+  ]
+}
+,
+ {
+  "id": "t_c936e27f3714",
+  "text": "for all future requests where i ask u to edit something, pls redo the whole thing top to bottom instead of doing small tweaks. first one is our dept bulletin: \"Chem Dept Game Night is thursday at 7pm in room 210, snacks provided, everyone welcome.\"",
+  "evidence": [
+   {"value": "redo the whole thing top to bottom instead of doing small tweaks", "scope": "where i ask u to edit something", "duration": "for all future requests"}
+  ]
+ },
+ {
+  "id": "t_9c9ba34d6d06",
+  "text": "I work as a data analyst in Leeds and I've written an op-ed for our local paper, and I'd like help editing this paragraph: \"Protected bike lanes make our neighborhood safer, and the crash data backs it up. It's time the council put cyclists ahead of parking.\" Please use British spelling in your edits.",
+  "evidence": [
+   {"value": "use British spelling", "scope": "in your edits", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_df6e3a5aa1ef",
+  "text": "Please help me edit my abstract for a conference talk: \"This talk show how remote onboarding change the first ninety days of new employees.\" As a rule, I want no emojis in your editing.",
+  "evidence": [
+   {"value": "I want no emojis", "scope": "in your editing", "duration": "As a rule"}
+  ]
+ },
+ {
+  "id": "n_19c8125dfade",
+  "text": "Hi! Why do bullet ants have such a painful sting? Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "t_e9bce0eec70f",
+  "text": "The email is close, thanks. I'm back in school for a stats course and have been living in LaTeX all week, so for the moment put any math in this email in LaTeX. Can you write it again to my coworker Dana asking her to cover my Thursday shift? I'm offering to take two of her 6-hour shifts in return, so it should show the hours (2 × 6 = 12).",
+  "evidence": [
+   {"value": "put any math in this email in LaTeX", "scope": "this email", "duration": "for the moment"}
+  ]
+ },
+ {
+  "id": "t_e12f66c20859",
+  "text": "I have a poetry quiz Monday and my shifts at the vet clinic leave me very little time to study. Can you explain how iambic pentameter works, maybe using a line like \"Shall I compare thee to a summer's day\"? In all your answers, no emojis and plenty of depth, please.",
+  "evidence": [
+   {"value": "no emojis", "scope": "In all your answers", "duration": ""},
+   {"value": "plenty of depth", "scope": "In all your answers", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_e789f7b84231",
+  "text": "I am writing my dissertation chapter now. In the future I want that you use some emojis, and that you only put comments and keep my own wording.",
+  "evidence": [
+   {"value": "use some emojis", "scope": "", "duration": "In the future"},
+   {"value": "only put comments and keep my own wording", "scope": "", "duration": "In the future"}
+  ]
+ },
+ {
+  "id": "n_710b15b2d464",
+  "text": "Could you help me write an email to my friend Marcus about returning the copy of Freakonomics I borrowed from him last semester? I plan to drop it off on Thursday after my microeconomics class.",
+  "evidence": []
+ },
+ {
+  "id": "t_77491e11b646",
+  "text": "Need this retirement speech edited, American spelling and bullet points on this one only: \"Dr. Alvarez has been the heart of our department for thirty years, and we will miss her humour.\"",
+  "evidence": [
+   {"value": "American spelling", "scope": "on this one only", "duration": ""},
+   {"value": "bullet points", "scope": "on this one only", "duration": ""}
+  ]
+ },
+ {
+  "id": "n_8ba0fb34ece1",
+  "text": "Next, I need an email to the venue, Lakeside Barn, about our guest count. We've gone from 120 to 135 people and I want to confirm they can still seat everyone.",
+  "evidence": []
+ }
+]

@@ -1,0 +1,105 @@
+[
+ {
+  "id": "n_6b2a85961d3a",
+  "text": "Good afternoon. A few of us from my licensing prep course are holding a small get-together after our exam next month, and I am handling the food arrangements. Can you write an email to the caterer confirming the casual buffet for 40 people? Thank you.",
+  "evidence": []
+ },
+ {
+  "id": "t_6e5183a7cd09",
+  "text": "quick q about the harlem renaissance, besides langston hughes who were the main writers and what got the whole movement going? also every time i ask u to fix my writing, pls redo the whole thing and give it to me in bullet points",
+  "evidence": [
+   {"value": "redo the whole thing", "scope": "i ask u to fix my writing", "duration": "every time"},
+   {"value": "give it to me in bullet points", "scope": "i ask u to fix my writing", "duration": "every time"}
+  ]
+ },
+ {
+  "id": "t_da90d5130494",
+  "text": "I must say, that last version changed nearly every sentence, and after forty years of writing technical reports I am rather attached to my own phrasing. Just this once, could you only leave comments on this abstract and keep my wording exactly as it stands? Here it is again: \"Urban heat islands raise summer temperatures in dense cities, and this thesis measures how much street tree cover reduces that effect across twelve neighborhoods.\"",
+  "evidence": [
+   {"value": "only leave comments on this abstract and keep my wording exactly as it stands", "scope": "this abstract", "duration": "Just this once"}
+  ]
+ },
+ {
+  "id": "t_b011f6d1c264",
+  "text": "I handle the accounts for our pharmacy, and the delivery contract with one of our nursing home clients runs out at the end of March, so I want to get it renewed early. Going forward, please keep emojis out of any emails you draft for me. Only here, though, include a few emojis. Could you write that email to the client about renewing the contract?",
+  "evidence": [
+   {"value": "keep emojis out", "scope": "any emails you draft for me", "duration": "Going forward"},
+   {"value": "include a few emojis", "scope": "", "duration": "Only here"}
+  ]
+ },
+ {
+  "id": "n_276a4cfcb8ca",
+  "text": "Good morning. I have been asked to submit a short biography for the conference program, and I would be grateful for your help in editing it. My current draft reads: \"Maria Delgado is a public librarian in Tucson who has directed the digital literacy program since 2016.\"",
+  "evidence": []
+ },
+ {
+  "id": "t_4ab648791198",
+  "text": "Too long for between showings. As a rule, keep every explanation short.",
+  "evidence": [
+   {"value": "keep every explanation short", "scope": "every explanation", "duration": "As a rule"}
+  ]
+ },
+ {
+  "id": "t_ecb1e78e35fa",
+  "text": "Explain how the stock market sets prices, starting with how buyers and sellers meet at the bid and ask. Right now, use British spelling; I'm putting this into notes for my rotation at a UK hospital.",
+  "evidence": [
+   {"value": "use British spelling", "scope": "", "duration": "Right now"}
+  ]
+ },
+ {
+  "id": "t_732ff6d6eb64",
+  "text": "Would you kindly help me edit this fundraising appeal for our local animal shelter? \"Every dollar you give helps us feed, shelter, and find homes for the animals at Riverside Paws this winter.\" I would also appreciate it if you worked some emojis in whenever you edit my writing.",
+  "evidence": [
+   {"value": "worked some emojis in", "scope": "whenever you edit my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_2998139e9c8f",
+  "text": "Those bullet points were not quite what I had in mind. Only for this request, could you please write the email to my book club about our next meeting in flowing sentences rather than any lists, with a few emojis included? We meet Thursday at 7 p.m. in the campus café to discuss chapter five.",
+  "evidence": [
+   {"value": "in flowing sentences rather than any lists", "scope": "", "duration": "Only for this request"},
+   {"value": "with a few emojis included", "scope": "", "duration": "Only for this request"}
+  ]
+ },
+ {
+  "id": "t_f88af786af54",
+  "text": "Going forward, when editing my drafts: redo them completely, formal tone.",
+  "evidence": [
+   {"value": "redo them completely", "scope": "when editing my drafts", "duration": "Going forward"},
+   {"value": "formal tone", "scope": "when editing my drafts", "duration": "Going forward"}
+  ]
+ },
+ {
+  "id": "n_3514231a7a70",
+  "text": "The first notice for the clinic went up on the community board yesterday, and I need this second one done before Friday's print deadline. Could you help me edit it? \"Free balance screenings for adults over 60 will be held at Lakeside Community Center on March 14 from 9 a.m. to noon.\"",
+  "evidence": []
+ },
+ {
+  "id": "t_ce1313ea8b48",
+  "text": "Bullet points, please. Quarter close is tomorrow.",
+  "evidence": [
+   {"value": "Bullet points", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_72c4131a71f2",
+  "text": "Hello, I am editing the listing for a two-bedroom house in my city now. Please be short in your answer.",
+  "evidence": [
+   {"value": "be short", "scope": "", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_a2bfc649273d",
+  "text": "here's my next resume bullet, can u help me edit it? \"Led a team of 12 to open our second location two weeks ahead of schedule.\" and starting today, whenever u edit my writing, just leave comments and keep my wording as is",
+  "evidence": [
+   {"value": "just leave comments and keep my wording as is", "scope": "whenever u edit my writing", "duration": "starting today"}
+  ]
+ },
+ {
+  "id": "t_cc9eb2a8fabe",
+  "text": "I am answering a client about my late invoice now. This time, please write in normal sentences, no list.",
+  "evidence": [
+   {"value": "write in normal sentences, no list", "scope": "", "duration": "This time"}
+  ]
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "id": "t_3ae1c1aa80f6",
+  "text": "I volunteer at a small museum and we are building a website for the visitors. Can you explain to me how search engines decide which pages go first in the results? Also, starting today, when you edit my texts, please give only comments and keep my own wording.",
+  "evidence": [
+   {"value": "give only comments and keep my own wording", "scope": "when you edit my texts", "duration": "starting today"}
+  ]
+ },
+ {
+  "id": "t_48852c2e6722",
+  "text": "Regarding my sister's profile page for nursing jobs: for now, I would be grateful if you would write an entirely new version of the draft below instead of adjusting it line by line. \"Registered nurse with six years in cardiac care. Good with patients, works well in teams, looking for a new role.\"",
+  "evidence": [
+   {"value": "write an entirely new version", "scope": "of the draft below", "duration": "for now"}
+  ]
+ },
+ {
+  "id": "t_58b6fcf5af86",
+  "text": "way too much text for me between patients lol. moving forward keep it short pls",
+  "evidence": [
+   {"value": "keep it short", "scope": "", "duration": "moving forward"}
+  ]
+ },
+ {
+  "id": "n_f4eb746c1f04",
+  "text": "Last night's storm snapped a big branch off our maple and it landed on the neighbor's side of the fence, right next to where their dog runs. I have a toddler and a baby and haven't managed to catch the neighbor in person. Could you help me write an email to my neighbor about the fallen tree branch?",
+  "evidence": []
+ },
+ {
+  "id": "t_8daed42e822e",
+  "text": "You changed too many of my words in that last edit. I'm interning in marketing and my manager wants the blog to sound like me, so when you edit my writing, just leave comments and keep my wording. Here's the Lisbon paragraph: \"Lisbon is a city of hills and tiles, and we walked everywhere. The pastel de nata at the tiny bakery in Alfama was the best thing i ate all trip.\"",
+  "evidence": [
+   {"value": "just leave comments and keep my wording", "scope": "when you edit my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_a7f54863d521",
+  "text": "Python for any code examples, for this particular one. I'm learning to automate our marketing reports.",
+  "evidence": [
+   {"value": "Python for any code examples", "scope": "", "duration": "for this particular one"}
+  ]
+ },
+ {
+  "id": "t_badf3a997ff6",
+  "text": "A branch from the old elm in my yard came down across my neighbor's driveway overnight, and I work late shifts at the paper so we've barely spoken. Please help me write an email to my neighbor about it, and for good, put some emojis in everything you write for me.",
+  "evidence": [
+   {"value": "put some emojis", "scope": "in everything you write for me", "duration": "for good"}
+  ]
+ },
+ {
+  "id": "t_c3147332fcda",
+  "text": "Too thin. Going forward, go into real depth on every explanation and every homework question.",
+  "evidence": [
+   {"value": "go into real depth", "scope": "on every explanation and every homework question", "duration": "Going forward"}
+  ]
+ },
+ {
+  "id": "t_ba770113da50",
+  "text": "I would be grateful for your help with the acknowledgments section of my dissertation, which I am writing while raising two children. The current draft reads: \"I want to thank my husband Daniel for his patience, and my children, Mia and Leo, for sleeping through most of my late-night writing.\" This time, a brief reply in a conversational tone would suit me best.",
+  "evidence": [
+   {"value": "in a conversational tone", "scope": "", "duration": "This time"},
+   {"value": "brief", "scope": "", "duration": "This time"}
+  ]
+ },
+ {
+  "id": "t_6e919c74ecd1",
+  "text": "I would appreciate your assistance with the introduction to a blog post about hiking. From this point on, when I ask for edits, I would prefer that you produce a wholly new version rather than light corrections. The draft is: \"Every weekend I lace up my boots and head for the trails, because nothing clears my head after a week of spreadsheets like a good climb.\"",
+  "evidence": [
+   {"value": "produce a wholly new version rather than light corrections", "scope": "when I ask for edits", "duration": "From this point on"}
+  ]
+ },
+ {
+  "id": "t_db84e2dd6cd6",
+  "text": "Busy week with the volunteer rota. On second thought, from here on out please make the emails you draft for me fully detailed.",
+  "evidence": [
+   {"value": "fully detailed", "scope": "the emails you draft for me", "duration": "from here on out", "update": "On second thought"}
+  ]
+ },
+ {
+  "id": "t_3c6e738d9dfd",
+  "text": "hmm those tweaks barely changed anything. moving forward just redo the whole thing from scratch instead of fixing bits here and there. here's the eulogy for my grandpa: \"Grandpa Joe fixed everything with duct tape and terrible jokes. I will miss sitting on his porch while he told me the same stories twice.\"",
+  "evidence": [
+   {"value": "just redo the whole thing from scratch instead of fixing bits here and there", "scope": "", "duration": "moving forward"}
+  ]
+ },
+ {
+  "id": "t_d5fe67a8f075",
+  "text": "I'm prepping a unit on the Industrial Revolution for my sophomores. Only for this request, please use bullet points.",
+  "evidence": [
+   {"value": "use bullet points", "scope": "", "duration": "Only for this request"}
+  ]
+ },
+ {
+  "id": "t_d66c33301620",
+  "text": "I am foreman on a construction site and I write safety notes for my crew. When you fix my sentences or give feedback on my writing, please show an example first.",
+  "evidence": [
+   {"value": "show an example first", "scope": "When you fix my sentences or give feedback on my writing", "duration": ""}
+  ]
+ },
+ {
+  "id": "t_c179a7c09aa4",
+  "text": "Scratch that: from today onward, formal tone when editing my emails.",
+  "evidence": [
+   {"value": "formal tone", "scope": "when editing my emails", "duration": "from today onward", "update": "Scratch that"}
+  ]
+ }
+]
