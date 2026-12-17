@@ -1,11 +1,22 @@
-tasks: [tutoring, email, paper_editing]
-concepts: [length, structure, formality, depth]
+tasks: [tutoring, email, editing]
+
+concepts: [length, format, formality, emoji, edit_mode, other]
+
+data:
+  train: cobalt-data/data/final/train.jsonl
+  validation: cobalt-data/data/final/val.jsonl
+  test: cobalt-data/data/final/test.jsonl
+
 reader:
   encoder: sentence-transformers/all-MiniLM-L6-v2
-  lr: 1.0e-3
+  lr: 2.0e-5
   batch_size: 32
   epochs: 10
+  max_length: 256
+  dropout: 0.1
+
 assistant:
   base_url: ${OPENAI_BASE_URL}
   model: llama3.1:8b
+
 seed: 0

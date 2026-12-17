@@ -1,50 +1,51 @@
 tasks:
   - tutoring
   - email
-  - paper_editing
-  - other
+  - editing
 
 concepts:
   length:
-    - unspecified
     - short
-    - medium
-    - long
-    - remove
+    - detailed
 
-  structure:
-    - unspecified
-    - paragraphs
-    - bullet_points
-    - numbered_list
-    - remove
+  format:
+    - bullets
+    - prose
 
   formality:
-    - unspecified
-    - casual
-    - neutral
     - formal
-    - remove
+    - casual
 
-  depth:
-    - unspecified
-    - beginner
-    - intermediate
-    - advanced
-    - remove
+  emoji:
+    - use
+    - avoid
+
+  edit_mode:
+    - feedback_only
+    - rewrite
+
+  other:
+    - detected
 
 scope:
-  - unspecified
-  - global
-  - task_specific
+  - tutoring
+  - email
+  - editing
+  - all
 
 duration:
-  - unspecified
-  - current_turn
-  - session
-  - persistent
+  - one_off
+  - lasting
 
-action:
-  - none
-  - set
-  - remove
+scope_basis:
+  - named_task
+  - named_all
+  - this_instance
+  - current_task
+
+duration_basis:
+  - lasting_cue
+  - one_off_cue
+  - this_instance
+  - named_scope
+  - current_message
