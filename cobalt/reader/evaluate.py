@@ -16,16 +16,15 @@ Writes:
 """
 import argparse
 import json
-import statistics
 
 import torch
 
 from cobalt.reader.data import decode_slots, load_split
 from cobalt.reader.metrics import all_scores
 from cobalt.reader.model import Reader, predict
+from cobalt.runs import CKPT_ROOT, list_checkpoints, mean_sd
 from cobalt.schema import FINAL, REPO
 
-CKPT_ROOT = REPO / "checkpoints" / "reader"
 OUT = REPO / "outputs" / "reader"
 SPLITS = ["test", "test_human"]
 
@@ -51,24 +50,13 @@ def main_numbers(s):
     return row
 
 
-def mean_sd(values):
-    if len(values) == 1:
-        return f"{values[0]:.3f}"
-    return f"{statistics.mean(values):.3f} ± {statistics.stdev(values):.3f}"
-
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--runs", nargs="*", help="checkpoint folder names (default: all in checkpoints/reader/)")
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     args = ap.parse_args()
 
-    if args.runs:
-        runs = args.runs
-    elif CKPT_ROOT.exists():
-        runs = sorted(p.name for p in CKPT_ROOT.iterdir() if (p / "reader_config.json").exists())
-    else:
-        runs = []
+    runs = args.runs or list_checkpoints()
     if not runs:
         raise SystemExit(f"No checkpoints found in {CKPT_ROOT}. Train first: python -m cobalt.reader.train")
 

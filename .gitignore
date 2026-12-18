@@ -8,10 +8,7 @@ __pycache__/
 # Secrets
 .env
 
-# Data, models, outputs (too large for git; share via lab storage)
-data/raw/*
-data/processed/*
-!data/**/.gitkeep
+# Models and outputs (too large for git; share via lab storage)
 checkpoints/*
 !checkpoints/.gitkeep
 outputs/*

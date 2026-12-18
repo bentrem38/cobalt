@@ -35,7 +35,7 @@ import random
 from collections import Counter
 import sys
 
-from cobalt.assistant.llm import OllamaClient, OllamaError, model_present
+from cobalt.assistant.llm import JUDGE_MAX_TOKENS, OllamaClient, OllamaError, model_present
 from cobalt.assistant.prompt import build_messages
 from cobalt.schema import DATA_DIR, REPO, TASKS
 
@@ -82,7 +82,7 @@ def main():
     args = ap.parse_args()
 
     assistant = OllamaClient(args.assistant, base_url=args.base_url, seed=args.seed)
-    judge = OllamaClient(args.judge, base_url=args.base_url, think=False, max_tokens=200, seed=args.seed)
+    judge = OllamaClient(args.judge, base_url=args.base_url, think=False, max_tokens=JUDGE_MAX_TOKENS, seed=args.seed)
     try:
         check_models([assistant, judge])
     except OllamaError as e:

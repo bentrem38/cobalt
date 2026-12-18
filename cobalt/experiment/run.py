@@ -35,9 +35,11 @@ import hashlib
 import json
 import sys
 import time
+from pathlib import Path
 
-from cobalt.assistant.llm import OllamaClient, OllamaError, model_present
+from cobalt.assistant.llm import JUDGE_MAX_TOKENS, OllamaClient, OllamaError, model_present
 from cobalt.assistant.prompt import build_messages
+from cobalt.runs import CKPT_ROOT, list_checkpoints
 from cobalt.schema import REPO, UNSPEC
 from cobalt.settings.conditions import gold_reads, run as run_condition
 from cobalt.settings.evaluate import load_timelines
@@ -45,7 +47,6 @@ from cobalt.settings.evaluate import load_timelines
 import checkers  # noqa: E402  (cobalt-data/scripts/checkers.py)
 
 DEFAULT_OUT = REPO / "outputs" / "experiment"
-CKPT_ROOT = REPO / "checkpoints" / "reader"
 JUDGED = ("formality", "edit_mode")   # the concepts code cannot check
 
 
@@ -109,12 +110,11 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     args = ap.parse_args()
 
-    from pathlib import Path
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
 
-    assistant = OllamaClient(args.assistant, base_url=args.base_url, seed=args.seed, max_tokens=1500)
-    judge = OllamaClient(args.judge, base_url=args.base_url, think=False, max_tokens=200, seed=args.seed)
+    assistant = OllamaClient(args.assistant, base_url=args.base_url, seed=args.seed)
+    judge = OllamaClient(args.judge, base_url=args.base_url, think=False, max_tokens=JUDGE_MAX_TOKENS, seed=args.seed)
     try:
         available = assistant.available_models()
     except OllamaError as e:
@@ -126,11 +126,7 @@ def main():
     timelines = load_timelines()
     if args.timelines:
         timelines = timelines[:args.timelines]
-    if args.runs is None:
-        runs = sorted(p.name for p in CKPT_ROOT.iterdir() if (p / "reader_config.json").exists()) \
-            if CKPT_ROOT.exists() else []
-    else:
-        runs = args.runs
+    runs = list_checkpoints() if args.runs is None else args.runs
     print(f"{len(timelines)} timelines, reader checkpoints: {', '.join(runs) or 'none'}")
     settings = settings_per_condition(timelines, runs, args.device)
 
@@ -193,7 +189,7 @@ def main():
     with open(out / "turns.jsonl", "w", encoding="utf-8") as f:
         for t in turns:
             f.write(json.dumps({k: v for k, v in t.items() if k != "messages"}) + "\n")
-    print(f"\nDone. Next: python -m cobalt.experiment.score" + (f" --out {out}" if args.out != str(DEFAULT_OUT) else ""))
+    print("\nDone. Next: python -m cobalt.experiment.score" + (f" --out {out}" if args.out != str(DEFAULT_OUT) else ""))
 
 
 if __name__ == "__main__":

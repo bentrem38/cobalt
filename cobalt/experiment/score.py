@@ -29,11 +29,11 @@ Writes outputs/experiment/scores.json and outputs/experiment/summary.md
 """
 import argparse
 import json
-import statistics
 from collections import defaultdict
 from pathlib import Path
 
 from cobalt.experiment.run import DEFAULT_OUT, read_cache
+from cobalt.runs import mean_sd
 from cobalt.schema import CONCEPTS, REPO, UNSPEC
 
 import checkers  # noqa: E402
@@ -112,15 +112,6 @@ def score_condition(rows, responses, judgments, thresholds):
     }, leak_items
 
 
-def fmt(values):
-    values = [v for v in values if v is not None]
-    if not values:
-        return "-"
-    if len(values) == 1:
-        return f"{values[0]:.3f}"
-    return f"{statistics.mean(values):.3f} ± {statistics.stdev(values):.3f}"
-
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", default=str(DEFAULT_OUT))
@@ -165,17 +156,17 @@ def main():
              f"{ck['FLR']} for FLR. Higher is better for FVS and FAR; lower is better for FLR.", "",
              "| Condition | " + " | ".join(measures) + " |", "|---" * (len(measures) + 1) + "|"]
     for name, rs in groups:
-        lines.append(f"| {name} | " + " | ".join(fmt([r.get(m) for r in rs]) for m in measures) + " |")
+        lines.append(f"| {name} | " + " | ".join(mean_sd([r.get(m) for r in rs]) for m in measures) + " |")
     concepts = sorted({k for _, rs in groups for r in rs for k in r["FVS_by_concept"]})
     lines += ["", "## FVS by concept", "", "| Condition | " + " | ".join(concepts) + " |",
               "|---" * (len(concepts) + 1) + "|"]
     for name, rs in groups:
-        lines.append(f"| {name} | " + " | ".join(fmt([r["FVS_by_concept"].get(k) for r in rs]) for k in concepts) + " |")
+        lines.append(f"| {name} | " + " | ".join(mean_sd([r["FVS_by_concept"].get(k) for r in rs]) for k in concepts) + " |")
     lconcepts = sorted({k for _, rs in groups for r in rs for k in r["FLR_by_concept"]})
     lines += ["", "## FLR by concept", "", "| Condition | " + " | ".join(lconcepts) + " |",
               "|---" * (len(lconcepts) + 1) + "|"]
     for name, rs in groups:
-        lines.append(f"| {name} | " + " | ".join(fmt([r["FLR_by_concept"].get(k) for r in rs]) for k in lconcepts) + " |")
+        lines.append(f"| {name} | " + " | ".join(mean_sd([r["FLR_by_concept"].get(k) for r in rs]) for k in lconcepts) + " |")
     undecided = {name: sum(r["checks"]["undecided"] for r in rs) for name, rs in groups}
     lines += ["", f"Checks left out because the judge's answer was missing or unreadable: {undecided}",
               f"Length thresholds: {thresholds or 'checkers.py defaults'}"]

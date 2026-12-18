@@ -21,6 +21,9 @@ import urllib.error
 import urllib.request
 
 DEFAULT_URL = "http://localhost:11435"
+# Response length caps, shared by calibration and the experiment so both see the same model behaviour
+ASSISTANT_MAX_TOKENS = 1500
+JUDGE_MAX_TOKENS = 200
 THINK_RE = re.compile(r"<think>.*?</think>", re.S)
 
 
@@ -29,7 +32,7 @@ class OllamaError(RuntimeError):
 
 
 class OllamaClient:
-    def __init__(self, model, base_url=None, think=None, temperature=0.0, max_tokens=1024,
+    def __init__(self, model, base_url=None, think=None, temperature=0.0, max_tokens=ASSISTANT_MAX_TOKENS,
                  seed=0, timeout=600, retries=2):
         """think: None leaves the model's default; False turns thinking off (Qwen3 judge).
         temperature 0 and a fixed seed make responses repeatable."""

@@ -30,14 +30,13 @@ Writes outputs/settings/settings_scores.json and outputs/settings/settings_summa
 """
 import argparse
 import json
-import statistics
 from collections import Counter
 
 from cobalt.reader.data import canonical
+from cobalt.runs import CKPT_ROOT, list_checkpoints, mean_sd
 from cobalt.schema import CONCEPTS, FINAL, REPO, UNSPEC
 from cobalt.settings.conditions import gold_reads, run
 
-CKPT_ROOT = REPO / "checkpoints" / "reader"
 OUT = REPO / "outputs" / "settings"
 REASONS = ["other_task", "expired_one_off", "superseded"]
 
@@ -53,7 +52,6 @@ def score(timelines, actives, reads=None):
     c = Counter()
     for i, tl in enumerate(timelines):
         gold = gold_reads(tl)
-        store_wrong_before = False
         for k, turn in enumerate(tl["turns"]):
             want, got = turn["gold_active"], actives[i][k]
             for concept in CONCEPTS:
@@ -95,8 +93,8 @@ def score(timelines, actives, reads=None):
 
 
 def evaluate_condition(timelines, condition, reads_per_timeline):
-    actives = [run(condition, tl, reads) for tl, reads in zip(timelines, reads_per_timeline)]
-    return actives
+    """The settings a condition gives at every turn of every timeline."""
+    return [run(condition, tl, reads) for tl, reads in zip(timelines, reads_per_timeline)]
 
 
 def reader_reads(reader, timelines):
@@ -109,15 +107,6 @@ def reader_reads(reader, timelines):
         out.append(flat[pos:pos + n])
         pos += n
     return out
-
-
-def fmt(values):
-    values = [v for v in values if v is not None]
-    if not values:
-        return "-"
-    if len(values) == 1:
-        return f"{values[0]:.3f}"
-    return f"{statistics.mean(values):.3f} ± {statistics.stdev(values):.3f}"
 
 
 def main():
@@ -134,12 +123,7 @@ def main():
     if results["cobalt_gold"]["turn_exact"] != 1.0:
         raise SystemExit("cobalt_gold should match the gold settings exactly; the store wiring is broken.")
 
-    if args.runs:
-        runs = args.runs
-    elif CKPT_ROOT.exists():
-        runs = sorted(p.name for p in CKPT_ROOT.iterdir() if (p / "reader_config.json").exists())
-    else:
-        runs = []
+    runs = args.runs or list_checkpoints()
     if runs:
         from cobalt.reader.model import Reader   # imported here so the baselines run without torch
         for run_name in runs:
@@ -167,7 +151,7 @@ def main():
              "turn exact; lower is better for leaked and spurious.", "",
              "| Condition | " + " | ".join(measures) + " |", "|---" * (len(measures) + 1) + "|"]
     for name, rs in rows:
-        lines.append(f"| {name} | " + " | ".join(fmt([r[m] for r in rs]) for m in measures) + " |")
+        lines.append(f"| {name} | " + " | ".join(mean_sd([r[m] for r in rs]) for m in measures) + " |")
     if reader_rows:
         lines += ["", "Wrong turns with the trained reader, by cause (summed over runs):", "",
                   f"- misread of that turn's own message: {sum(r['wrong_turns_from_this_turn'] for r in reader_rows)}",

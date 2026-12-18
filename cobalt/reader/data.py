@@ -29,7 +29,7 @@ Standard library only, so it runs anywhere and can be tested without a GPU.
 """
 import json
 
-from cobalt.schema import CONCEPT_TASKS, CONCEPTS, DURATIONS, FINAL, OTHER, SCOPES, TASKS
+from cobalt.schema import CONCEPT_TASKS, CONCEPTS, DURATIONS, FINAL, OTHER, SCOPES
 
 NONE = "none"
 PRESENT = "present"   # the single value class for "other"
