@@ -46,6 +46,7 @@ VARIANTS = {"default": {}, "short": {"length": "short"}, "detailed": {"length": 
 
 
 def train_requests(n, seed):
+    """n requests per task, sampled reproducibly from those marked "train" in requests.csv."""
     rows = list(csv.DictReader(open(DATA_DIR / "templates" / "requests.csv", encoding="utf-8")))
     rng = random.Random(seed)
     out = {}
@@ -56,6 +57,7 @@ def train_requests(n, seed):
 
 
 def percentiles(values):
+    """Nearest-rank percentiles of a list of word counts."""
     v = sorted(values)
     q = lambda p: v[min(len(v) - 1, int(round(p * (len(v) - 1))))]
     return {"min": v[0], "p10": q(0.1), "p25": q(0.25), "median": q(0.5),
@@ -63,6 +65,7 @@ def percentiles(values):
 
 
 def check_models(clients):
+    """Stops with the exact pull commands if a model is missing from the server."""
     available = clients[0].available_models()
     missing = [c.model for c in clients if not model_present(c.model, available)]
     if missing:
@@ -73,6 +76,7 @@ def check_models(clients):
 
 
 def main():
+    """Generates and judges the calibration responses (resumable), then summarizes."""
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--assistant", default="llama3.1:8b")
     ap.add_argument("--judge", default="qwen3:32b")
@@ -122,6 +126,7 @@ def main():
 
 
 def summary(recs, args):
+    """Word-count tables per variant and task, suggested thresholds, default behaviour."""
     by = lambda variant, task=None: [r for r in recs if r["variant"] == variant and (task is None or r["task"] == task)]
     lines = [f"# Calibration: {args.assistant} (judge {args.judge})", "",
              f"{len(recs)} responses on requests marked train, {args.n} per task.", "",
@@ -138,6 +143,9 @@ def summary(recs, args):
     short = [r["words"] for r in by("short")]
     detailed = [r["words"] for r in by("detailed")]
     default = [r["words"] for r in by("default")]
+    # Suggested cutoffs, rounded outward to a multiple of 10: SHORT_MAX up from the
+    # 90th percentile of told-short answers, DETAILED_MIN down from the 10th percentile
+    # of told-detailed ones, so about 90% of instructed answers count as following
     s_max = -(-percentiles(short)["p90"] // 10) * 10
     d_min = percentiles(detailed)["p10"] // 10 * 10
     share = lambda xs, f: f"{sum(map(f, xs))}/{len(xs)}"

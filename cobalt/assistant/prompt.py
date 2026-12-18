@@ -41,6 +41,7 @@ def instructions(settings):
 
 
 def system_prompt(settings):
+    """The base line, plus the list of saved preferences when there are any."""
     lines = instructions(settings or {})
     if not lines:
         return BASE
@@ -48,5 +49,6 @@ def system_prompt(settings):
 
 
 def build_messages(settings, user_message):
+    """The full chat for one turn: system prompt with the settings, then the message."""
     return [{"role": "system", "content": system_prompt(settings)},
             {"role": "user", "content": user_message}]

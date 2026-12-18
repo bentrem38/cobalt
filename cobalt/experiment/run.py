@@ -51,10 +51,15 @@ JUDGED = ("formality", "edit_mode")   # the concepts code cannot check
 
 
 def prompt_key(messages):
+    """A short fingerprint of a prompt (model name + system prompt + message).
+    Identical prompts get the same key, which is how responses are shared across
+    conditions and found again in the cache on a rerun.
+    """
     return hashlib.sha1(json.dumps(messages, sort_keys=True).encode("utf-8")).hexdigest()[:16]
 
 
 def read_cache(path, field="key"):
+    """A .jsonl cache as {key: record}; empty if the file doesn't exist yet."""
     out = {}
     if path.exists():
         for line in open(path, encoding="utf-8"):
@@ -65,6 +70,7 @@ def read_cache(path, field="key"):
 
 
 def needs_judge(turn):
+    """True if any check at this turn is on tone or editing behaviour (judged by the LLM)."""
     return (any(turn["gold_active"].get(c, UNSPEC) != UNSPEC for c in JUDGED)
             or any(d["concept"] in JUDGED for d in turn["gold_inactive"]))
 
@@ -77,6 +83,10 @@ def previous_active(prev_store, task, concept):
 
 
 def settings_per_condition(timelines, runs, device):
+    """For every condition, the settings given at each turn of each timeline. The
+    baselines and cobalt_gold use the correct preferences; each reader checkpoint
+    reads all messages itself and is then freed from the GPU.
+    """
     gold = [gold_reads(tl) for tl in timelines]
     out = {
         "no_memory": [run_condition("no_memory", tl, g) for tl, g in zip(timelines, gold)],
@@ -98,6 +108,9 @@ def settings_per_condition(timelines, runs, device):
 
 
 def main():
+    """Builds every condition-turn, generates each distinct prompt once, judges where
+    needed, and writes turns.jsonl for score.py.
+    """
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--assistant", default="llama3.1:8b")
     ap.add_argument("--judge", default="qwen3:32b")
@@ -138,6 +151,8 @@ def main():
             for turn, given in zip(tl["turns"], actives):
                 messages = build_messages(given, turn["user_message"])
                 key = prompt_key([args.assistant] + messages)
+                # What this task had stored BEFORE this turn's message; score.py compares it
+                # with the gold active settings to find new or changed settings (for FAR)
                 prev = {c: previous_active(prev_store, turn["task"], c) for c in given}
                 turns.append({
                     "condition": cond, "timeline_id": tl["timeline_id"], "turn": turn["turn"],
@@ -146,13 +161,16 @@ def main():
                     "gold_inactive": turn["gold_inactive"], "previous_active": prev,
                     "key": key, "messages": messages,
                 })
-                if needs_judge(turn):
+                if needs_judge(turn):   # judge only responses with a tone/editing check
                     judge_keys.add(key)
                 prev_store = turn["gold_store"]
 
     # Generate each distinct prompt once
     resp_path, judge_path = out / "responses.jsonl", out / "judgments.jsonl"
     responses, judgments = read_cache(resp_path), read_cache(judge_path)
+    # Temperature 0 and a fixed seed make the same prompt give the same response, so
+    # each distinct prompt is generated once and reused by every condition-turn that
+    # needs it. Each result is appended as it arrives, which makes reruns resume.
     todo = {}
     for t in turns:
         if t["key"] not in responses:

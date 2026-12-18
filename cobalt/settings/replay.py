@@ -26,10 +26,13 @@ def replay(timeline, read):
         for p in prefs:
             if p["concept"] not in CONCEPTS:
                 continue   # "other" preferences are not stored or scored
+            # Lasting preferences are filed under (concept, scope) and replace any earlier
+            # value there; one-offs are held for this turn only and never stored.
             if p["duration"] == "lasting":
                 store.apply_lasting(p["concept"], p["scope"], p["value"])
             else:
                 one_off = {**(one_off or {}), p["concept"]: p["value"]}
+        # The most specific setting wins: this turn's one-off, then this task's, then "all"
         active = store.active(task, one_off)
         out.append({
             "turn": turn["turn"],
@@ -40,6 +43,8 @@ def replay(timeline, read):
             "inactive": store.inactive(task, active),
             "store": {f"{c}@{s}": v for (c, s), v in sorted(store.lasting.items())},
         })
+        # Spent one-offs are remembered as expired, so later turns can check they no longer
+        # apply; this mirrors 07_build_timelines.py, which produced the gold answers
         if one_off:
             for c, v in one_off.items():
                 if v != UNSPEC:

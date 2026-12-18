@@ -48,6 +48,7 @@ from cobalt.settings.evaluate import load_timelines
 import checkers  # noqa: E402
 
 DEFAULT_OUT = REPO / "outputs" / "intervention"
+# Each named concept has two values, so an edit flips to the other one (short <-> detailed)
 OPPOSITE = {c: {a: b, b: a} for c, (a, b) in CONCEPTS.items()}
 
 
@@ -80,6 +81,7 @@ class Generator:
     """Generates and judges responses, reusing step 6's caches and keeping its own."""
 
     def __init__(self, assistant, judge, out, experiment_out):
+        """Loads step 6's caches first, so before-edit prompts are not generated again."""
         self.assistant, self.judge = assistant, judge
         self.resp_path, self.judge_path = out / "responses.jsonl", out / "judgments.jsonl"
         self.responses = {**read_cache(experiment_out / "responses.jsonl"), **read_cache(self.resp_path)}
@@ -87,6 +89,7 @@ class Generator:
         self.new = 0
 
     def response(self, settings, message):
+        """(cache key, response text) for these settings and message, generating if new."""
         messages = build_messages(settings, message)
         key = prompt_key([self.assistant.model] + messages)
         if key not in self.responses:
@@ -100,6 +103,7 @@ class Generator:
         return key, self.responses[key]["response"]
 
     def judged(self, key, message, response):
+        """The judge's parsed answer for a response, asking the judge only if not cached."""
         if key not in self.judgments:
             raw = self.judge.chat([{"role": "user", "content": checkers.judge_prompt(message, response)}])
             rec = {"key": key, "model": self.judge.model, "raw": raw, "parsed": checkers.parse_judge(raw)}
@@ -110,6 +114,10 @@ class Generator:
 
 
 def flip_test(turns, gen, thresholds, seed):
+    """Runs every edit of every sampled turn and records, per edit: whether the edited
+    response follows the new value (success), whether the unedited one already did
+    (before), and which other settings stayed followed (others_kept).
+    """
     rng = random.Random(seed)
     records = []
     for i, t in enumerate(turns, 1):
@@ -124,6 +132,8 @@ def flip_test(turns, gen, thresholds, seed):
         for e in make_edits(t, rng):
             edited = {**base, e["concept"]: e["new"]}
             ekey, eresp = gen.response(edited, msg)
+            # Preservation is measured only on settings the before-edit response actually
+            # followed; a setting it already ignored can't be "broken" by the edit
             others = {}
             for c, v in base.items():
                 if c != e["concept"] and v != UNSPEC and check(c, v, bkey, bresp):
@@ -137,6 +147,9 @@ def flip_test(turns, gen, thresholds, seed):
 
 
 def summarize_flips(records):
+    """success, before, effect (success minus before) and preserved, over all edits,
+    per concept and per concept=value. Edits the judge couldn't decide are left out.
+    """
     groups = defaultdict(list)
     for r in records:
         groups["all"].append(r)
@@ -193,6 +206,7 @@ def repair_test(thresholds, experiment_out):
 
 
 def main():
+    """Runs the flip test, reads the repair test from step 6, writes the summary."""
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--assistant", default="llama3.1:8b")
     ap.add_argument("--judge", default="qwen3:32b")

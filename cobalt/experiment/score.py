@@ -43,6 +43,9 @@ REASONS = ["other_task", "expired_one_off", "superseded"]
 
 
 def load_thresholds(path):
+    """Per-task length cutoffs from configs/length_thresholds.json (keys starting
+    with "_" are notes and are skipped).
+    """
     if path.exists():
         t = json.loads(path.read_text(encoding="utf-8"))
         return {k: v for k, v in t.items() if not k.startswith("_")}
@@ -51,6 +54,8 @@ def load_thresholds(path):
 
 def follows(concept, value, response, task, judged, thresholds):
     """True or False, or None when it cannot be decided."""
+    # Length uses this task's frozen cutoffs (falling back to checkers.py's global ones);
+    # format and emoji are checked in code; tone and editing come from the judge's answer.
     if concept == "length":
         n = checkers.word_count(response)
         t = thresholds.get(task, {})
@@ -64,6 +69,10 @@ def follows(concept, value, response, task, judged, thresholds):
 
 
 def score_condition(rows, responses, judgments, thresholds):
+    """FVS, FAR and FLR for one condition, overall, by reason and by concept.
+    Also returns each must-not check's outcome, keyed by (timeline, turn, concept,
+    value), so main() can compare conditions on exactly the same checks.
+    """
     c = defaultdict(int)
     per_concept = defaultdict(lambda: [0, 0])          # FVS per concept: followed, total
     leak_concept = defaultdict(lambda: [0, 0])         # FLR per concept: shown, total
@@ -83,6 +92,7 @@ def score_condition(rows, responses, judgments, thresholds):
             c["fvs_hit"] += ok
             per_concept[concept][0] += ok
             per_concept[concept][1] += 1
+            # FAR counts only settings that differ from what this task had before the turn
             if want != r["previous_active"].get(concept, UNSPEC):
                 c["far_total"] += 1
                 c["far_hit"] += ok
@@ -113,6 +123,7 @@ def score_condition(rows, responses, judgments, thresholds):
 
 
 def main():
+    """Scores every condition, adds FLR over no_memory, and writes the summary."""
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", default=str(DEFAULT_OUT))
     ap.add_argument("--thresholds", default=str(THRESHOLDS))
@@ -134,6 +145,9 @@ def main():
         results[cond], leaks[cond] = score_condition(cr, responses, judgments, thresholds)
 
     # Leakage relative to no memory, on the same checks
+    # FLR over no_memory: leak rate minus no_memory's leak rate on the same must-not
+    # checks. no_memory's leaks are the model's own habits (e.g. bullets by default),
+    # so the difference is the leakage that memory itself adds.
     base = leaks.get("no_memory", {})
     for cond, items in leaks.items():
         common = [k for k in items if k in base]

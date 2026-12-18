@@ -29,10 +29,14 @@ LEVELS = {
 
 
 def _norm(p):
+    """Copy of a preference with an "other" value replaced by "present": the reader
+    only predicts that an "other" request exists, not its wording.
+    """
     return {**p, "value": PRESENT if p["concept"] == OTHER else p["value"]}
 
 
 def _prf(tp, fp, fn):
+    """Precision, recall and F1 from true positive, false positive and false negative counts."""
     p = tp / (tp + fp) if tp + fp else 0.0
     r = tp / (tp + fn) if tp + fn else 0.0
     f = 2 * p * r / (p + r) if p + r else 0.0
@@ -40,6 +44,10 @@ def _prf(tp, fp, fn):
 
 
 def preference_scores(gold_lists, pred_lists):
+    """Micro-averaged P/R/F1 at each strictness level. Each message's preferences are
+    compared as sets of keys (e.g. (concept, value) at the "value" level); counts are
+    summed over all messages before computing the ratios.
+    """
     out = {}
     for name, key in LEVELS.items():
         tp = fp = fn = 0
@@ -54,6 +62,7 @@ def preference_scores(gold_lists, pred_lists):
 
 
 def per_concept_f1(gold_lists, pred_lists):
+    """Whole-preference F1 for each concept separately."""
     counts = defaultdict(lambda: [0, 0, 0])
     key = LEVELS["full"]
     for gold, pred in zip(gold_lists, pred_lists):
@@ -69,6 +78,7 @@ def per_concept_f1(gold_lists, pred_lists):
 
 
 def exact_match(gold_lists, pred_lists):
+    """Share of messages whose full preference set is exactly right (including empty)."""
     key = LEVELS["full"]
     hits = sum({key(_norm(p)) for p in g} == {key(_norm(p)) for p in q}
                for g, q in zip(gold_lists, pred_lists))
@@ -76,6 +86,7 @@ def exact_match(gold_lists, pred_lists):
 
 
 def negative_fp_rate(gold_lists, pred_lists):
+    """Among messages with no preference, the share where the reader found one."""
     neg = [(g, q) for g, q in zip(gold_lists, pred_lists) if not g]
     return round(sum(bool(q) for _, q in neg) / max(len(neg), 1), 4)
 
@@ -91,6 +102,10 @@ def _chars(text, spans):
 
 
 def evidence_scores(texts, gold_spans, pred_spans):
+    """Character-level F1 between predicted and gold evidence, per evidence type and
+    overall. Counting characters (not whole spans) gives partial credit for spans
+    that are nearly right.
+    """
     per = {k: [0, 0, 0] for k in EVIDENCE_TYPES}
     for text, g, q in zip(texts, gold_spans, pred_spans):
         gc, qc = _chars(text, g), _chars(text, q)

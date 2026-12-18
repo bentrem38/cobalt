@@ -30,10 +30,12 @@ def gold_reads(timeline):
 
 
 def _named(prefs):
+    """Drops "other" preferences: they are not stored or scored."""
     return [p for p in prefs if p["concept"] in CONCEPTS]
 
 
 def no_memory(timeline, reads):
+    """A fresh store at every turn: only the current message's preferences apply."""
     out = []
     for turn, prefs in zip(timeline["turns"], reads):
         store = SettingsStore()             # forgets everything before this turn
@@ -48,6 +50,10 @@ def no_memory(timeline, reads):
 
 
 def everywhere(timeline, reads):
+    """One value per concept, overwritten by the latest message and never expired:
+    scope and duration are read but ignored. edit_mode is still limited to editing,
+    where it means something, so the baseline isn't penalized for meaningless settings.
+    """
     memory, out = {}, []
     for turn, prefs in zip(timeline["turns"], reads):
         for p in _named(prefs):
@@ -59,9 +65,11 @@ def everywhere(timeline, reads):
 
 
 def cobalt(timeline, reads):
+    """The reference SettingsStore, fed the reads turn by turn (see replay.py)."""
     queue = iter(reads)
     return [r["active"] for r in replay(timeline, lambda message, task: next(queue))]
 
 
 def run(condition, timeline, reads):
+    """Dispatches to a condition by name; returns one settings dict per turn."""
     return {"no_memory": no_memory, "everywhere": everywhere, "cobalt": cobalt}[condition](timeline, reads)

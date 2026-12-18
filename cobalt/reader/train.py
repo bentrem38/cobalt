@@ -34,6 +34,9 @@ from cobalt.schema import REPO
 
 
 def set_seed(seed):
+    """Seeds every random source, so a seed gives the same head initialization
+    and shuffling order (GPU kernels can still vary very slightly).
+    """
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
@@ -41,10 +44,12 @@ def set_seed(seed):
 
 
 def gold_prefs(e):
+    """The correct preference list of an example, rebuilt from its slot targets."""
     return decode_slots(e["slots"], e["task"])
 
 
 def evaluate(model, tokenizer, examples, max_length, device):
+    """All reader scores (metrics.all_scores) for a list of examples."""
     preds = predict(model, tokenizer, examples, max_length, device=device)
     pred_lists = [decode_slots(p["slots"], e["task"]) for p, e in zip(preds, examples)]
     return all_scores(examples, [gold_prefs(e) for e in examples], pred_lists,
@@ -52,6 +57,7 @@ def evaluate(model, tokenizer, examples, max_length, device):
 
 
 def main():
+    """Parses the options, trains, scores val after every epoch, keeps the best."""
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--encoder", default="microsoft/deberta-v3-base")
     ap.add_argument("--epochs", type=int, default=6)
@@ -87,11 +93,15 @@ def main():
     loader = DataLoader(train, batch_size=args.batch_size, shuffle=True,
                         collate_fn=lambda b: collate(tokenizer, b, args.max_length)[0],
                         generator=torch.Generator().manual_seed(args.seed))
+    # Two learning rates: the pretrained encoder only needs small adjustments (3e-5),
+    # while the heads start from random weights and need to move fast (1e-3).
     optimizer = torch.optim.AdamW([
         {"params": model.encoder_parameters(), "lr": args.lr},
         {"params": model.head_parameters(), "lr": args.head_lr},
     ], weight_decay=args.weight_decay)
     total = args.epochs * len(loader)
+    # Learning rate rises from 0 over the first 10% of steps (warmup keeps the random
+    # heads from pushing large updates into the encoder early), then falls linearly to 0
     scheduler = get_linear_schedule_with_warmup(optimizer, int(args.warmup * total), total)
 
     settings = {k: v for k, v in vars(args).items() if k not in ("device", "run")}
@@ -111,13 +121,15 @@ def main():
                                  "Stopping: the model is no longer learning.")
             optimizer.zero_grad(set_to_none=True)
             loss.backward()
-            torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+            torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)   # guards against spikes
             optimizer.step()
             scheduler.step()
             for i, v in enumerate((loss.item(), slot_loss.item(), tag_loss.item())):
                 sums[i] += v
             n += 1
 
+        # Model selection on val only: the checkpoint kept is the epoch with the best
+        # whole-preference F1 (concept, value, scope and duration all right)
         scores = evaluate(model, tokenizer, val, args.max_length, args.device)
         f1 = scores["preferences"]["full"]["f1"]
         row = {"epoch": epoch, "seconds": round(time.time() - t0, 1),

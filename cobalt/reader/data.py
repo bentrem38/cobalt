@@ -40,10 +40,12 @@ TAG_ID = {t: i for i, t in enumerate(TAGS)}
 
 
 def _slot_values(concept):
+    """Class list of a slot: "none" first (index 0), then the concept's values."""
     return [NONE] + (list(CONCEPTS[concept]) if concept != OTHER else [PRESENT])
 
 
 def _slot_scopes(concept):
+    """Scopes a concept can take; edit_mode only applies to editing (rule 8)."""
     if concept == "edit_mode":
         return [s for s in SCOPES if s in CONCEPT_TASKS[concept]]
     return list(SCOPES)
@@ -69,6 +71,8 @@ def encode_slots(record):
         value = p["value"] if p["concept"] != OTHER else PRESENT
         i = SLOT_INDEX[slot]
         if labels[i] != 0:
+            if p["concept"] == OTHER:
+                continue   # two "other" preferences in one slot both just mean "present"
             raise ValueError(f"{record['id']}: two preferences share slot {slot}")
         labels[i] = SLOT_CLASSES[i].index(value)
     return labels
@@ -113,6 +117,7 @@ def load_records(split):
 
 
 def load_split(split):
+    """A split as training examples (see to_example)."""
     return [to_example(r) for r in load_records(split)]
 
 
@@ -147,8 +152,12 @@ def token_tags(offsets, spans):
     """BIO tag ids for tokens, given each token's (start, end) character offsets
     in the message and the evidence spans. Tokens with offsets None (special tokens,
     the task prefix) get -100 so the loss ignores them."""
+    # A token gets B-<type> when it starts a span and I-<type> when it continues the
+    # same span, so two adjacent spans of one type stay separate. Overlap (not
+    # containment) is used because subword tokens can start before a span, e.g. a
+    # leading space.
     tags = []
-    prev = None   # (span, ) of the previous tagged token, to choose B or I
+    prev = None   # the span the previous token belonged to
     for off in offsets:
         if off is None or off[1] <= off[0]:
             tags.append(-100)

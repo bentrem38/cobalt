@@ -28,10 +28,11 @@ THINK_RE = re.compile(r"<think>.*?</think>", re.S)
 
 
 class OllamaError(RuntimeError):
-    pass
+    """The server is unreachable, refused a request, or never answered."""
 
 
 class OllamaClient:
+    """One model on one Ollama server. The same class serves as assistant and judge."""
     def __init__(self, model, base_url=None, think=None, temperature=0.0, max_tokens=ASSISTANT_MAX_TOKENS,
                  seed=0, timeout=600, retries=2):
         """think: None leaves the model's default; False turns thinking off (Qwen3 judge).
@@ -42,6 +43,7 @@ class OllamaClient:
         self.seed, self.timeout, self.retries = seed, timeout, retries
 
     def _request(self, path, payload=None):
+        """GET (no payload) or POST JSON to the server; returns the decoded JSON reply."""
         data = None if payload is None else json.dumps(payload).encode("utf-8")
         req = urllib.request.Request(f"{self.base_url}{path}", data=data,
                                      headers={"Content-Type": "application/json"})
@@ -49,6 +51,7 @@ class OllamaClient:
             return json.loads(resp.read().decode("utf-8"))
 
     def available_models(self):
+        """Names of the models pulled on the server; a clear error if it is not running."""
         try:
             return [m["name"] for m in self._request("/api/tags").get("models", [])]
         except (urllib.error.URLError, OSError) as e:
@@ -57,6 +60,12 @@ class OllamaClient:
                 f"  OLLAMA_HOST=127.0.0.1:{self.base_url.rsplit(':', 1)[-1]} ollama serve") from e
 
     def chat(self, messages):
+        """Sends a chat (list of {role, content}) and returns the reply text.
+
+        Uses Ollama's native /api/chat with streaming off. num_predict caps the reply
+        length. Connection errors are retried with a growing pause; an HTTP error (for
+        example an unknown model) is raised at once, since retrying cannot fix it.
+        """
         payload = {"model": self.model, "messages": messages, "stream": False,
                    "options": {"temperature": self.temperature, "seed": self.seed,
                                "num_predict": self.max_tokens}}
@@ -67,7 +76,7 @@ class OllamaClient:
             try:
                 out = self._request("/api/chat", payload)
                 text = out.get("message", {}).get("content", "")
-                return THINK_RE.sub("", text).strip()
+                return THINK_RE.sub("", text).strip()   # drop any reasoning block
             except urllib.error.HTTPError as e:
                 body = e.read().decode("utf-8", "replace")
                 raise OllamaError(f"Ollama refused the request for {self.model}: {e.code} {body}") from e

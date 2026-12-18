@@ -30,6 +30,7 @@ SPLITS = ["test", "test_human"]
 
 
 def score_run(reader, examples):
+    """All scores for one checkpoint on one split."""
     preds = predict(reader.model, reader.tokenizer, examples, reader.max_length, device=reader.device)
     golds = [decode_slots(e["slots"], e["task"]) for e in examples]
     pred_lists = [decode_slots(p["slots"], e["task"]) for p, e in zip(preds, examples)]
@@ -51,6 +52,7 @@ def main_numbers(s):
 
 
 def main():
+    """Scores every checkpoint on every non-empty test split and writes the summary."""
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--runs", nargs="*", help="checkpoint folder names (default: all in checkpoints/reader/)")
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")

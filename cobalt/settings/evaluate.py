@@ -42,6 +42,7 @@ REASONS = ["other_task", "expired_one_off", "superseded"]
 
 
 def load_timelines():
+    """The 40 evaluation timelines from cobalt-data/data/final/timelines.jsonl."""
     with open(FINAL / "timelines.jsonl", encoding="utf-8") as f:
         return [json.loads(line) for line in f if line.strip()]
 
@@ -61,6 +62,8 @@ def score(timelines, actives, reads=None):
                 else:
                     c["should_be_empty"] += 1
                     c["spurious"] += got[concept] != UNSPEC
+            # A must-not setting leaks when the condition gives exactly that value for
+            # that concept; reasons look like "other_task:email", so keep the part before ":"
             for d in turn["gold_inactive"]:
                 reason = d["reason"].split(":")[0]
                 hit = got[d["concept"]] == d["value"]
@@ -71,6 +74,8 @@ def score(timelines, actives, reads=None):
             right = got == want
             c["turns"] += 1
             c["turn_exact"] += right
+            # Tracing a wrong turn: if the reader read this turn's message correctly, the
+            # error must come from something misread earlier that is still in the store
             if reads is not None and not right:
                 named = lambda prefs: {t for t in canonical(prefs) if t[0] in CONCEPTS}
                 if named(reads[i][k]) != named(gold[k]):
@@ -110,6 +115,7 @@ def reader_reads(reader, timelines):
 
 
 def main():
+    """Scores the three baselines, then each reader checkpoint, and writes the summary."""
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--runs", nargs="*", help="reader checkpoint folders (default: all in checkpoints/reader/)")
     ap.add_argument("--device", default=None)
