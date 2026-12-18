@@ -12,13 +12,15 @@ generating paraphrases. One command rebuilds the dataset from the files in this 
 
 ## Contents
 
-Built from the templates alone; paraphrases and human-written messages are added on top.
+Version v1.2, as `scripts/rebuild.py` builds it from the templates, the stored model
+replies and the human-written sheet.
 
 | | |
 |---|---|
-| Messages | 5,572: train 3,483, validation 1,061, test 1,028 |
-| Preferences | 6,257, in 4,888 messages; the remaining 684 messages contain none |
-| Evaluation timelines | 40, with 472 turns and 757 leakage checks |
+| Messages | 9,256: train 5,708, validation 1,768, test 1,743, human-written test 37 |
+| Sources | 5,572 template messages (684 of them without a preference), 3,647 model-written, 37 human-written |
+| Preferences | 10,378; 1,117 messages contain none |
+| Evaluation timelines | 40, with 486 turns and 794 leakage checks |
 | Build time | Under a minute on a CPU |
 
 ## Background
@@ -263,6 +265,16 @@ skipped. `scripts/03_import_human.py` converts the completed file,
 `annotation/human_written.csv`, into the `test_human` split, which is used only for
 evaluation.
 
+A `notes` cell can carry one of two tags, which the import keeps in the record's `notes`
+field:
+
+- `[subject-level]`: the preference is tied to a subject or kind of request within a task
+  ("when explaining linear algebra") and is labeled at the task level. Results on these
+  messages can be reported separately.
+- `[beyond scheme]`: the message holds preferences that differ by subject within one task,
+  which the labels cannot express. The import skips such a message as a contradiction; it
+  is analyzed by hand.
+
 ### Timelines
 
 `scripts/07_build_timelines.py` combines test messages into 40 multi-turn histories
@@ -277,8 +289,8 @@ These answers come from a reference settings store:
 - for a request in task T, each concept takes the current turn's one-off value, else the
   value stored for T, else the value stored for `all`.
 
-The 757 leakage checks fall into three groups: settings for another task (571), expired
-one-offs (65) and replaced settings (121). Messages with an `other` preference are
+The 794 leakage checks fall into three groups: settings for another task (590), expired
+one-offs (58) and replaced settings (146). Messages with an `other` preference are
 excluded, since no automatic checker can score them.
 
 ## Pipeline
