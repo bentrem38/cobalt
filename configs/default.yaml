@@ -1,10 +1,13 @@
-tasks: [tutoring, email, paper_editing]
-concepts: [length, structure, formality, depth]
+# Labels come from cobalt-data/scripts/common.py (loaded by cobalt/schema.py);
+# these lists are for reference only.
+tasks: [tutoring, email, editing]
+concepts: [length, format, formality, emoji, edit_mode, other]
 reader:
-  encoder: sentence-transformers/all-MiniLM-L6-v2
-  lr: 1.0e-3
+  encoder: microsoft/deberta-v3-base
+  max_length: 192
+  lr: 3.0e-5
   batch_size: 32
-  epochs: 10
+  epochs: 6
 assistant:
   base_url: ${OPENAI_BASE_URL}
   model: llama3.1:8b
