@@ -1,0 +1,6 @@
+{
+  "_note": "Per-task word-count thresholds for the length checks, from the calibration run (outputs/assistant/calibration_summary.md). The group agrees on these values and does not change them once the comparison has been scored.",
+  "tutoring": {"short_max": 150, "detailed_min": 450},
+  "email":    {"short_max": 90,  "detailed_min": 250},
+  "editing":  {"short_max": 50,  "detailed_min": 200}
+}
