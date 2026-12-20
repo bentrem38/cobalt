@@ -45,6 +45,17 @@ def test_evidence_spans_match_words(split):
         assert all(a < b for a, b, _ in evidence_spans(r))
 
 
+def test_two_other_preferences_in_one_slot_count_once():
+    """Human-written messages can hold two free-form ("other") requests with the same
+    scope and duration; the slot only says one is present, so they encode once."""
+    pref = lambda v: {"concept": "other", "value": v, "scope": "tutoring", "duration": "one_off", "spans": {}}
+    r = {"id": "x", "task_context": "tutoring", "text": "t",
+         "preferences": [pref("use British spelling"), pref("cite sources")]}
+    labels = encode_slots(r)
+    assert sum(1 for k in labels if k) == 1
+    assert canonical(decode_slots(labels, "tutoring")) == canonical(r["preferences"])
+
+
 def test_token_tags_round_trip():
     """Word-level offsets tagged and merged back give the original spans."""
     text = "From now on, for my emails, keep it formal."
